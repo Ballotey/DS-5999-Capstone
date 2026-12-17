@@ -1,0 +1,16 @@
+clip,mode,run,timestamp,seconds,team,kpi,completed,confidence,note
+SSG_4_comp,video,1,00:28,28.0,pink,assist,True,high,Pink player passes across the box to setup the teammate for a direct scoring attempt.
+SSG_4_comp,video,1,00:30,30.0,pink,shot,True,high,Pink attacker shoots first-time towards the bottom corner.
+SSG_4_comp,video,1,00:30,30.0,pink,shot_on_target,True,high,Pink attacker's strike is directed within the goal frame and enters the net.
+SSG_4_comp,video,1,00:30,30.0,pink,goal,True,high,Pink player scores into the near post corner.
+SSG_4_comp,video,1,00:30,30.0,blue,goal_conceded,True,high,Goalkeeper is beaten on the shot and concedes a goal.
+SSG_4_comp,video,1,01:37,97.0,blue,shot,True,high,Blue player strikes from outside the box and hits the woodwork.
+SSG_4_comp,video,1,03:06,186.0,pink,assist,True,high,Pink player slides a pass through to the oncoming attacker inside the penalty area.
+SSG_4_comp,video,1,03:07,187.0,pink,shot,True,high,Pink player takes a shot from close range towards goal.
+SSG_4_comp,video,1,03:07,187.0,pink,shot_on_target,True,high,Shot on target from close range beating the goalkeeper.
+SSG_4_comp,video,1,03:07,187.0,pink,goal,True,high,Pink attacker finishes into the net.
+SSG_4_comp,video,1,03:07,187.0,blue,goal_conceded,True,high,Blue goalkeeper concedes the goal from close range.
+SSG_4_comp,video,1,04:22,262.0,green,shot,True,medium,Green player takes an off-target shot towards the right-hand goal.
+SSG_4_comp,video,1,05:22,322.0,pink,shot,True,high,Pink attacker takes a low shot toward the bottom corner.
+SSG_4_comp,video,1,05:22,322.0,pink,shot_on_target,True,high,Pink shot is on target heading inside the post.
+SSG_4_comp,video,1,05:22,322.0,green,save,True,high,Goalkeeper dives low to their right to deflect the shot away.

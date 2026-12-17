@@ -1,0 +1,15 @@
+clip,mode,run,timestamp,seconds,team,kpi,completed,confidence,note
+SSG_4_comp,frames,3,00:24,24.0,white,turnover,True,medium,White player loses possession in the central midfield area to an intercepting pink player.
+SSG_4_comp,frames,3,00:28,28.0,pink,shot,True,high,Pink attacker takes a low shot towards the bottom-left goal.
+SSG_4_comp,frames,3,00:28,28.0,pink,shot_on_target,True,high,Pink attacker's strike is directed on target into the bottom corner.
+SSG_4_comp,frames,3,00:28,28.0,pink,goal,True,high,Pink attacker scores as the ball beats the goalkeeper into the net.
+SSG_4_comp,frames,3,00:28,28.0,white,goal_conceded,True,high,White team's goalkeeper dives but fails to stop the shot from entering the net.
+SSG_4_comp,frames,3,04:07,247.0,green,pass,True,high,Green player passes laterally to the right wing teammate inside the penalty area.
+SSG_4_comp,frames,3,04:07,247.0,green,assist,True,high,Green player sets up the winger for an immediate scoring opportunity.
+SSG_4_comp,frames,3,04:08,248.0,green,shot,True,high,Green winger strikes the ball toward the right goal.
+SSG_4_comp,frames,3,04:08,248.0,green,shot_on_target,True,high,Shot travels cleanly toward the goal frame.
+SSG_4_comp,frames,3,04:08,248.0,green,goal,True,high,Green attacker scores into the right goal.
+SSG_4_comp,frames,3,04:08,248.0,pink,goal_conceded,True,high,Pink team concedes a goal as the ball crosses the goal line.
+SSG_4_comp,frames,3,05:24,324.0,green,shot,True,high,Green attacker shoots low towards the bottom-left goal.
+SSG_4_comp,frames,3,05:24,324.0,green,shot_on_target,True,high,Green player's shot is on target towards the bottom corner.
+SSG_4_comp,frames,3,05:25,325.0,pink,save,True,high,Goalkeeper dives low to parry and hold the shot from crossing the line.

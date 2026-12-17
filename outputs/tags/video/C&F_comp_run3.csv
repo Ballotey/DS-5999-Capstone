@@ -1,0 +1,74 @@
+clip,mode,run,timestamp,seconds,team,kpi,completed,confidence,note
+C&F_comp,video,3,00:01,1.0,white,pass,True,high,White player passes the ball into the path of an oncoming teammate.
+C&F_comp,video,3,00:01,1.0,white,shot_assist,True,high,White player sets up teammate who immediately strikes a shot.
+C&F_comp,video,3,00:02,2.0,white,shot,True,high,"White player shoots from the edge of the penalty area, sending the ball wide of the post."
+C&F_comp,video,3,00:34,34.0,white,pass,True,high,White player initiates combination with a forward pass.
+C&F_comp,video,3,00:35,35.0,white,pass,True,high,White player lays off the ball to an overlapping teammate.
+C&F_comp,video,3,00:35,35.0,white,shot_assist,True,high,Layoff pass leads directly to a shot on goal.
+C&F_comp,video,3,00:37,37.0,white,shot,True,high,White player takes a first-time shot toward goal.
+C&F_comp,video,3,00:37,37.0,white,shot_on_target,True,high,White player's shot is directed inside the goal frame.
+C&F_comp,video,3,00:37,37.0,black,save,True,high,Black goalkeeper dives and blocks the shot from crossing the line.
+C&F_comp,video,3,00:54,54.0,white,pass,True,high,White player plays an entry pass into the attacking zone.
+C&F_comp,video,3,00:55,55.0,white,pass,True,high,White player squares the ball across the box to an open teammate.
+C&F_comp,video,3,00:55,55.0,white,assist,True,high,Square pass directly assists the subsequent goal.
+C&F_comp,video,3,00:57,57.0,white,shot,True,high,White player shoots firmly into the bottom corner of the net.
+C&F_comp,video,3,00:57,57.0,white,shot_on_target,True,high,Shot travels on target inside the goal frame.
+C&F_comp,video,3,00:57,57.0,white,goal,True,high,White player finishes cleanly into the net to score.
+C&F_comp,video,3,00:57,57.0,black,goal_conceded,True,high,Black goalkeeper is unable to stop the ball as it crosses into the goal.
+C&F_comp,video,3,01:13,73.0,white,pass,True,high,White player starts the drill sequence with a forward pass.
+C&F_comp,video,3,01:14,74.0,white,pass,True,high,White player touches the ball back for a teammate to shoot.
+C&F_comp,video,3,01:14,74.0,white,shot_assist,True,high,Drop pass creates a shooting opportunity.
+C&F_comp,video,3,01:16,76.0,white,shot,True,high,White player fires a shot that flies over the crossbar.
+C&F_comp,video,3,01:32,92.0,white,pass,True,high,White player passes forward to initiate the attack.
+C&F_comp,video,3,01:33,93.0,white,pass,True,high,White player lays the ball off toward the right wing runner.
+C&F_comp,video,3,01:33,93.0,white,shot_assist,True,high,Pass finds teammate who immediately takes a shot.
+C&F_comp,video,3,01:35,95.0,white,shot,True,high,White player strikes the ball toward the target.
+C&F_comp,video,3,01:35,95.0,white,shot_on_target,True,high,"Shot is on frame, prompting a reaction from the keeper."
+C&F_comp,video,3,01:35,95.0,black,save,True,high,Black goalkeeper dives low to push the ball away.
+C&F_comp,video,3,01:52,112.0,white,pass,True,high,White player passes forward into the center.
+C&F_comp,video,3,01:53,113.0,white,pass,True,high,White player sets the ball back for an oncoming runner.
+C&F_comp,video,3,01:53,113.0,white,shot_assist,True,high,Set pass facilitates a direct strike at goal.
+C&F_comp,video,3,01:55,115.0,white,shot,True,high,White player's shot misses high over the bar.
+C&F_comp,video,3,03:01,181.0,white,pass,True,high,White player restarts combination drill with a central pass.
+C&F_comp,video,3,03:03,183.0,white,pass,True,high,White player feeds teammate breaking down the right flank.
+C&F_comp,video,3,03:05,185.0,white,pass,False,medium,White player crosses into the box but fails to find a teammate as the keeper gathers.
+C&F_comp,video,3,03:37,217.0,white,pass,True,high,White player plays ball forward to the edge of the area.
+C&F_comp,video,3,03:38,218.0,white,pass,True,high,White player slips an angled pass into the path of the shooter.
+C&F_comp,video,3,03:38,218.0,white,assist,True,high,Pass creates an immediate goal-scoring opportunity.
+C&F_comp,video,3,03:40,220.0,white,shot,True,high,White player takes a low angled shot into the far corner.
+C&F_comp,video,3,03:40,220.0,white,shot_on_target,True,high,Shot is heading into the bottom corner of the net.
+C&F_comp,video,3,03:40,220.0,white,goal,True,high,White player scores inside the side netting.
+C&F_comp,video,3,03:40,220.0,black,goal_conceded,True,high,Black goalkeeper dives but cannot stop the ball from entering the net.
+C&F_comp,video,3,03:49,229.0,white,pass,True,high,White player plays forward pass to initiate the drill.
+C&F_comp,video,3,03:50,230.0,white,pass,True,high,White player lays the ball off toward the center.
+C&F_comp,video,3,03:50,230.0,white,shot_assist,True,high,Layoff pass sets up an immediate strike.
+C&F_comp,video,3,03:52,232.0,white,shot,True,high,White player shoots over the goal frame.
+C&F_comp,video,3,04:13,253.0,white,pass,True,high,White player plays a forward pass to the middle.
+C&F_comp,video,3,04:14,254.0,white,pass,True,high,White player lays ball off to an arriving runner.
+C&F_comp,video,3,04:14,254.0,white,shot_assist,True,high,Layoff sets up a shot on goal.
+C&F_comp,video,3,04:16,256.0,white,shot,True,high,White player takes a shot from the top of the box.
+C&F_comp,video,3,04:16,256.0,white,shot_on_target,True,high,Shot travels on target toward the goalkeeper.
+C&F_comp,video,3,04:16,256.0,black,save,True,high,Black goalkeeper makes a diving stop to prevent a goal.
+C&F_comp,video,3,04:27,267.0,white,pass,True,high,White player plays a pass forward.
+C&F_comp,video,3,04:28,268.0,white,pass,True,high,White player touches the ball into the path of a teammate.
+C&F_comp,video,3,04:28,268.0,white,shot_assist,True,high,Ball played into shooting space leads to a strike.
+C&F_comp,video,3,04:30,270.0,white,shot,True,high,White player strikes the ball on target.
+C&F_comp,video,3,04:30,270.0,white,shot_on_target,True,high,Shot is on frame toward the lower corner.
+C&F_comp,video,3,04:30,270.0,black,save,True,high,Black goalkeeper dives and deflects the shot wide.
+C&F_comp,video,3,05:06,306.0,white,pass,True,high,White player passes forward to begin the sequence.
+C&F_comp,video,3,05:07,307.0,white,pass,True,high,White player lays off the ball to an attacking teammate.
+C&F_comp,video,3,05:07,307.0,white,shot_assist,True,high,Pass results in an immediate shot.
+C&F_comp,video,3,05:09,309.0,white,shot,True,high,White player strikes the ball toward goal.
+C&F_comp,video,3,05:09,309.0,white,shot_on_target,True,high,Shot is destined for inside the goal frame.
+C&F_comp,video,3,05:09,309.0,black,save,True,high,Black goalkeeper dives across and saves the shot.
+C&F_comp,video,3,05:22,322.0,white,pass,True,high,White player passes centrally.
+C&F_comp,video,3,05:23,323.0,white,pass,True,high,White player lays the ball off to the runner.
+C&F_comp,video,3,05:23,323.0,white,shot_assist,True,high,Layoff enables a first-time shot.
+C&F_comp,video,3,05:25,325.0,white,shot,True,high,White player's shot misses wide of the left post.
+C&F_comp,video,3,05:32,332.0,white,pass,True,high,White player passes forward to start the combination.
+C&F_comp,video,3,05:33,333.0,white,pass,True,high,White player redirects the ball to a teammate in shooting space.
+C&F_comp,video,3,05:33,333.0,white,assist,True,high,Square pass leads directly to a scored goal.
+C&F_comp,video,3,05:34,334.0,white,shot,True,high,White player strikes the ball past the goalkeeper into the net.
+C&F_comp,video,3,05:34,334.0,white,shot_on_target,True,high,Shot travels on target and crosses the line.
+C&F_comp,video,3,05:34,334.0,white,goal,True,high,White player scores into the corner of the goal.
+C&F_comp,video,3,05:34,334.0,black,goal_conceded,True,high,Black goalkeeper is beaten as the shot enters the net.

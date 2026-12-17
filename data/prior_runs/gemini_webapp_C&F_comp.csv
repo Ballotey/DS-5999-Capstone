@@ -1,0 +1,69 @@
+clip,mode,run,timestamp,seconds,team,kpi,completed,confidence,note
+C&F_comp,gemini_webapp,1,00:03,3,White,pass,True,high,Ground pass played forward into the attacking pattern.
+C&F_comp,gemini_webapp,1,00:09,9,White,pass,True,high,Centering ground cross driven in from the right wing.
+C&F_comp,gemini_webapp,1,00:12,12,White,shot,True,high,Forward runs onto the pass and shoots low toward goal.
+C&F_comp,gemini_webapp,1,00:12,12,White,shot_on_target,True,high,Low shot directed cleanly inside the right post.
+C&F_comp,gemini_webapp,1,00:12,12,Black (GK),save,True,high,Goalkeeper dives low across to block and smother the shot.
+C&F_comp,gemini_webapp,1,00:18,18,White,pass,True,high,Diagonal ground pass played into the central channel.
+C&F_comp,gemini_webapp,1,00:21,21,White,pass,True,high,Squared pass delivered toward the top of the penalty area.
+C&F_comp,gemini_webapp,1,00:22,22,White,shot,True,high,Attacker follows through with a first-time strike toward the target.
+C&F_comp,gemini_webapp,1,00:22,22,White,shot_on_target,True,high,Driven shot on target toward the bottom corner.
+C&F_comp,gemini_webapp,1,00:23,23,Black (GK),save,True,high,Goalkeeper dives down to stop the ball from crossing the line.
+C&F_comp,gemini_webapp,1,00:35,35,White,pass,True,high,Ground cross cut back from the flank into the 18-yard box.
+C&F_comp,gemini_webapp,1,00:36,36,White,shot,True,high,Central attacker takes a direct strike toward goal.
+C&F_comp,gemini_webapp,1,00:36,36,White,shot_on_target,True,high,Shot travels cleanly within the goal frame.
+C&F_comp,gemini_webapp,1,00:37,37,Black (GK),save,True,high,Goalkeeper drops quickly to body-block the attempt.
+C&F_comp,gemini_webapp,1,00:52,52,White,pass,True,high,Low pass threaded inside from the right channel.
+C&F_comp,gemini_webapp,1,00:54,54,White,shot,True,high,Attacking runner strikes the ball first-time.
+C&F_comp,gemini_webapp,1,00:54,54,White,shot_on_target,True,high,Shot on frame heading low toward the near side.
+C&F_comp,gemini_webapp,1,00:54,54,Black (GK),save,True,high,Goalkeeper makes a diving save to deflect the ball wide.
+C&F_comp,gemini_webapp,1,01:10,70,White,pass,True,high,Ground ball slipped into the penalty area.
+C&F_comp,gemini_webapp,1,01:11,71,White,shot,True,high,Attacker takes a low shot toward the net.
+C&F_comp,gemini_webapp,1,01:11,71,White,shot_on_target,True,high,Ball struck directly on frame.
+C&F_comp,gemini_webapp,1,01:12,72,Black (GK),save,True,high,Goalkeeper reacts sharply and parries the shot away.
+C&F_comp,gemini_webapp,1,01:34,94,White,pass,True,high,Centering ground ball played across the box.
+C&F_comp,gemini_webapp,1,01:35,95,White,shot,True,high,Running forward hits a one-touch shot.
+C&F_comp,gemini_webapp,1,01:35,95,White,shot_on_target,True,high,Low driven effort on target.
+C&F_comp,gemini_webapp,1,01:35,95,Black (GK),save,True,high,Goalkeeper drops down to make the stop.
+C&F_comp,gemini_webapp,1,01:54,114,White,pass,True,high,Square pass fed into the central finishing position.
+C&F_comp,gemini_webapp,1,01:55,115,White,shot,True,high,Attacker takes a direct shot at the goal frame.
+C&F_comp,gemini_webapp,1,02:57,177,White,pass,True,high,Driven pass delivered from the wide flank.
+C&F_comp,gemini_webapp,1,02:58,178,White,shot,True,high,First-time half-volley struck toward the goal.
+C&F_comp,gemini_webapp,1,02:58,178,White,shot_on_target,True,high,Low strike on target toward the bottom corner.
+C&F_comp,gemini_webapp,1,02:58,178,Black (GK),save,True,high,Goalkeeper extends across to parry the ball wide.
+C&F_comp,gemini_webapp,1,03:09,189,White,pass,True,high,Diagonal ground pass played to an oncoming runner.
+C&F_comp,gemini_webapp,1,03:10,190,White,shot,True,high,Inside runner hits a shot toward the goal frame.
+C&F_comp,gemini_webapp,1,03:10,190,White,shot_on_target,True,high,Shot on target heading inside the post.
+C&F_comp,gemini_webapp,1,03:11,191,Black (GK),save,True,high,Goalkeeper dives to make the clean block.
+C&F_comp,gemini_webapp,1,03:38,218,White,pass,True,high,Centered cross delivered from the wing.
+C&F_comp,gemini_webapp,1,03:40,220,White,shot,True,high,Forward strikes first-time toward the target.
+C&F_comp,gemini_webapp,1,03:40,220,White,shot_on_target,True,high,Driven effort traveling cleanly on target.
+C&F_comp,gemini_webapp,1,03:40,220,Black (GK),save,True,high,Goalkeeper dives to parry the shot wide of the net.
+C&F_comp,gemini_webapp,1,03:49,229,White,pass,True,high,Ground delivery played into the top of the box.
+C&F_comp,gemini_webapp,1,03:50,230,White,shot,True,high,Attacker follows through with a low shot.
+C&F_comp,gemini_webapp,1,03:50,230,White,shot_on_target,True,high,Low shot traveling on frame.
+C&F_comp,gemini_webapp,1,03:50,230,Black (GK),save,True,high,Goalkeeper drops down to save and hold possession.
+C&F_comp,gemini_webapp,1,04:16,256,White,pass,True,high,Cutback pass delivered cleanly from wide.
+C&F_comp,gemini_webapp,1,04:17,257,White,shot,True,high,Trailing player meets the ball with a direct strike.
+C&F_comp,gemini_webapp,1,04:17,257,White,shot_on_target,True,high,Ball struck directly on frame.
+C&F_comp,gemini_webapp,1,04:17,257,Black (GK),save,True,high,Goalkeeper makes a diving save to deny the attempt.
+C&F_comp,gemini_webapp,1,04:26,266,White,pass,True,high,Ground ball played inward toward the central runner.
+C&F_comp,gemini_webapp,1,04:27,267,White,shot,True,high,Central player takes a first-time strike.
+C&F_comp,gemini_webapp,1,04:27,267,White,shot_on_target,True,high,Shot on target heading toward the bottom corner.
+C&F_comp,gemini_webapp,1,04:27,267,Black (GK),save,True,high,Goalkeeper dives across to deflect the shot away.
+C&F_comp,gemini_webapp,1,04:52,292,White,pass,True,high,Low cross driven across the front of the penalty area.
+C&F_comp,gemini_webapp,1,04:53,293,White,shot,True,high,Runner connects with a side-foot shot.
+C&F_comp,gemini_webapp,1,04:53,293,White,shot_on_target,True,high,Shot traveling on target within the frame.
+C&F_comp,gemini_webapp,1,04:54,294,Black (GK),save,True,high,Goalkeeper drops to body-block and push the ball clear.
+C&F_comp,gemini_webapp,1,05:07,307,White,pass,True,high,Ground cross cut back from the right corner.
+C&F_comp,gemini_webapp,1,05:08,308,White,shot,True,high,Attacker follows through with a first-time shot.
+C&F_comp,gemini_webapp,1,05:08,308,White,shot_on_target,True,high,Low strike directed on target inside the post.
+C&F_comp,gemini_webapp,1,05:08,308,Black (GK),save,True,high,Goalkeeper makes a sharp diving save to deny the goal.
+C&F_comp,gemini_webapp,1,05:22,322,White,pass,True,high,Centering ball rolled across into the path of an oncoming attacker.
+C&F_comp,gemini_webapp,1,05:23,323,White,shot,True,high,Forward takes a first-time strike toward goal.
+C&F_comp,gemini_webapp,1,05:23,323,White,shot_on_target,True,high,Hard low shot traveling inside the frame.
+C&F_comp,gemini_webapp,1,05:23,323,Black (GK),save,True,high,Goalkeeper extends down to make a clean save.
+C&F_comp,gemini_webapp,1,05:33,333,White,pass,True,high,Squared ground pass fed into the penalty box.
+C&F_comp,gemini_webapp,1,05:34,334,White,shot,True,high,Attacker curls a low shot directed at the goal frame.
+C&F_comp,gemini_webapp,1,05:34,334,White,shot_on_target,True,high,Ball heading low toward the near side of the net.
+C&F_comp,gemini_webapp,1,05:34,334,Black (GK),save,True,high,Goalkeeper dives low to the ground to parry the ball away.

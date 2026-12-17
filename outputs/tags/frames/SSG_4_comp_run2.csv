@@ -1,0 +1,12 @@
+clip,mode,run,timestamp,seconds,team,kpi,completed,confidence,note
+SSG_4_comp,frames,2,00:28,28.0,White,shot,True,high,White attacker drives into the penalty area and strikes a shot toward the left goal.
+SSG_4_comp,frames,2,00:28,28.0,White,shot_on_target,True,high,The shot from the White attacker is on frame and beats the goalkeeper into the net.
+SSG_4_comp,frames,2,00:28,28.0,White,goal,True,high,White attacker scores into the bottom corner of the left goal.
+SSG_4_comp,frames,2,00:28,28.0,Pink,goal_conceded,True,high,The goalkeeper defending for the Pink team is beaten as the shot enters the net.
+SSG_4_comp,frames,2,02:08,128.0,Pink,shot,True,high,Pink forward takes a shot toward the right goal frame.
+SSG_4_comp,frames,2,02:08,128.0,Pink,shot_on_target,True,high,The strike from Pink is directed on target toward the right goal.
+SSG_4_comp,frames,2,02:08,128.0,White,save,True,high,The goalkeeper defending the right goal blocks and secures the shot from the Pink attacker.
+SSG_4_comp,frames,2,05:22,322.0,Green,shot,True,high,Green player shoots from distance toward the left goal.
+SSG_4_comp,frames,2,05:22,322.0,Green,shot_on_target,True,high,The shot from the Green player travels on target forcing a diving stop.
+SSG_4_comp,frames,2,05:22,322.0,Pink,save,True,high,The goalkeeper defending the left goal dives to make a low save on the Green player's effort.
+SSG_4_comp,frames,2,05:33,333.0,Green,shot,True,medium,Green attacker strikes toward the left goal but the shot flies wide of the frame.

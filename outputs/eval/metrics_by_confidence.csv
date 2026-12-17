@@ -1,0 +1,6 @@
+source,confidence,tags,correct,precision
+frames,high,200,117,0.585
+frames,medium,21,16,0.762
+gemini_webapp,high,49,35,0.714
+video,high,138,110,0.797
+video,medium,4,3,0.75

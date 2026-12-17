@@ -1,0 +1,58 @@
+clip,mode,run,timestamp,seconds,team,kpi,completed,confidence,note
+C&F_comp,video,2,00:20,20.0,white,shot,True,high,White player takes a shot from outside the penalty area that rolls wide of the left post.
+C&F_comp,video,2,00:37,37.0,white,shot,True,high,White player strikes a low shot towards the bottom left corner.
+C&F_comp,video,2,00:37,37.0,white,shot_on_target,True,high,White player's shot is on target towards the bottom corner.
+C&F_comp,video,2,00:37,37.0,black,save,True,high,Goalkeeper dives to the right to parry the shot wide.
+C&F_comp,video,2,00:54,54.0,white,shot,True,high,White player takes a shot towards the bottom right corner.
+C&F_comp,video,2,00:54,54.0,white,shot_on_target,True,high,White player's shot is aimed low and on target.
+C&F_comp,video,2,00:54,54.0,black,save,True,high,Goalkeeper dives low to their left to make the save.
+C&F_comp,video,2,01:02,62.0,white,goal,True,high,White player shoots into the bottom left corner of the net.
+C&F_comp,video,2,01:02,62.0,white,shot,True,high,White player takes a shot towards goal.
+C&F_comp,video,2,01:02,62.0,white,shot_on_target,True,high,White player's shot is on target and enters the goal.
+C&F_comp,video,2,01:02,62.0,black,goal_conceded,True,high,Goalkeeper fails to reach the shot as it enters the net.
+C&F_comp,video,2,01:18,78.0,white,shot,True,high,White player takes a shot that misses wide right of the goal.
+C&F_comp,video,2,01:35,95.0,white,shot,True,high,White player takes a shot towards the left side of the goal.
+C&F_comp,video,2,01:35,95.0,white,shot_on_target,True,high,White player's shot is traveling within the frame of the goal.
+C&F_comp,video,2,01:35,95.0,black,save,True,high,Goalkeeper dives to the right to stop the shot.
+C&F_comp,video,2,01:47,107.0,white,shot,True,high,White player shoots towards the right side of the goal.
+C&F_comp,video,2,01:47,107.0,white,shot_on_target,True,high,White player's shot is directed on target.
+C&F_comp,video,2,01:47,107.0,black,save,True,high,Goalkeeper dives to the left and pushes the ball away.
+C&F_comp,video,2,03:09,189.0,white,goal,True,high,White player places a low shot past the goalkeeper into the net.
+C&F_comp,video,2,03:09,189.0,white,shot,True,high,White player takes a shot from the edge of the box.
+C&F_comp,video,2,03:09,189.0,white,shot_on_target,True,high,White player's shot is on target and results in a goal.
+C&F_comp,video,2,03:09,189.0,black,goal_conceded,True,high,Goalkeeper concedes a goal into the bottom right corner.
+C&F_comp,video,2,03:20,200.0,white,shot,True,high,White player shoots towards goal.
+C&F_comp,video,2,03:20,200.0,white,shot_on_target,True,high,White player's shot is aimed directly on target.
+C&F_comp,video,2,03:20,200.0,black,save,True,high,Goalkeeper makes a comfortable save holding onto the ball.
+C&F_comp,video,2,03:40,220.0,white,shot,True,high,White player shoots towards the bottom left corner.
+C&F_comp,video,2,03:40,220.0,white,shot_on_target,True,high,White player's shot is heading inside the left post.
+C&F_comp,video,2,03:40,220.0,black,save,True,high,Goalkeeper dives right to deflect the shot away.
+C&F_comp,video,2,03:50,230.0,white,goal,True,high,White player strikes the ball past the keeper into the corner of the net.
+C&F_comp,video,2,03:50,230.0,white,shot,True,high,White player shoots from distance towards goal.
+C&F_comp,video,2,03:50,230.0,white,shot_on_target,True,high,White player's shot is on target and crosses the line.
+C&F_comp,video,2,03:50,230.0,black,goal_conceded,True,high,Goalkeeper dives but is beaten as the ball enters the goal.
+C&F_comp,video,2,04:17,257.0,white,goal,True,high,White player fires a shot into the right corner for a goal.
+C&F_comp,video,2,04:17,257.0,white,shot,True,high,White player takes a shot from the edge of the area.
+C&F_comp,video,2,04:17,257.0,white,shot_on_target,True,high,White player's shot is on target and scores.
+C&F_comp,video,2,04:17,257.0,black,goal_conceded,True,high,Goalkeeper is beaten by a shot into the right corner.
+C&F_comp,video,2,04:27,267.0,white,shot,True,high,White player shoots low towards the right side of the goal.
+C&F_comp,video,2,04:27,267.0,white,shot_on_target,True,high,White player's shot is on target.
+C&F_comp,video,2,04:27,267.0,black,save,True,high,Goalkeeper gets down quickly to make the save.
+C&F_comp,video,2,04:41,281.0,white,shot,True,high,White player hits a powerful shot high and over the crossbar.
+C&F_comp,video,2,04:53,293.0,white,shot,True,high,White player shoots wide of the left goalpost.
+C&F_comp,video,2,05:07,307.0,white,shot,True,high,White player takes a shot towards the right corner.
+C&F_comp,video,2,05:07,307.0,white,shot_on_target,True,high,White player's shot is headed inside the right post.
+C&F_comp,video,2,05:07,307.0,black,save,True,high,Goalkeeper dives right to push the ball away from goal.
+C&F_comp,video,2,05:14,314.0,white,shot,True,high,White player shoots towards the left corner of the goal.
+C&F_comp,video,2,05:14,314.0,white,shot_on_target,True,high,White player's effort is on target.
+C&F_comp,video,2,05:14,314.0,black,save,True,high,Goalkeeper dives to the left to parry the ball away.
+C&F_comp,video,2,05:23,323.0,white,shot,True,high,White player strikes a low shot towards the right.
+C&F_comp,video,2,05:23,323.0,white,shot_on_target,True,high,White player's shot is on target.
+C&F_comp,video,2,05:23,323.0,black,save,True,high,Goalkeeper makes a diving save to their right.
+C&F_comp,video,2,05:34,334.0,white,goal,True,high,White player finishes cleanly into the net for a goal.
+C&F_comp,video,2,05:34,334.0,white,shot,True,high,White player takes a shot from inside the box.
+C&F_comp,video,2,05:34,334.0,white,shot_on_target,True,high,White player's shot is on target and results in a goal.
+C&F_comp,video,2,05:34,334.0,black,goal_conceded,True,high,Goalkeeper is beaten as the shot crosses the goal line.
+C&F_comp,video,2,05:42,342.0,white,shot,True,high,White player shoots towards goal.
+C&F_comp,video,2,05:42,342.0,white,shot_on_target,True,high,White player's shot is directed on target.
+C&F_comp,video,2,05:42,342.0,black,save,True,high,Goalkeeper securely catches the shot.

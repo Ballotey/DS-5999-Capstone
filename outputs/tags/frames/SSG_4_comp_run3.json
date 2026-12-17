@@ -1,0 +1,15 @@
+{
+  "clip": "SSG_4_comp",
+  "mode": "frames",
+  "run": 3,
+  "model": "gemini-3.8-flash",
+  "seconds": 109.4,
+  "prompt_tokens": 391588,
+  "output_tokens": 1018,
+  "session_type": "drill",
+  "teams": [
+    "pink",
+    "white",
+    "green"
+  ]
+}

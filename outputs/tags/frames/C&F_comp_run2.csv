@@ -1,0 +1,40 @@
+clip,mode,run,timestamp,seconds,team,kpi,completed,confidence,note
+C&F_comp,frames,2,00:03,3.0,grey,pass,True,high,Player on left wing passes into the center of the penalty area.
+C&F_comp,frames,2,00:14,14.0,grey,shot,True,high,Player in grey shoots from the edge of the box over the crossbar.
+C&F_comp,frames,2,00:22,22.0,grey,pass,False,medium,Cross from the left wing fails to connect with teammate in the box.
+C&F_comp,frames,2,00:33,33.0,grey,pass,True,high,Pass from the right side towards the center of the box.
+C&F_comp,frames,2,00:36,36.0,grey,shot,True,high,Attacker strikes low shot on target toward bottom corner.
+C&F_comp,frames,2,00:36,36.0,grey,shot_on_target,True,high,Shot is low and traveling inside the frame of the goal.
+C&F_comp,frames,2,00:38,38.0,black,save,True,high,Goalkeeper dives low and holds the ball to make the save.
+C&F_comp,frames,2,00:53,53.0,grey,shot,True,high,Attacker takes shot from central position that flies wide.
+C&F_comp,frames,2,01:30,90.0,grey,attacking_duel,True,high,Attacker in grey takes on defender in black 1v1 and dribbles past.
+C&F_comp,frames,2,01:30,90.0,black,defensive_duel,False,high,Defender in black fails to stop attacker entering the box.
+C&F_comp,frames,2,01:32,92.0,grey,shot,True,high,Attacker shoots after beating the defender.
+C&F_comp,frames,2,01:32,92.0,grey,shot_on_target,True,high,Shot travels into the bottom corner of the net.
+C&F_comp,frames,2,01:32,92.0,grey,goal,True,high,Ball crosses the goal line into the net.
+C&F_comp,frames,2,01:32,92.0,black,goal_conceded,True,high,Goalkeeper concedes goal as ball enters net.
+C&F_comp,frames,2,02:25,145.0,grey,attacking_duel,True,high,Attacker in grey creates space against defender to get shot off.
+C&F_comp,frames,2,02:25,145.0,black,defensive_duel,False,high,Defender in black allows attacker to get shot off.
+C&F_comp,frames,2,02:27,147.0,grey,shot,True,high,Attacker strikes shot towards target.
+C&F_comp,frames,2,02:27,147.0,grey,shot_on_target,True,high,Shot on target prompting diving save from goalkeeper.
+C&F_comp,frames,2,02:28,148.0,black,save,True,high,Goalkeeper dives to her right to stop the shot.
+C&F_comp,frames,2,04:10,250.0,grey,attacking_duel,True,high,Attacker in grey wins duel against defender to strike ball.
+C&F_comp,frames,2,04:10,250.0,black,defensive_duel,False,high,Defender is beaten by the attacker's move.
+C&F_comp,frames,2,04:10,250.0,grey,shot,True,high,Attacker shoots towards goal frame.
+C&F_comp,frames,2,04:10,250.0,grey,shot_on_target,True,high,Shot travels low on target.
+C&F_comp,frames,2,04:11,251.0,black,save,True,high,Goalkeeper drops down to make the save.
+C&F_comp,frames,2,04:26,266.0,grey,shot,True,high,Attacker takes shot on goal from the box.
+C&F_comp,frames,2,04:26,266.0,grey,shot_on_target,True,high,Shot is aimed at goal frame.
+C&F_comp,frames,2,04:28,268.0,black,save,True,high,Goalkeeper dives to her right and saves the ball.
+C&F_comp,frames,2,04:40,280.0,grey,shot,True,high,Attacker shoots directly at the goalkeeper.
+C&F_comp,frames,2,04:40,280.0,grey,shot_on_target,True,high,Shot is on target at chest height.
+C&F_comp,frames,2,04:40,280.0,black,save,True,high,Goalkeeper catches the shot cleanly.
+C&F_comp,frames,2,04:53,293.0,grey,shot,True,high,Attacker in grey shoots from inside the box.
+C&F_comp,frames,2,04:53,293.0,grey,shot_on_target,True,high,Shot hits target and enters net.
+C&F_comp,frames,2,04:53,293.0,grey,goal,True,high,Ball hits back of net for a goal.
+C&F_comp,frames,2,04:53,293.0,black,goal_conceded,True,high,Goalkeeper dives but ball beats her into the net.
+C&F_comp,frames,2,05:08,308.0,grey,shot,True,high,Attacker strikes shot towards bottom corner.
+C&F_comp,frames,2,05:08,308.0,grey,shot_on_target,True,high,Shot is on target requiring a save.
+C&F_comp,frames,2,05:09,309.0,black,save,True,high,Goalkeeper dives low to her right to save.
+C&F_comp,frames,2,05:23,323.0,grey,shot,True,high,Attacker shoots wide of the right post.
+C&F_comp,frames,2,05:35,335.0,grey,shot,True,high,Attacker takes shot that goes wide of the left post.

@@ -1,0 +1,83 @@
+clip,mode,run,timestamp,seconds,team,kpi,completed,confidence,note
+C&F_comp,frames,1,00:04,4.0,grey,shot,True,high,Grey attacker takes a shot from outside the penalty area that misses wide left.
+C&F_comp,frames,1,00:15,15.0,grey,shot,True,high,Grey attacker shoots toward the bottom corner.
+C&F_comp,frames,1,00:15,15.0,grey,shot_on_target,True,high,Shot on target saved by the goalkeeper.
+C&F_comp,frames,1,00:16,16.0,black,save,True,high,Black goalkeeper dives low to make a save near the post.
+C&F_comp,frames,1,00:22,22.0,grey,attacking_duel,True,high,Grey attacker beats the black defender to create space for a shot.
+C&F_comp,frames,1,00:22,22.0,black,defensive_duel,False,high,Black defender attempts to block the attacker but is beaten.
+C&F_comp,frames,1,00:23,23.0,grey,shot,True,high,Grey attacker takes a shot from the edge of the box that misses wide.
+C&F_comp,frames,1,00:36,36.0,grey,shot,True,high,Grey attacker takes a central shot on goal.
+C&F_comp,frames,1,00:36,36.0,grey,shot_on_target,True,high,Shot is on target into the bottom corner.
+C&F_comp,frames,1,00:37,37.0,grey,goal,True,medium,Ball enters the net past the diving goalkeeper.
+C&F_comp,frames,1,00:37,37.0,black,goal_conceded,True,medium,Goalkeeper dives but cannot stop the ball from entering the goal.
+C&F_comp,frames,1,00:44,44.0,grey,attacking_duel,False,high,Grey attacker is dispossessed by the defending black player.
+C&F_comp,frames,1,00:44,44.0,black,defensive_duel,True,high,Black defender successfully tackles the attacker inside the box.
+C&F_comp,frames,1,00:45,45.0,grey,turnover,True,high,Grey team loses possession due to a successful defensive tackle.
+C&F_comp,frames,1,00:53,53.0,grey,shot,True,high,Grey attacker takes a shot from central distance.
+C&F_comp,frames,1,00:53,53.0,grey,shot_on_target,True,high,Central shot directed on frame.
+C&F_comp,frames,1,00:54,54.0,black,save,True,high,Goalkeeper dives to her left to make the save.
+C&F_comp,frames,1,01:03,63.0,grey,attacking_duel,True,high,Grey attacker cuts inside past the black defender.
+C&F_comp,frames,1,01:03,63.0,black,defensive_duel,False,high,Black defender is bypassed by the attacker's cut inside.
+C&F_comp,frames,1,01:05,65.0,grey,shot,True,high,Grey attacker strikes a shot on goal.
+C&F_comp,frames,1,01:05,65.0,grey,shot_on_target,True,high,Shot travels on target toward the right post.
+C&F_comp,frames,1,01:06,66.0,black,save,True,high,Goalkeeper dives to parry the shot wide.
+C&F_comp,frames,1,01:15,75.0,grey,shot,True,high,Grey attacker shoots from near the edge of the penalty box.
+C&F_comp,frames,1,01:15,75.0,grey,shot_on_target,True,high,Shot on goal tested the goalkeeper.
+C&F_comp,frames,1,01:16,76.0,black,save,True,high,Goalkeeper dives to stop the shot.
+C&F_comp,frames,1,01:23,83.0,grey,shot,True,high,Grey player takes a shot from the left wing that misses wide right.
+C&F_comp,frames,1,01:30,90.0,grey,attacking_duel,True,medium,Grey attacker dribbles past the black defender to find shooting space.
+C&F_comp,frames,1,01:30,90.0,black,defensive_duel,False,medium,Black defender is unable to stop the attacker from advancing.
+C&F_comp,frames,1,01:31,91.0,grey,shot,True,high,Grey attacker takes an off-target shot wide right.
+C&F_comp,frames,1,01:39,99.0,grey,shot,True,high,Grey attacker fires a shot on target from the left.
+C&F_comp,frames,1,01:39,99.0,grey,shot_on_target,True,high,Shot aimed directly at the goal frame.
+C&F_comp,frames,1,01:40,100.0,black,save,True,high,Goalkeeper catches the shot cleanly.
+C&F_comp,frames,1,01:52,112.0,grey,shot,True,high,Grey attacker takes a low shot from the edge of the area.
+C&F_comp,frames,1,01:52,112.0,grey,shot_on_target,True,high,Shot directed low towards the corner of the goal.
+C&F_comp,frames,1,01:53,113.0,black,save,True,high,Goalkeeper dives to stop the low drive.
+C&F_comp,frames,1,02:24,144.0,grey,attacking_duel,True,high,Grey attacker maneuvers past defender to get a shot off.
+C&F_comp,frames,1,02:24,144.0,black,defensive_duel,False,high,Black defender is beaten by the cut inside.
+C&F_comp,frames,1,02:25,145.0,grey,shot,True,high,Grey attacker shoots on goal.
+C&F_comp,frames,1,02:25,145.0,grey,shot_on_target,True,high,Shot on target kept out by keeper.
+C&F_comp,frames,1,02:26,146.0,black,save,True,high,Goalkeeper drops down to save the attempt.
+C&F_comp,frames,1,03:09,189.0,grey,shot,True,high,Grey attacker takes a shot from the top of the box.
+C&F_comp,frames,1,03:09,189.0,grey,shot_on_target,True,high,Shot aimed at the bottom corner.
+C&F_comp,frames,1,03:10,190.0,black,save,True,high,Goalkeeper dives right to turn the ball away.
+C&F_comp,frames,1,03:13,193.0,grey,shot,True,medium,"Grey attacker shoots while sliding, sending the ball wide."
+C&F_comp,frames,1,03:17,197.0,grey,shot,True,high,Grey attacker shoots from distance on target.
+C&F_comp,frames,1,03:17,197.0,grey,shot_on_target,True,high,Well-placed shot toward the goal frame.
+C&F_comp,frames,1,03:18,198.0,black,save,True,high,Goalkeeper saves the high shot.
+C&F_comp,frames,1,03:28,208.0,grey,shot,True,high,Grey attacker shoots wide left.
+C&F_comp,frames,1,03:37,217.0,grey,shot,True,high,Grey attacker takes a shot on goal.
+C&F_comp,frames,1,03:37,217.0,grey,shot_on_target,True,high,Shot is on target.
+C&F_comp,frames,1,03:38,218.0,black,save,True,high,Goalkeeper gathers the shot.
+C&F_comp,frames,1,03:49,229.0,grey,shot,True,high,Grey attacker strikes a shot towards the goal.
+C&F_comp,frames,1,03:49,229.0,grey,shot_on_target,True,high,Low shot travels on target.
+C&F_comp,frames,1,03:50,230.0,black,save,True,high,Goalkeeper dives to keep the ball out.
+C&F_comp,frames,1,03:57,237.0,grey,shot,True,high,Grey attacker takes a shot on target.
+C&F_comp,frames,1,03:57,237.0,grey,shot_on_target,True,high,Shot traveling towards the target.
+C&F_comp,frames,1,03:58,238.0,black,save,True,high,Goalkeeper dives to block the shot.
+C&F_comp,frames,1,04:09,249.0,grey,shot,True,high,Grey attacker shoots from central area.
+C&F_comp,frames,1,04:09,249.0,grey,shot_on_target,True,high,Shot is on target.
+C&F_comp,frames,1,04:10,250.0,black,save,True,high,Goalkeeper dives right to save the ball.
+C&F_comp,frames,1,04:17,257.0,grey,shot,True,high,Grey attacker strikes the ball on target.
+C&F_comp,frames,1,04:17,257.0,grey,shot_on_target,True,high,Shot is on target.
+C&F_comp,frames,1,04:18,258.0,black,save,True,high,Goalkeeper catches the attempt.
+C&F_comp,frames,1,04:27,267.0,grey,shot,True,high,Grey attacker shoots on goal.
+C&F_comp,frames,1,04:27,267.0,grey,shot_on_target,True,high,Shot is on target.
+C&F_comp,frames,1,04:28,268.0,black,save,True,high,Goalkeeper parries the shot.
+C&F_comp,frames,1,04:36,276.0,grey,shot,True,high,Grey attacker shoots wide left.
+C&F_comp,frames,1,04:47,287.0,grey,shot,True,high,Grey attacker takes a shot on target.
+C&F_comp,frames,1,04:47,287.0,grey,shot_on_target,True,high,Shot is on target.
+C&F_comp,frames,1,04:48,288.0,black,save,True,high,Goalkeeper gathers the shot.
+C&F_comp,frames,1,05:09,309.0,grey,shot,True,high,Grey attacker takes a shot on goal.
+C&F_comp,frames,1,05:09,309.0,grey,shot_on_target,True,high,Shot directed on target.
+C&F_comp,frames,1,05:10,310.0,black,save,True,high,Goalkeeper dives to stop the shot.
+C&F_comp,frames,1,05:18,318.0,grey,shot,True,high,Grey attacker takes a central shot on goal.
+C&F_comp,frames,1,05:18,318.0,grey,shot_on_target,True,high,Shot is on target.
+C&F_comp,frames,1,05:19,319.0,black,save,True,high,Goalkeeper successfully saves the ball.
+C&F_comp,frames,1,05:23,323.0,grey,shot,True,high,Grey attacker takes a low shot on target.
+C&F_comp,frames,1,05:23,323.0,grey,shot_on_target,True,high,Low shot travels towards goal.
+C&F_comp,frames,1,05:24,324.0,black,save,True,high,Goalkeeper dives to stop the attempt.
+C&F_comp,frames,1,05:35,335.0,grey,shot,True,high,Grey attacker shoots on goal.
+C&F_comp,frames,1,05:35,335.0,grey,shot_on_target,True,high,Shot is on target.
+C&F_comp,frames,1,05:36,336.0,black,save,True,high,Goalkeeper dives to make the save.

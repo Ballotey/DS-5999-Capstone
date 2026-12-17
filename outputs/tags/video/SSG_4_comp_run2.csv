@@ -1,0 +1,25 @@
+clip,mode,run,timestamp,seconds,team,kpi,completed,confidence,note
+SSG_4_comp,video,2,00:27,27.0,Pink,pass,True,high,Pink player makes a forward pass to the left wing to set up the attack.
+SSG_4_comp,video,2,00:27,27.0,Pink,assist,True,high,Pink player assists teammate on the left wing directly leading to a goal.
+SSG_4_comp,video,2,00:29,29.0,Pink,shot,True,high,Pink attacker takes a right-footed shot toward the left goal.
+SSG_4_comp,video,2,00:29,29.0,Pink,shot_on_target,True,high,Shot is on target and heads directly into the net.
+SSG_4_comp,video,2,00:29,29.0,Pink,goal,True,high,Pink player scores into the left goal.
+SSG_4_comp,video,2,00:29,29.0,Blue,goal_conceded,True,high,Blue goalkeeper concedes the goal on the left goal frame.
+SSG_4_comp,video,2,01:02,62.0,Blue,shot_assist,True,medium,Blue player lays off the ball to a teammate for an immediate shot attempt.
+SSG_4_comp,video,2,01:03,63.0,Blue,shot,True,high,Blue player strikes a powerful shot toward the left goal.
+SSG_4_comp,video,2,01:03,63.0,Blue,shot_on_target,True,high,Blue shot is on target toward the left goal frame.
+SSG_4_comp,video,2,01:03,63.0,Pink,save,True,high,Goalkeeper makes a diving save to deny the shot.
+SSG_4_comp,video,2,01:37,97.0,Blue,shot,True,high,Blue player strikes on goal toward the left goal.
+SSG_4_comp,video,2,01:37,97.0,Blue,shot_on_target,True,high,Shot is targeted toward the goal frame requiring a goalkeeper stop.
+SSG_4_comp,video,2,01:38,98.0,Pink,save,True,high,Goalkeeper deflects the shot wide of the left goal.
+SSG_4_comp,video,2,03:06,186.0,Blue,shot_assist,True,medium,Pass into central space directly preceding the goal strike.
+SSG_4_comp,video,2,03:07,187.0,Blue,shot,True,high,Blue player shoots from distance into the left goal.
+SSG_4_comp,video,2,03:07,187.0,Blue,shot_on_target,True,high,Shot flies directly into the net.
+SSG_4_comp,video,2,03:07,187.0,Blue,goal,True,high,Blue player scores a goal into the left net.
+SSG_4_comp,video,2,03:07,187.0,Pink,goal_conceded,True,high,Pink goalkeeper concedes a goal from distance.
+SSG_4_comp,video,2,04:22,262.0,Pink,shot,True,high,Pink attacker takes a shot toward the right goal.
+SSG_4_comp,video,2,04:22,262.0,Pink,shot_on_target,True,medium,Pink shot is on target forcing goalkeeper involvement.
+SSG_4_comp,video,2,04:23,263.0,Green,save,True,medium,Goalkeeper stops the low driven shot near the right post.
+SSG_4_comp,video,2,05:22,322.0,Green,shot,True,high,Green attacker strikes toward the left goal.
+SSG_4_comp,video,2,05:22,322.0,Green,shot_on_target,True,high,Green shot travels inside the goal frame.
+SSG_4_comp,video,2,05:23,323.0,Pink,save,True,high,Pink goalkeeper makes a low diving save to stop the shot.

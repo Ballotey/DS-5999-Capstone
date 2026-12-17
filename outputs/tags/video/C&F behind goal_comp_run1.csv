@@ -1,0 +1,30 @@
+clip,mode,run,timestamp,seconds,team,kpi,completed,confidence,note
+C&F behind goal_comp,video,1,00:16,16.0,grey,shot,True,high,Grey attacker takes a shot from the left side of the penalty area.
+C&F behind goal_comp,video,1,00:16,16.0,grey,shot_on_target,True,high,Shot is directed towards the far corner inside the goal frame.
+C&F behind goal_comp,video,1,00:18,18.0,grey,goal,True,high,The ball enters the bottom right corner of the net.
+C&F behind goal_comp,video,1,00:18,18.0,black,goal_conceded,True,high,Black goalkeeper dives but fails to prevent the ball from entering the net.
+C&F behind goal_comp,video,1,00:38,38.0,grey,shot,True,high,Grey attacker strikes a shot from just outside the penalty box.
+C&F behind goal_comp,video,1,00:38,38.0,grey,shot_on_target,True,high,Shot travels low on target towards the right side of the goal.
+C&F behind goal_comp,video,1,00:39,39.0,grey,goal,True,high,Ball rolls past the diving keeper into the bottom corner.
+C&F behind goal_comp,video,1,00:39,39.0,black,goal_conceded,True,high,Goalkeeper is beaten low to his left as the shot enters the net.
+C&F behind goal_comp,video,1,00:50,50.0,grey,shot,True,high,Grey attacker takes a quick strike towards goal from the central edge of the box that sails wide left.
+C&F behind goal_comp,video,1,01:06,66.0,grey,shot,True,high,Grey player meets the aerial delivery with a header that goes over the crossbar.
+C&F behind goal_comp,video,1,01:32,92.0,grey,shot,True,high,Grey attacker strikes the ball towards goal from the left side.
+C&F behind goal_comp,video,1,01:32,92.0,grey,shot_on_target,True,high,Shot is placed towards the far post.
+C&F behind goal_comp,video,1,01:33,93.0,grey,goal,True,high,Ball finds the bottom right corner of the net.
+C&F behind goal_comp,video,1,01:33,93.0,black,goal_conceded,True,high,Goalkeeper concedes a goal into the far corner.
+C&F behind goal_comp,video,1,01:49,109.0,grey,shot,True,high,Attacker finishes low from the center of the box.
+C&F behind goal_comp,video,1,01:49,109.0,grey,shot_on_target,True,high,Shot is placed cleanly on frame.
+C&F behind goal_comp,video,1,01:50,110.0,grey,goal,True,high,Shot beats the goalkeeper and enters the goal.
+C&F behind goal_comp,video,1,01:50,110.0,black,goal_conceded,True,high,Goalkeeper fails to reach the low shot as it enters the net.
+C&F behind goal_comp,video,1,02:07,127.0,grey,shot,True,high,Grey player shoots from the edge of the area.
+C&F behind goal_comp,video,1,02:24,144.0,grey,shot,True,medium,"Attacker connects on a cross towards the goal frame, missing wide."
+C&F behind goal_comp,video,1,02:47,167.0,grey,shot,True,high,Grey attacker strikes a shot from the left channel.
+C&F behind goal_comp,video,1,02:47,167.0,grey,shot_on_target,True,high,Ball travels towards the goal frame.
+C&F behind goal_comp,video,1,02:48,168.0,black,save,True,high,Goalkeeper reacts and pushes the shot away.
+C&F behind goal_comp,video,1,03:04,184.0,grey,shot,True,high,Grey player takes a shot from the central attacking position.
+C&F behind goal_comp,video,1,03:04,184.0,grey,shot_on_target,True,high,Shot is on target low towards the bottom corner.
+C&F behind goal_comp,video,1,03:05,185.0,grey,goal,True,high,Ball crosses the goal line into the bottom corner.
+C&F behind goal_comp,video,1,03:05,185.0,black,goal_conceded,True,high,Goalkeeper concedes as the shot finds the back of the net.
+C&F behind goal_comp,video,1,03:22,202.0,grey,shot,True,high,Grey player takes a shot from distance.
+C&F behind goal_comp,video,1,03:40,220.0,grey,shot,True,medium,Attacker attempts a volley finish from an incoming cross.

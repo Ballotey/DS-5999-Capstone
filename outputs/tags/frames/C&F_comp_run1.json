@@ -1,0 +1,14 @@
+{
+  "clip": "C&F_comp",
+  "mode": "frames",
+  "run": 1,
+  "model": "gemini-3.8-flash",
+  "seconds": 373.6,
+  "prompt_tokens": 386574,
+  "output_tokens": 5445,
+  "session_type": "training",
+  "teams": [
+    "grey",
+    "black"
+  ]
+}

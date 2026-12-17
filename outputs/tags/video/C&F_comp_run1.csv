@@ -1,0 +1,36 @@
+clip,mode,run,timestamp,seconds,team,kpi,completed,confidence,note
+C&F_comp,video,1,00:01,1.0,grey,pass,True,high,Grey player passes the ball forward to start the build-up sequence.
+C&F_comp,video,1,00:03,3.0,grey,pass,True,high,Grey player lays off a square pass into midfield.
+C&F_comp,video,1,00:05,5.0,blue,pass,True,high,Central blue player plays a forward pass to the right wing.
+C&F_comp,video,1,00:19,19.0,grey,pass,True,high,Grey player completes a square pass across the edge of the attacking third.
+C&F_comp,video,1,00:21,21.0,grey,pass,True,high,Grey player slips a diagonal through pass into the penalty area.
+C&F_comp,video,1,00:21,21.0,grey,shot_assist,True,high,Pass leads directly to a first-time shot on goal.
+C&F_comp,video,1,00:22,22.0,grey,shot,True,high,Grey attacker takes a low shot that goes just wide of the left post.
+C&F_comp,video,1,00:51,51.0,grey,pass,True,high,Grey winger cuts the ball back across the penalty box.
+C&F_comp,video,1,00:51,51.0,grey,shot_assist,True,high,Cut-back pass sets up an immediate strike.
+C&F_comp,video,1,00:53,53.0,grey,shot,True,high,Grey attacker shoots toward the bottom corner.
+C&F_comp,video,1,00:53,53.0,grey,shot_on_target,True,high,Shot on target forces a diving save.
+C&F_comp,video,1,00:54,54.0,black,save,True,high,Black goalkeeper dives low to push the ball wide.
+C&F_comp,video,1,01:33,93.0,grey,pass,True,high,Grey player slides a through ball into the penalty box.
+C&F_comp,video,1,01:33,93.0,grey,shot_assist,True,high,Through ball creates a direct shooting chance.
+C&F_comp,video,1,01:35,95.0,grey,shot,True,high,Grey forward strikes a shot on goal from inside the box.
+C&F_comp,video,1,01:35,95.0,grey,shot_on_target,True,high,Shot on target is directed at the bottom corner.
+C&F_comp,video,1,01:36,96.0,black,save,True,high,Goalkeeper dives right to parry the shot away.
+C&F_comp,video,1,02:59,179.0,grey,pass,True,high,Grey player plays a low pass into the penalty area.
+C&F_comp,video,1,02:59,179.0,grey,shot_assist,True,high,Pass finds a teammate in shooting range.
+C&F_comp,video,1,03:00,180.0,grey,shot,True,high,Grey attacker takes a shot that flies wide of the right post.
+C&F_comp,video,1,03:39,219.0,grey,pass,True,high,Grey player delivers a cross from the right flank towards the box.
+C&F_comp,video,1,03:39,219.0,grey,shot_assist,True,high,Cross directly sets up an oncoming runner to shoot.
+C&F_comp,video,1,03:40,220.0,grey,shot,True,high,Grey player volleys towards the left side of the net.
+C&F_comp,video,1,03:40,220.0,grey,shot_on_target,True,high,Volley travels on target towards the bottom corner.
+C&F_comp,video,1,03:41,221.0,black,save,True,high,Goalkeeper dives left to push the low strike wide.
+C&F_comp,video,1,04:16,256.0,grey,pass,True,high,Grey winger squares a pass across the top of the box.
+C&F_comp,video,1,04:16,256.0,grey,shot_assist,True,high,Square pass sets up a shooting opportunity.
+C&F_comp,video,1,04:17,257.0,grey,shot,True,high,Grey attacker shoots first time on goal.
+C&F_comp,video,1,04:17,257.0,grey,shot_on_target,True,high,Shot is on frame toward the lower right corner.
+C&F_comp,video,1,04:18,258.0,black,save,True,high,Goalkeeper gets down quickly to block the shot.
+C&F_comp,video,1,05:32,332.0,grey,pass,True,high,Grey attacker slides a diagonal pass into the right side of the penalty area.
+C&F_comp,video,1,05:32,332.0,grey,shot_assist,True,high,Diagonal pass creates an immediate shooting angle.
+C&F_comp,video,1,05:33,333.0,grey,shot,True,high,Grey forward drives a low shot toward the near post.
+C&F_comp,video,1,05:33,333.0,grey,shot_on_target,True,high,Shot is on target forcing the keeper into action.
+C&F_comp,video,1,05:34,334.0,black,save,True,high,Goalkeeper makes a sharp reaction save to deny the shot.

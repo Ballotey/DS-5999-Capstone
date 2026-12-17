@@ -1,0 +1,1305 @@
+source,clip,run,kpi,ai_time,gt_time,seconds,status,confidence,team,note
+frames,C&F_comp,1,shot,00:04,0:03,4.0,TP,high,grey,Grey attacker takes a shot from outside the penalty area that misses wide left.
+frames,C&F_comp,1,shot,00:15,0:14,15.0,TP,high,grey,Grey attacker shoots toward the bottom corner.
+frames,C&F_comp,1,shot,00:23,,23.0,FP,high,grey,Grey attacker takes a shot from the edge of the box that misses wide.
+frames,C&F_comp,1,shot,00:36,0:37,36.0,TP,high,grey,Grey attacker takes a central shot on goal.
+frames,C&F_comp,1,shot,00:53,0:53,53.0,TP,high,grey,Grey attacker takes a shot from central distance.
+frames,C&F_comp,1,shot,01:05,,65.0,FP,high,grey,Grey attacker strikes a shot on goal.
+frames,C&F_comp,1,shot,01:15,1:15,75.0,TP,high,grey,Grey attacker shoots from near the edge of the penalty box.
+frames,C&F_comp,1,shot,01:23,,83.0,FP,high,grey,Grey player takes a shot from the left wing that misses wide right.
+frames,C&F_comp,1,shot,01:31,1:30,91.0,TP,high,grey,Grey attacker takes an off-target shot wide right.
+frames,C&F_comp,1,shot,01:39,,99.0,FP,high,grey,Grey attacker fires a shot on target from the left.
+frames,C&F_comp,1,shot,01:52,1:51,112.0,TP,high,grey,Grey attacker takes a low shot from the edge of the area.
+frames,C&F_comp,1,shot,02:25,,145.0,FP,high,grey,Grey attacker shoots on goal.
+frames,C&F_comp,1,shot,03:09,3:08,189.0,TP,high,grey,Grey attacker takes a shot from the top of the box.
+frames,C&F_comp,1,shot,03:13,3:12,193.0,TP,medium,grey,"Grey attacker shoots while sliding, sending the ball wide."
+frames,C&F_comp,1,shot,03:17,3:15,197.0,TP,high,grey,Grey attacker shoots from distance on target.
+frames,C&F_comp,1,shot,03:28,,208.0,FP,high,grey,Grey attacker shoots wide left.
+frames,C&F_comp,1,shot,03:37,3:35,217.0,TP,high,grey,Grey attacker takes a shot on goal.
+frames,C&F_comp,1,shot,03:49,3:48,229.0,TP,high,grey,Grey attacker strikes a shot towards the goal.
+frames,C&F_comp,1,shot,03:57,3:57,237.0,TP,high,grey,Grey attacker takes a shot on target.
+frames,C&F_comp,1,shot,04:09,4:09,249.0,TP,high,grey,Grey attacker shoots from central area.
+frames,C&F_comp,1,shot,04:17,4:16,257.0,TP,high,grey,Grey attacker strikes the ball on target.
+frames,C&F_comp,1,shot,04:27,4:25,267.0,TP,high,grey,Grey attacker shoots on goal.
+frames,C&F_comp,1,shot,04:36,4:34,276.0,TP,high,grey,Grey attacker shoots wide left.
+frames,C&F_comp,1,shot,04:47,,287.0,FP,high,grey,Grey attacker takes a shot on target.
+frames,C&F_comp,1,shot,05:09,5:10,309.0,TP,high,grey,Grey attacker takes a shot on goal.
+frames,C&F_comp,1,shot,05:18,5:18,318.0,TP,high,grey,Grey attacker takes a central shot on goal.
+frames,C&F_comp,1,shot,05:23,5:22,323.0,TP,high,grey,Grey attacker takes a low shot on target.
+frames,C&F_comp,1,shot,05:35,5:33,335.0,TP,high,grey,Grey attacker shoots on goal.
+frames,C&F_comp,1,shot,,0:18,18.0,FN,,grey,missed by AI
+frames,C&F_comp,1,shot,,0:40,40.0,FN,,black,missed by AI
+frames,C&F_comp,1,shot,,0:43,43.0,FN,,grey,missed by AI
+frames,C&F_comp,1,shot,,0:57,57.0,FN,,grey,missed by AI
+frames,C&F_comp,1,shot,,1:01,61.0,FN,,black,missed by AI
+frames,C&F_comp,1,shot,,1:10,70.0,FN,,grey,missed by AI
+frames,C&F_comp,1,shot,,1:34,94.0,FN,,grey,missed by AI
+frames,C&F_comp,1,shot,,1:46,106.0,FN,,grey,missed by AI
+frames,C&F_comp,1,shot,,1:55,115.0,FN,,grey,missed by AI
+frames,C&F_comp,1,shot,,2:51,171.0,FN,,grey,missed by AI
+frames,C&F_comp,1,shot,,2:55,175.0,FN,,grey,missed by AI
+frames,C&F_comp,1,shot,,3:00,180.0,FN,,grey,missed by AI
+frames,C&F_comp,1,shot,,3:32,212.0,FN,,grey,missed by AI
+frames,C&F_comp,1,shot,,3:39,219.0,FN,,black,missed by AI
+frames,C&F_comp,1,shot,,3:40,220.0,FN,,grey,missed by AI
+frames,C&F_comp,1,shot,,3:51,231.0,FN,,black,missed by AI
+frames,C&F_comp,1,shot,,3:59,239.0,FN,,grey,missed by AI
+frames,C&F_comp,1,shot,,4:12,252.0,FN,,grey,missed by AI
+frames,C&F_comp,1,shot,,4:18,258.0,FN,,black,missed by AI
+frames,C&F_comp,1,shot,,4:29,269.0,FN,,black,missed by AI
+frames,C&F_comp,1,shot,,4:42,282.0,FN,,grey,missed by AI
+frames,C&F_comp,1,shot,,4:53,293.0,FN,,grey,missed by AI
+frames,C&F_comp,1,shot,,5:02,302.0,FN,,grey,missed by AI
+frames,C&F_comp,1,shot,,5:06,306.0,FN,,black,missed by AI
+frames,C&F_comp,1,shot,,5:25,325.0,FN,,black,missed by AI
+frames,C&F_comp,1,shot,,5:37,337.0,FN,,grey,missed by AI
+frames,C&F_comp,1,shot,,5:41,341.0,FN,,grey,missed by AI
+frames,C&F_comp,1,shot_on_target,00:15,0:18,15.0,TP,high,grey,Shot on target saved by the goalkeeper.
+frames,C&F_comp,1,shot_on_target,00:36,0:37,36.0,TP,high,grey,Shot is on target into the bottom corner.
+frames,C&F_comp,1,shot_on_target,00:53,0:53,53.0,TP,high,grey,Central shot directed on frame.
+frames,C&F_comp,1,shot_on_target,01:05,,65.0,FP,high,grey,Shot travels on target toward the right post.
+frames,C&F_comp,1,shot_on_target,01:15,1:15,75.0,TP,high,grey,Shot on goal tested the goalkeeper.
+frames,C&F_comp,1,shot_on_target,01:39,,99.0,FP,high,grey,Shot aimed directly at the goal frame.
+frames,C&F_comp,1,shot_on_target,01:52,1:51,112.0,TP,high,grey,Shot directed low towards the corner of the goal.
+frames,C&F_comp,1,shot_on_target,02:25,,145.0,FP,high,grey,Shot on target kept out by keeper.
+frames,C&F_comp,1,shot_on_target,03:09,,189.0,FP,high,grey,Shot aimed at the bottom corner.
+frames,C&F_comp,1,shot_on_target,03:17,3:15,197.0,TP,high,grey,Well-placed shot toward the goal frame.
+frames,C&F_comp,1,shot_on_target,03:37,3:35,217.0,TP,high,grey,Shot is on target.
+frames,C&F_comp,1,shot_on_target,03:49,3:48,229.0,TP,high,grey,Low shot travels on target.
+frames,C&F_comp,1,shot_on_target,03:57,3:57,237.0,TP,high,grey,Shot traveling towards the target.
+frames,C&F_comp,1,shot_on_target,04:09,4:09,249.0,TP,high,grey,Shot is on target.
+frames,C&F_comp,1,shot_on_target,04:17,4:16,257.0,TP,high,grey,Shot is on target.
+frames,C&F_comp,1,shot_on_target,04:27,4:25,267.0,TP,high,grey,Shot is on target.
+frames,C&F_comp,1,shot_on_target,04:47,,287.0,FP,high,grey,Shot is on target.
+frames,C&F_comp,1,shot_on_target,05:09,5:10,309.0,TP,high,grey,Shot directed on target.
+frames,C&F_comp,1,shot_on_target,05:18,,318.0,FP,high,grey,Shot is on target.
+frames,C&F_comp,1,shot_on_target,05:23,5:22,323.0,TP,high,grey,Low shot travels towards goal.
+frames,C&F_comp,1,shot_on_target,05:35,5:33,335.0,TP,high,grey,Shot is on target.
+frames,C&F_comp,1,shot_on_target,,0:40,40.0,FN,,black,missed by AI
+frames,C&F_comp,1,shot_on_target,,0:43,43.0,FN,,grey,missed by AI
+frames,C&F_comp,1,shot_on_target,,1:01,61.0,FN,,black,missed by AI
+frames,C&F_comp,1,shot_on_target,,1:10,70.0,FN,,grey,missed by AI
+frames,C&F_comp,1,shot_on_target,,1:30,90.0,FN,,grey,missed by AI
+frames,C&F_comp,1,shot_on_target,,1:34,94.0,FN,,grey,missed by AI
+frames,C&F_comp,1,shot_on_target,,1:46,106.0,FN,,grey,missed by AI
+frames,C&F_comp,1,shot_on_target,,2:55,175.0,FN,,grey,missed by AI
+frames,C&F_comp,1,shot_on_target,,3:00,180.0,FN,,grey,missed by AI
+frames,C&F_comp,1,shot_on_target,,3:39,219.0,FN,,black,missed by AI
+frames,C&F_comp,1,shot_on_target,,3:40,220.0,FN,,grey,missed by AI
+frames,C&F_comp,1,shot_on_target,,3:51,231.0,FN,,black,missed by AI
+frames,C&F_comp,1,shot_on_target,,3:59,239.0,FN,,grey,missed by AI
+frames,C&F_comp,1,shot_on_target,,4:12,252.0,FN,,grey,missed by AI
+frames,C&F_comp,1,shot_on_target,,4:18,258.0,FN,,black,missed by AI
+frames,C&F_comp,1,shot_on_target,,4:29,269.0,FN,,black,missed by AI
+frames,C&F_comp,1,shot_on_target,,4:34,274.0,FN,,black,missed by AI
+frames,C&F_comp,1,shot_on_target,,5:06,306.0,FN,,black,missed by AI
+frames,C&F_comp,1,shot_on_target,,5:25,325.0,FN,,black,missed by AI
+frames,C&F_comp,1,goal,00:37,0:37,37.0,TP,medium,grey,Ball enters the net past the diving goalkeeper.
+frames,C&F_comp,1,goal,,0:18,18.0,FN,,grey,missed by AI
+frames,C&F_comp,1,goal,,0:43,43.0,FN,,grey,missed by AI
+frames,C&F_comp,1,goal,,0:53,53.0,FN,,grey,missed by AI
+frames,C&F_comp,1,goal,,1:10,70.0,FN,,grey,missed by AI
+frames,C&F_comp,1,goal,,1:15,75.0,FN,,grey,missed by AI
+frames,C&F_comp,1,goal,,1:30,90.0,FN,,grey,missed by AI
+frames,C&F_comp,1,goal,,1:34,94.0,FN,,grey,missed by AI
+frames,C&F_comp,1,goal,,1:46,106.0,FN,,grey,missed by AI
+frames,C&F_comp,1,goal,,2:55,175.0,FN,,grey,missed by AI
+frames,C&F_comp,1,goal,,3:00,180.0,FN,,grey,missed by AI
+frames,C&F_comp,1,goal,,3:40,220.0,FN,,grey,missed by AI
+frames,C&F_comp,1,goal,,3:59,239.0,FN,,grey,missed by AI
+frames,C&F_comp,1,goal,,4:09,249.0,FN,,grey,missed by AI
+frames,C&F_comp,1,goal,,4:12,252.0,FN,,grey,missed by AI
+frames,C&F_comp,1,goal,,5:10,310.0,FN,,grey,missed by AI
+frames,C&F_comp,1,goal,,5:33,333.0,FN,,grey,missed by AI
+frames,C&F_comp,1,save,00:16,,16.0,FP,high,black,Black goalkeeper dives low to make a save near the post.
+frames,C&F_comp,1,save,00:54,,54.0,FP,high,black,Goalkeeper dives to her left to make the save.
+frames,C&F_comp,1,save,01:06,,66.0,FP,high,black,Goalkeeper dives to parry the shot wide.
+frames,C&F_comp,1,save,01:16,,76.0,FP,high,black,Goalkeeper dives to stop the shot.
+frames,C&F_comp,1,save,01:40,,100.0,FP,high,black,Goalkeeper catches the shot cleanly.
+frames,C&F_comp,1,save,01:53,1:51,113.0,TP,high,black,Goalkeeper dives to stop the low drive.
+frames,C&F_comp,1,save,02:26,,146.0,FP,high,black,Goalkeeper drops down to save the attempt.
+frames,C&F_comp,1,save,03:10,,190.0,FP,high,black,Goalkeeper dives right to turn the ball away.
+frames,C&F_comp,1,save,03:18,3:15,198.0,TP,high,black,Goalkeeper saves the high shot.
+frames,C&F_comp,1,save,03:38,3:39,218.0,TP,high,black,Goalkeeper gathers the shot.
+frames,C&F_comp,1,save,03:50,3:51,230.0,TP,high,black,Goalkeeper dives to keep the ball out.
+frames,C&F_comp,1,save,03:58,3:57,238.0,TP,high,black,Goalkeeper dives to block the shot.
+frames,C&F_comp,1,save,04:10,,250.0,FP,high,black,Goalkeeper dives right to save the ball.
+frames,C&F_comp,1,save,04:18,4:18,258.0,TP,high,black,Goalkeeper catches the attempt.
+frames,C&F_comp,1,save,04:28,4:29,268.0,TP,high,black,Goalkeeper parries the shot.
+frames,C&F_comp,1,save,04:48,,288.0,FP,high,black,Goalkeeper gathers the shot.
+frames,C&F_comp,1,save,05:10,,310.0,FP,high,black,Goalkeeper dives to stop the shot.
+frames,C&F_comp,1,save,05:19,5:22,319.0,TP,high,black,Goalkeeper successfully saves the ball.
+frames,C&F_comp,1,save,05:24,5:25,324.0,TP,high,black,Goalkeeper dives to stop the attempt.
+frames,C&F_comp,1,save,05:36,,336.0,FP,high,black,Goalkeeper dives to make the save.
+frames,C&F_comp,1,save,,0:40,40.0,FN,,black,missed by AI
+frames,C&F_comp,1,save,,1:01,61.0,FN,,black,missed by AI
+frames,C&F_comp,1,save,,3:35,215.0,FN,,black,missed by AI
+frames,C&F_comp,1,save,,3:48,228.0,FN,,black,missed by AI
+frames,C&F_comp,1,save,,4:16,256.0,FN,,black,missed by AI
+frames,C&F_comp,1,save,,4:25,265.0,FN,,black,missed by AI
+frames,C&F_comp,1,save,,4:34,274.0,FN,,black,missed by AI
+frames,C&F_comp,1,save,,5:06,306.0,FN,,black,missed by AI
+frames,C&F_comp,1,turnover,00:45,,45.0,FP,high,grey,Grey team loses possession due to a successful defensive tackle.
+frames,C&F_comp,1,turnover,,0:22,22.0,FN,,grey,missed by AI
+frames,C&F_comp,2,shot,00:14,0:14,14.0,TP,high,grey,Player in grey shoots from the edge of the box over the crossbar.
+frames,C&F_comp,2,shot,00:36,0:37,36.0,TP,high,grey,Attacker strikes low shot on target toward bottom corner.
+frames,C&F_comp,2,shot,00:53,0:53,53.0,TP,high,grey,Attacker takes shot from central position that flies wide.
+frames,C&F_comp,2,shot,01:32,1:30,92.0,TP,high,grey,Attacker shoots after beating the defender.
+frames,C&F_comp,2,shot,02:27,,147.0,FP,high,grey,Attacker strikes shot towards target.
+frames,C&F_comp,2,shot,04:10,4:09,250.0,TP,high,grey,Attacker shoots towards goal frame.
+frames,C&F_comp,2,shot,04:26,4:25,266.0,TP,high,grey,Attacker takes shot on goal from the box.
+frames,C&F_comp,2,shot,04:40,4:42,280.0,TP,high,grey,Attacker shoots directly at the goalkeeper.
+frames,C&F_comp,2,shot,04:53,4:53,293.0,TP,high,grey,Attacker in grey shoots from inside the box.
+frames,C&F_comp,2,shot,05:08,5:06,308.0,TP,high,grey,Attacker strikes shot towards bottom corner.
+frames,C&F_comp,2,shot,05:23,5:22,323.0,TP,high,grey,Attacker shoots wide of the right post.
+frames,C&F_comp,2,shot,05:35,5:33,335.0,TP,high,grey,Attacker takes shot that goes wide of the left post.
+frames,C&F_comp,2,shot,,0:03,3.0,FN,,grey,missed by AI
+frames,C&F_comp,2,shot,,0:18,18.0,FN,,grey,missed by AI
+frames,C&F_comp,2,shot,,0:40,40.0,FN,,black,missed by AI
+frames,C&F_comp,2,shot,,0:43,43.0,FN,,grey,missed by AI
+frames,C&F_comp,2,shot,,0:57,57.0,FN,,grey,missed by AI
+frames,C&F_comp,2,shot,,1:01,61.0,FN,,black,missed by AI
+frames,C&F_comp,2,shot,,1:10,70.0,FN,,grey,missed by AI
+frames,C&F_comp,2,shot,,1:15,75.0,FN,,grey,missed by AI
+frames,C&F_comp,2,shot,,1:34,94.0,FN,,grey,missed by AI
+frames,C&F_comp,2,shot,,1:46,106.0,FN,,grey,missed by AI
+frames,C&F_comp,2,shot,,1:51,111.0,FN,,black,missed by AI
+frames,C&F_comp,2,shot,,1:55,115.0,FN,,grey,missed by AI
+frames,C&F_comp,2,shot,,2:51,171.0,FN,,grey,missed by AI
+frames,C&F_comp,2,shot,,2:55,175.0,FN,,grey,missed by AI
+frames,C&F_comp,2,shot,,3:00,180.0,FN,,grey,missed by AI
+frames,C&F_comp,2,shot,,3:08,188.0,FN,,grey,missed by AI
+frames,C&F_comp,2,shot,,3:12,192.0,FN,,grey,missed by AI
+frames,C&F_comp,2,shot,,3:15,195.0,FN,,black,missed by AI
+frames,C&F_comp,2,shot,,3:32,212.0,FN,,grey,missed by AI
+frames,C&F_comp,2,shot,,3:35,215.0,FN,,black,missed by AI
+frames,C&F_comp,2,shot,,3:39,219.0,FN,,black,missed by AI
+frames,C&F_comp,2,shot,,3:40,220.0,FN,,grey,missed by AI
+frames,C&F_comp,2,shot,,3:48,228.0,FN,,black,missed by AI
+frames,C&F_comp,2,shot,,3:51,231.0,FN,,black,missed by AI
+frames,C&F_comp,2,shot,,3:57,237.0,FN,,black,missed by AI
+frames,C&F_comp,2,shot,,3:59,239.0,FN,,grey,missed by AI
+frames,C&F_comp,2,shot,,4:12,252.0,FN,,grey,missed by AI
+frames,C&F_comp,2,shot,,4:16,256.0,FN,,black,missed by AI
+frames,C&F_comp,2,shot,,4:18,258.0,FN,,black,missed by AI
+frames,C&F_comp,2,shot,,4:29,269.0,FN,,black,missed by AI
+frames,C&F_comp,2,shot,,4:34,274.0,FN,,black,missed by AI
+frames,C&F_comp,2,shot,,5:02,302.0,FN,,grey,missed by AI
+frames,C&F_comp,2,shot,,5:10,310.0,FN,,grey,missed by AI
+frames,C&F_comp,2,shot,,5:18,318.0,FN,,grey,missed by AI
+frames,C&F_comp,2,shot,,5:25,325.0,FN,,black,missed by AI
+frames,C&F_comp,2,shot,,5:37,337.0,FN,,grey,missed by AI
+frames,C&F_comp,2,shot,,5:41,341.0,FN,,grey,missed by AI
+frames,C&F_comp,2,shot_on_target,00:36,0:37,36.0,TP,high,grey,Shot is low and traveling inside the frame of the goal.
+frames,C&F_comp,2,shot_on_target,01:32,1:30,92.0,TP,high,grey,Shot travels into the bottom corner of the net.
+frames,C&F_comp,2,shot_on_target,02:27,,147.0,FP,high,grey,Shot on target prompting diving save from goalkeeper.
+frames,C&F_comp,2,shot_on_target,04:10,4:09,250.0,TP,high,grey,Shot travels low on target.
+frames,C&F_comp,2,shot_on_target,04:26,4:25,266.0,TP,high,grey,Shot is aimed at goal frame.
+frames,C&F_comp,2,shot_on_target,04:40,,280.0,FP,high,grey,Shot is on target at chest height.
+frames,C&F_comp,2,shot_on_target,04:53,,293.0,FP,high,grey,Shot hits target and enters net.
+frames,C&F_comp,2,shot_on_target,05:08,5:06,308.0,TP,high,grey,Shot is on target requiring a save.
+frames,C&F_comp,2,shot_on_target,,0:18,18.0,FN,,grey,missed by AI
+frames,C&F_comp,2,shot_on_target,,0:40,40.0,FN,,black,missed by AI
+frames,C&F_comp,2,shot_on_target,,0:43,43.0,FN,,grey,missed by AI
+frames,C&F_comp,2,shot_on_target,,0:53,53.0,FN,,grey,missed by AI
+frames,C&F_comp,2,shot_on_target,,1:01,61.0,FN,,black,missed by AI
+frames,C&F_comp,2,shot_on_target,,1:10,70.0,FN,,grey,missed by AI
+frames,C&F_comp,2,shot_on_target,,1:15,75.0,FN,,grey,missed by AI
+frames,C&F_comp,2,shot_on_target,,1:34,94.0,FN,,grey,missed by AI
+frames,C&F_comp,2,shot_on_target,,1:46,106.0,FN,,grey,missed by AI
+frames,C&F_comp,2,shot_on_target,,1:51,111.0,FN,,black,missed by AI
+frames,C&F_comp,2,shot_on_target,,2:55,175.0,FN,,grey,missed by AI
+frames,C&F_comp,2,shot_on_target,,3:00,180.0,FN,,grey,missed by AI
+frames,C&F_comp,2,shot_on_target,,3:15,195.0,FN,,black,missed by AI
+frames,C&F_comp,2,shot_on_target,,3:35,215.0,FN,,black,missed by AI
+frames,C&F_comp,2,shot_on_target,,3:39,219.0,FN,,black,missed by AI
+frames,C&F_comp,2,shot_on_target,,3:40,220.0,FN,,grey,missed by AI
+frames,C&F_comp,2,shot_on_target,,3:48,228.0,FN,,black,missed by AI
+frames,C&F_comp,2,shot_on_target,,3:51,231.0,FN,,black,missed by AI
+frames,C&F_comp,2,shot_on_target,,3:57,237.0,FN,,black,missed by AI
+frames,C&F_comp,2,shot_on_target,,3:59,239.0,FN,,grey,missed by AI
+frames,C&F_comp,2,shot_on_target,,4:12,252.0,FN,,grey,missed by AI
+frames,C&F_comp,2,shot_on_target,,4:16,256.0,FN,,black,missed by AI
+frames,C&F_comp,2,shot_on_target,,4:18,258.0,FN,,black,missed by AI
+frames,C&F_comp,2,shot_on_target,,4:29,269.0,FN,,black,missed by AI
+frames,C&F_comp,2,shot_on_target,,4:34,274.0,FN,,black,missed by AI
+frames,C&F_comp,2,shot_on_target,,5:10,310.0,FN,,grey,missed by AI
+frames,C&F_comp,2,shot_on_target,,5:22,322.0,FN,,black,missed by AI
+frames,C&F_comp,2,shot_on_target,,5:25,325.0,FN,,black,missed by AI
+frames,C&F_comp,2,shot_on_target,,5:33,333.0,FN,,grey,missed by AI
+frames,C&F_comp,2,goal,01:32,1:30,92.0,TP,high,grey,Ball crosses the goal line into the net.
+frames,C&F_comp,2,goal,04:53,,293.0,FP,high,grey,Ball hits back of net for a goal.
+frames,C&F_comp,2,goal,,0:18,18.0,FN,,grey,missed by AI
+frames,C&F_comp,2,goal,,0:37,37.0,FN,,grey,missed by AI
+frames,C&F_comp,2,goal,,0:43,43.0,FN,,grey,missed by AI
+frames,C&F_comp,2,goal,,0:53,53.0,FN,,grey,missed by AI
+frames,C&F_comp,2,goal,,1:10,70.0,FN,,grey,missed by AI
+frames,C&F_comp,2,goal,,1:15,75.0,FN,,grey,missed by AI
+frames,C&F_comp,2,goal,,1:34,94.0,FN,,grey,missed by AI
+frames,C&F_comp,2,goal,,1:46,106.0,FN,,grey,missed by AI
+frames,C&F_comp,2,goal,,2:55,175.0,FN,,grey,missed by AI
+frames,C&F_comp,2,goal,,3:00,180.0,FN,,grey,missed by AI
+frames,C&F_comp,2,goal,,3:40,220.0,FN,,grey,missed by AI
+frames,C&F_comp,2,goal,,3:59,239.0,FN,,grey,missed by AI
+frames,C&F_comp,2,goal,,4:09,249.0,FN,,grey,missed by AI
+frames,C&F_comp,2,goal,,4:12,252.0,FN,,grey,missed by AI
+frames,C&F_comp,2,goal,,5:10,310.0,FN,,grey,missed by AI
+frames,C&F_comp,2,goal,,5:33,333.0,FN,,grey,missed by AI
+frames,C&F_comp,2,save,00:38,0:40,38.0,TP,high,black,Goalkeeper dives low and holds the ball to make the save.
+frames,C&F_comp,2,save,02:28,,148.0,FP,high,black,Goalkeeper dives to her right to stop the shot.
+frames,C&F_comp,2,save,04:11,,251.0,FP,high,black,Goalkeeper drops down to make the save.
+frames,C&F_comp,2,save,04:28,4:29,268.0,TP,high,black,Goalkeeper dives to her right and saves the ball.
+frames,C&F_comp,2,save,04:40,,280.0,FP,high,black,Goalkeeper catches the shot cleanly.
+frames,C&F_comp,2,save,05:09,5:06,309.0,TP,high,black,Goalkeeper dives low to her right to save.
+frames,C&F_comp,2,save,,1:01,61.0,FN,,black,missed by AI
+frames,C&F_comp,2,save,,1:51,111.0,FN,,black,missed by AI
+frames,C&F_comp,2,save,,3:15,195.0,FN,,black,missed by AI
+frames,C&F_comp,2,save,,3:35,215.0,FN,,black,missed by AI
+frames,C&F_comp,2,save,,3:39,219.0,FN,,black,missed by AI
+frames,C&F_comp,2,save,,3:48,228.0,FN,,black,missed by AI
+frames,C&F_comp,2,save,,3:51,231.0,FN,,black,missed by AI
+frames,C&F_comp,2,save,,3:57,237.0,FN,,black,missed by AI
+frames,C&F_comp,2,save,,4:16,256.0,FN,,black,missed by AI
+frames,C&F_comp,2,save,,4:18,258.0,FN,,black,missed by AI
+frames,C&F_comp,2,save,,4:25,265.0,FN,,black,missed by AI
+frames,C&F_comp,2,save,,4:34,274.0,FN,,black,missed by AI
+frames,C&F_comp,2,save,,5:22,322.0,FN,,black,missed by AI
+frames,C&F_comp,2,save,,5:25,325.0,FN,,black,missed by AI
+frames,C&F_comp,2,turnover,,0:22,22.0,FN,,grey,missed by AI
+frames,C&F_comp,3,shot,00:04,0:03,4.0,TP,high,grey,Grey player takes a shot on goal from inside the penalty area.
+frames,C&F_comp,3,shot,00:15,0:14,15.0,TP,high,grey,Grey player strikes a shot from outside the penalty box.
+frames,C&F_comp,3,shot,00:23,,23.0,FP,high,grey,Grey player takes a shot from the left side of the penalty area.
+frames,C&F_comp,3,shot,00:30,,30.0,FP,high,grey,Grey player takes a shot from the right channel that misses wide.
+frames,C&F_comp,3,shot,00:38,0:37,38.0,TP,medium,grey,Grey player takes a shot toward the left side of the goal.
+frames,C&F_comp,3,shot,00:45,0:43,45.0,TP,high,grey,Grey player takes a shot from the right that goes wide of the post.
+frames,C&F_comp,3,shot,00:54,0:53,54.0,TP,medium,grey,Grey player strikes a shot toward the right corner of the goal.
+frames,C&F_comp,3,shot,01:16,1:15,76.0,TP,high,grey,Grey player takes a central shot on goal.
+frames,C&F_comp,3,shot,01:30,1:30,90.0,TP,high,grey,Grey player takes a shot that flies wide to the right of the goal.
+frames,C&F_comp,3,shot,01:40,,100.0,FP,high,grey,Grey player takes an angled shot that misses wide across goal.
+frames,C&F_comp,3,shot,01:54,1:55,114.0,TP,medium,grey,Grey player strikes a shot toward the right corner.
+frames,C&F_comp,3,shot,02:14,,134.0,FP,medium,grey,Grey player shoots low toward the right corner.
+frames,C&F_comp,3,shot,02:27,,147.0,FP,high,grey,Grey player takes a shot from the edge of the area.
+frames,C&F_comp,3,shot,02:57,2:55,177.0,TP,medium,grey,Grey player takes a shot on goal.
+frames,C&F_comp,3,shot,03:10,3:08,190.0,TP,high,grey,Grey player takes a shot toward the left side.
+frames,C&F_comp,3,shot,03:17,3:15,197.0,TP,medium,grey,Grey player takes a shot from the right channel.
+frames,C&F_comp,3,shot,03:40,3:40,220.0,TP,high,grey,Grey player takes a shot toward the center of the goal.
+frames,C&F_comp,3,shot,03:50,3:51,230.0,TP,high,grey,Grey player takes a shot toward the bottom left corner.
+frames,C&F_comp,3,shot,04:10,4:09,250.0,TP,medium,grey,Grey player takes a shot on goal.
+frames,C&F_comp,3,shot,04:27,4:25,267.0,TP,high,grey,Grey player shoots toward the left corner.
+frames,C&F_comp,3,shot,05:23,5:22,323.0,TP,high,grey,Grey player takes a shot toward the bottom left.
+frames,C&F_comp,3,shot,05:35,5:33,335.0,TP,high,grey,Grey player takes a shot toward the goal.
+frames,C&F_comp,3,shot,,0:18,18.0,FN,,grey,missed by AI
+frames,C&F_comp,3,shot,,0:40,40.0,FN,,black,missed by AI
+frames,C&F_comp,3,shot,,0:57,57.0,FN,,grey,missed by AI
+frames,C&F_comp,3,shot,,1:01,61.0,FN,,black,missed by AI
+frames,C&F_comp,3,shot,,1:10,70.0,FN,,grey,missed by AI
+frames,C&F_comp,3,shot,,1:34,94.0,FN,,grey,missed by AI
+frames,C&F_comp,3,shot,,1:46,106.0,FN,,grey,missed by AI
+frames,C&F_comp,3,shot,,1:51,111.0,FN,,black,missed by AI
+frames,C&F_comp,3,shot,,2:51,171.0,FN,,grey,missed by AI
+frames,C&F_comp,3,shot,,3:00,180.0,FN,,grey,missed by AI
+frames,C&F_comp,3,shot,,3:12,192.0,FN,,grey,missed by AI
+frames,C&F_comp,3,shot,,3:32,212.0,FN,,grey,missed by AI
+frames,C&F_comp,3,shot,,3:35,215.0,FN,,black,missed by AI
+frames,C&F_comp,3,shot,,3:39,219.0,FN,,black,missed by AI
+frames,C&F_comp,3,shot,,3:48,228.0,FN,,black,missed by AI
+frames,C&F_comp,3,shot,,3:57,237.0,FN,,black,missed by AI
+frames,C&F_comp,3,shot,,3:59,239.0,FN,,grey,missed by AI
+frames,C&F_comp,3,shot,,4:12,252.0,FN,,grey,missed by AI
+frames,C&F_comp,3,shot,,4:16,256.0,FN,,black,missed by AI
+frames,C&F_comp,3,shot,,4:18,258.0,FN,,black,missed by AI
+frames,C&F_comp,3,shot,,4:29,269.0,FN,,black,missed by AI
+frames,C&F_comp,3,shot,,4:34,274.0,FN,,black,missed by AI
+frames,C&F_comp,3,shot,,4:42,282.0,FN,,grey,missed by AI
+frames,C&F_comp,3,shot,,4:53,293.0,FN,,grey,missed by AI
+frames,C&F_comp,3,shot,,5:02,302.0,FN,,grey,missed by AI
+frames,C&F_comp,3,shot,,5:06,306.0,FN,,black,missed by AI
+frames,C&F_comp,3,shot,,5:10,310.0,FN,,grey,missed by AI
+frames,C&F_comp,3,shot,,5:18,318.0,FN,,grey,missed by AI
+frames,C&F_comp,3,shot,,5:25,325.0,FN,,black,missed by AI
+frames,C&F_comp,3,shot,,5:37,337.0,FN,,grey,missed by AI
+frames,C&F_comp,3,shot,,5:41,341.0,FN,,grey,missed by AI
+frames,C&F_comp,3,shot_on_target,00:04,,4.0,FP,high,grey,Shot travels on target into the net.
+frames,C&F_comp,3,shot_on_target,00:15,0:18,15.0,TP,high,grey,Shot is directed on target and enters the net.
+frames,C&F_comp,3,shot_on_target,00:23,,23.0,FP,high,grey,Shot is aimed on target toward the bottom corner.
+frames,C&F_comp,3,shot_on_target,00:38,0:37,38.0,TP,medium,grey,Shot is directed on target.
+frames,C&F_comp,3,shot_on_target,00:54,0:53,54.0,TP,medium,grey,Shot is directed on target.
+frames,C&F_comp,3,shot_on_target,01:16,1:15,76.0,TP,high,grey,Shot is hit directly on target.
+frames,C&F_comp,3,shot_on_target,01:54,1:51,114.0,TP,medium,grey,Shot is traveling inside the goal frame.
+frames,C&F_comp,3,shot_on_target,02:14,,134.0,FP,medium,grey,Shot is on frame.
+frames,C&F_comp,3,shot_on_target,02:27,,147.0,FP,high,grey,Shot is on target.
+frames,C&F_comp,3,shot_on_target,02:57,2:55,177.0,TP,medium,grey,Shot is on target.
+frames,C&F_comp,3,shot_on_target,03:10,,190.0,FP,high,grey,Shot is on target.
+frames,C&F_comp,3,shot_on_target,03:17,3:15,197.0,TP,medium,grey,Shot is directed on target.
+frames,C&F_comp,3,shot_on_target,03:40,3:40,220.0,TP,high,grey,Shot is aimed directly at the goal frame.
+frames,C&F_comp,3,shot_on_target,03:50,3:51,230.0,TP,high,grey,Shot is on target.
+frames,C&F_comp,3,shot_on_target,04:10,4:09,250.0,TP,medium,grey,Shot is on target.
+frames,C&F_comp,3,shot_on_target,04:27,4:25,267.0,TP,high,grey,Shot is on target.
+frames,C&F_comp,3,shot_on_target,05:23,5:22,323.0,TP,high,grey,Shot is on target.
+frames,C&F_comp,3,shot_on_target,05:35,5:33,335.0,TP,high,grey,Shot is on target.
+frames,C&F_comp,3,shot_on_target,,0:40,40.0,FN,,black,missed by AI
+frames,C&F_comp,3,shot_on_target,,0:43,43.0,FN,,grey,missed by AI
+frames,C&F_comp,3,shot_on_target,,1:01,61.0,FN,,black,missed by AI
+frames,C&F_comp,3,shot_on_target,,1:10,70.0,FN,,grey,missed by AI
+frames,C&F_comp,3,shot_on_target,,1:30,90.0,FN,,grey,missed by AI
+frames,C&F_comp,3,shot_on_target,,1:34,94.0,FN,,grey,missed by AI
+frames,C&F_comp,3,shot_on_target,,1:46,106.0,FN,,grey,missed by AI
+frames,C&F_comp,3,shot_on_target,,3:00,180.0,FN,,grey,missed by AI
+frames,C&F_comp,3,shot_on_target,,3:35,215.0,FN,,black,missed by AI
+frames,C&F_comp,3,shot_on_target,,3:39,219.0,FN,,black,missed by AI
+frames,C&F_comp,3,shot_on_target,,3:48,228.0,FN,,black,missed by AI
+frames,C&F_comp,3,shot_on_target,,3:57,237.0,FN,,black,missed by AI
+frames,C&F_comp,3,shot_on_target,,3:59,239.0,FN,,grey,missed by AI
+frames,C&F_comp,3,shot_on_target,,4:12,252.0,FN,,grey,missed by AI
+frames,C&F_comp,3,shot_on_target,,4:16,256.0,FN,,black,missed by AI
+frames,C&F_comp,3,shot_on_target,,4:18,258.0,FN,,black,missed by AI
+frames,C&F_comp,3,shot_on_target,,4:29,269.0,FN,,black,missed by AI
+frames,C&F_comp,3,shot_on_target,,4:34,274.0,FN,,black,missed by AI
+frames,C&F_comp,3,shot_on_target,,5:06,306.0,FN,,black,missed by AI
+frames,C&F_comp,3,shot_on_target,,5:10,310.0,FN,,grey,missed by AI
+frames,C&F_comp,3,shot_on_target,,5:25,325.0,FN,,black,missed by AI
+frames,C&F_comp,3,goal,00:04,,4.0,FP,high,grey,Grey player scores into the goal.
+frames,C&F_comp,3,goal,00:15,0:18,15.0,TP,high,grey,Grey player scores from distance.
+frames,C&F_comp,3,goal,,0:37,37.0,FN,,grey,missed by AI
+frames,C&F_comp,3,goal,,0:43,43.0,FN,,grey,missed by AI
+frames,C&F_comp,3,goal,,0:53,53.0,FN,,grey,missed by AI
+frames,C&F_comp,3,goal,,1:10,70.0,FN,,grey,missed by AI
+frames,C&F_comp,3,goal,,1:15,75.0,FN,,grey,missed by AI
+frames,C&F_comp,3,goal,,1:30,90.0,FN,,grey,missed by AI
+frames,C&F_comp,3,goal,,1:34,94.0,FN,,grey,missed by AI
+frames,C&F_comp,3,goal,,1:46,106.0,FN,,grey,missed by AI
+frames,C&F_comp,3,goal,,2:55,175.0,FN,,grey,missed by AI
+frames,C&F_comp,3,goal,,3:00,180.0,FN,,grey,missed by AI
+frames,C&F_comp,3,goal,,3:40,220.0,FN,,grey,missed by AI
+frames,C&F_comp,3,goal,,3:59,239.0,FN,,grey,missed by AI
+frames,C&F_comp,3,goal,,4:09,249.0,FN,,grey,missed by AI
+frames,C&F_comp,3,goal,,4:12,252.0,FN,,grey,missed by AI
+frames,C&F_comp,3,goal,,5:10,310.0,FN,,grey,missed by AI
+frames,C&F_comp,3,goal,,5:33,333.0,FN,,grey,missed by AI
+frames,C&F_comp,3,save,00:23,,23.0,FP,high,black,Goalkeeper dives low to block and save the shot.
+frames,C&F_comp,3,save,00:38,0:40,38.0,TP,high,black,Goalkeeper dives to the left to make a save.
+frames,C&F_comp,3,save,00:54,,54.0,FP,high,black,Goalkeeper dives to the right to stop the ball.
+frames,C&F_comp,3,save,01:16,,76.0,FP,high,black,Goalkeeper moves to block and save the shot.
+frames,C&F_comp,3,save,01:54,1:51,114.0,TP,high,black,Goalkeeper dives across to make the save.
+frames,C&F_comp,3,save,02:14,,134.0,FP,high,black,Goalkeeper dives to parry the low shot.
+frames,C&F_comp,3,save,02:27,,147.0,FP,high,black,Goalkeeper dives to the left to save the shot.
+frames,C&F_comp,3,save,02:57,,177.0,FP,high,black,Goalkeeper drops to the ground to make the save.
+frames,C&F_comp,3,save,03:10,,190.0,FP,high,black,Goalkeeper dives to block the shot.
+frames,C&F_comp,3,save,03:17,3:15,197.0,TP,high,black,Goalkeeper dives to save the shot.
+frames,C&F_comp,3,save,03:40,3:39,220.0,TP,high,black,Goalkeeper catches and secures the shot.
+frames,C&F_comp,3,save,03:50,3:51,230.0,TP,high,black,Goalkeeper dives to the left to push the ball away.
+frames,C&F_comp,3,save,04:10,,250.0,FP,high,black,Goalkeeper dives forward to save the ball.
+frames,C&F_comp,3,save,04:27,4:25,267.0,TP,high,black,Goalkeeper dives to make the save.
+frames,C&F_comp,3,save,05:23,5:22,323.0,TP,high,black,Goalkeeper dives low to the left to save the shot.
+frames,C&F_comp,3,save,05:35,,335.0,FP,high,black,Goalkeeper dives to block and save the shot.
+frames,C&F_comp,3,save,,1:01,61.0,FN,,black,missed by AI
+frames,C&F_comp,3,save,,3:35,215.0,FN,,black,missed by AI
+frames,C&F_comp,3,save,,3:48,228.0,FN,,black,missed by AI
+frames,C&F_comp,3,save,,3:57,237.0,FN,,black,missed by AI
+frames,C&F_comp,3,save,,4:16,256.0,FN,,black,missed by AI
+frames,C&F_comp,3,save,,4:18,258.0,FN,,black,missed by AI
+frames,C&F_comp,3,save,,4:29,269.0,FN,,black,missed by AI
+frames,C&F_comp,3,save,,4:34,274.0,FN,,black,missed by AI
+frames,C&F_comp,3,save,,5:06,306.0,FN,,black,missed by AI
+frames,C&F_comp,3,save,,5:25,325.0,FN,,black,missed by AI
+frames,C&F_comp,3,turnover,,0:22,22.0,FN,,grey,missed by AI
+frames,SSG_4_comp,1,shot,00:14,,14.0,FP,high,pink,Pink player takes a shot toward the top-right goal that misses wide.
+frames,SSG_4_comp,1,shot,00:27,0:30,27.0,TP,high,white,White player shoots toward the bottom-left goal.
+frames,SSG_4_comp,1,shot,00:39,0:38,39.0,TP,high,pink,Pink player strikes a shot toward the top-right goal.
+frames,SSG_4_comp,1,shot,00:53,,53.0,FP,high,white,White player takes a shot at the bottom-left goal that misses wide.
+frames,SSG_4_comp,1,shot,01:03,1:01,63.0,TP,high,white,White player strikes a shot toward the bottom-left goal.
+frames,SSG_4_comp,1,shot,02:08,,128.0,FP,high,pink,Pink player takes a shot toward the top-right goal that sails off target.
+frames,SSG_4_comp,1,shot,02:27,,147.0,FP,high,pink,Pink player shoots toward the top-right goal.
+frames,SSG_4_comp,1,shot,02:38,,158.0,FP,medium,pink,Pink player takes a shot that misses wide of the top-right goal.
+frames,SSG_4_comp,1,shot,02:48,,168.0,FP,high,white,White player takes a shot toward the bottom-left goal.
+frames,SSG_4_comp,1,shot,03:01,,181.0,FP,high,pink,Pink player strikes a shot on goal from the right side.
+frames,SSG_4_comp,1,shot,03:08,3:06,188.0,TP,high,white,White player strikes a low shot toward the bottom-left goal.
+frames,SSG_4_comp,1,shot,03:46,,226.0,FP,high,green,Green player shoots toward the bottom-left goal but misses wide.
+frames,SSG_4_comp,1,shot,03:58,,238.0,FP,high,green,Green player shoots toward the bottom-left goal.
+frames,SSG_4_comp,1,shot,04:08,4:08,248.0,TP,high,pink,Pink player shoots toward the top-right goal.
+frames,SSG_4_comp,1,shot,04:33,,273.0,FP,high,green,Green player shoots toward the bottom-left goal but the attempt misses wide.
+frames,SSG_4_comp,1,shot,05:09,,309.0,FP,medium,green,Green player takes a long-range shot that rolls wide of the bottom-left frame.
+frames,SSG_4_comp,1,shot,05:23,5:22,323.0,TP,high,green,Green player takes a shot toward the bottom-left goal.
+frames,SSG_4_comp,1,shot,05:33,5:35,333.0,TP,high,green,Green player shoots from the right side toward the bottom-left goal.
+frames,SSG_4_comp,1,shot,05:52,,352.0,FP,high,pink,Pink player strikes a shot toward the top-right goal.
+frames,SSG_4_comp,1,shot,,1:20,80.0,FN,,pink,missed by AI
+frames,SSG_4_comp,1,shot,,1:37,97.0,FN,,pink,missed by AI
+frames,SSG_4_comp,1,shot,,1:48,108.0,FN,,grey,missed by AI
+frames,SSG_4_comp,1,shot,,1:58,118.0,FN,,grey,missed by AI
+frames,SSG_4_comp,1,shot,,2:15,135.0,FN,,pink,missed by AI
+frames,SSG_4_comp,1,shot,,3:50,230.0,FN,,pink,missed by AI
+frames,SSG_4_comp,1,shot,,4:20,260.0,FN,,pink,missed by AI
+frames,SSG_4_comp,1,shot,,4:37,277.0,FN,,green,missed by AI
+frames,SSG_4_comp,1,shot,,5:24,324.0,FN,,pink,missed by AI
+frames,SSG_4_comp,1,shot_on_target,00:27,0:30,27.0,TP,high,white,White player places the shot on target into the bottom-left net.
+frames,SSG_4_comp,1,shot_on_target,00:39,,39.0,FP,high,pink,Pink player puts a shot on target toward the top-right goal.
+frames,SSG_4_comp,1,shot_on_target,01:03,1:01,63.0,TP,high,white,White player's shot is directed on frame toward the bottom-left goal.
+frames,SSG_4_comp,1,shot_on_target,02:27,,147.0,FP,high,pink,Pink player puts a low shot on target toward the top-right corner.
+frames,SSG_4_comp,1,shot_on_target,02:48,,168.0,FP,high,white,White player puts the shot on frame into the bottom-left net.
+frames,SSG_4_comp,1,shot_on_target,03:01,,181.0,FP,high,pink,Pink player's shot is on target toward the top-right goal.
+frames,SSG_4_comp,1,shot_on_target,03:08,3:06,188.0,TP,high,white,White player's shot is on target toward the bottom corner.
+frames,SSG_4_comp,1,shot_on_target,03:58,,238.0,FP,high,green,Green player puts the shot into the bottom-left goal.
+frames,SSG_4_comp,1,shot_on_target,04:08,,248.0,FP,high,pink,Pink player's shot is on target toward the top-right frame.
+frames,SSG_4_comp,1,shot_on_target,05:23,5:22,323.0,TP,high,green,Green player directs the shot on frame toward the bottom-left goal.
+frames,SSG_4_comp,1,shot_on_target,05:33,5:35,333.0,TP,high,green,Green player's shot finds the corner of the bottom-left net.
+frames,SSG_4_comp,1,shot_on_target,05:52,,352.0,FP,high,pink,Pink player's shot hits the net of the top-right goal.
+frames,SSG_4_comp,1,shot_on_target,,1:20,80.0,FN,,pink,missed by AI
+frames,SSG_4_comp,1,shot_on_target,,1:48,108.0,FN,,grey,missed by AI
+frames,SSG_4_comp,1,shot_on_target,,1:58,118.0,FN,,grey,missed by AI
+frames,SSG_4_comp,1,shot_on_target,,3:50,230.0,FN,,pink,missed by AI
+frames,SSG_4_comp,1,shot_on_target,,4:20,260.0,FN,,pink,missed by AI
+frames,SSG_4_comp,1,shot_on_target,,4:37,277.0,FN,,green,missed by AI
+frames,SSG_4_comp,1,shot_on_target,,5:24,324.0,FN,,pink,missed by AI
+frames,SSG_4_comp,1,goal,00:27,0:30,27.0,TP,high,white,White player scores into the bottom-left goal.
+frames,SSG_4_comp,1,goal,02:48,,168.0,FP,high,white,White player scores into the bottom-left goal.
+frames,SSG_4_comp,1,goal,03:58,,238.0,FP,high,green,Green player scores into the bottom-left goal.
+frames,SSG_4_comp,1,goal,05:33,,333.0,FP,high,green,Green player scores into the bottom-left goal.
+frames,SSG_4_comp,1,goal,05:52,,352.0,FP,high,pink,Pink player scores into the top-right goal.
+frames,SSG_4_comp,1,goal,,1:01,61.0,FN,,pink,missed by AI
+frames,SSG_4_comp,1,goal,,1:20,80.0,FN,,pink,missed by AI
+frames,SSG_4_comp,1,goal,,1:58,118.0,FN,,grey,missed by AI
+frames,SSG_4_comp,1,goal,,3:06,186.0,FN,,pink,missed by AI
+frames,SSG_4_comp,1,goal,,3:50,230.0,FN,,pink,missed by AI
+frames,SSG_4_comp,1,goal,,4:20,260.0,FN,,pink,missed by AI
+frames,SSG_4_comp,1,goal,,4:37,277.0,FN,,green,missed by AI
+frames,SSG_4_comp,1,goal,,5:24,324.0,FN,,pink,missed by AI
+frames,SSG_4_comp,1,save,00:39,,39.0,FP,high,white,"Goalkeeper makes a save, blocking the shot from crossing the goal line."
+frames,SSG_4_comp,1,save,01:03,,63.0,FP,high,pink,Goalkeeper dives to make a save at the bottom-left goal.
+frames,SSG_4_comp,1,save,02:27,,147.0,FP,high,white,Goalkeeper gets down to make a save at the top-right goal.
+frames,SSG_4_comp,1,save,03:01,,181.0,FP,high,white,Goalkeeper dives to parry the shot wide of the top-right goal.
+frames,SSG_4_comp,1,save,03:08,,188.0,FP,high,pink,Goalkeeper drops to the grass to block the low shot.
+frames,SSG_4_comp,1,save,04:08,,248.0,FP,high,green,Goalkeeper makes a stop to deny the Pink shot.
+frames,SSG_4_comp,1,save,05:23,5:22,323.0,TP,high,pink,Goalkeeper drops down to make a save at the bottom-left goal.
+frames,SSG_4_comp,1,save,,1:48,108.0,FN,,grey,missed by AI
+frames,SSG_4_comp,1,save,,5:35,335.0,FN,,pink,missed by AI
+frames,SSG_4_comp,1,turnover,00:37,,37.0,FP,medium,white,White player turns over possession as Pink intercepts the ball.
+frames,SSG_4_comp,1,turnover,,0:23,23.0,FN,,pink,missed by AI
+frames,SSG_4_comp,1,turnover,,0:27,27.0,FN,,grey,missed by AI
+frames,SSG_4_comp,1,turnover,,1:00,60.0,FN,,grey,missed by AI
+frames,SSG_4_comp,1,turnover,,1:26,86.0,FN,,grey,missed by AI
+frames,SSG_4_comp,1,turnover,,1:36,96.0,FN,,grey,missed by AI
+frames,SSG_4_comp,1,turnover,,1:41,101.0,FN,,pink,missed by AI
+frames,SSG_4_comp,1,turnover,,1:48,108.0,FN,,grey,missed by AI
+frames,SSG_4_comp,1,turnover,,2:25,145.0,FN,,grey,missed by AI
+frames,SSG_4_comp,1,turnover,,2:44,164.0,FN,,pink,missed by AI
+frames,SSG_4_comp,1,turnover,,2:45,165.0,FN,,grey,missed by AI
+frames,SSG_4_comp,1,turnover,,3:03,183.0,FN,,pink,missed by AI
+frames,SSG_4_comp,1,turnover,,3:03,183.0,FN,,grey,missed by AI
+frames,SSG_4_comp,1,turnover,,3:49,229.0,FN,,green,missed by AI
+frames,SSG_4_comp,1,turnover,,4:28,268.0,FN,,green,missed by AI
+frames,SSG_4_comp,1,turnover,,4:36,276.0,FN,,pink,missed by AI
+frames,SSG_4_comp,1,turnover,,4:55,295.0,FN,,green,missed by AI
+frames,SSG_4_comp,1,turnover,,5:17,317.0,FN,,pink,missed by AI
+frames,SSG_4_comp,1,turnover,,5:19,319.0,FN,,green,missed by AI
+frames,SSG_4_comp,1,turnover,,5:45,345.0,FN,,pink,missed by AI
+frames,SSG_4_comp,2,shot,00:28,0:30,28.0,TP,high,White,White attacker drives into the penalty area and strikes a shot toward the left goal.
+frames,SSG_4_comp,2,shot,02:08,,128.0,FP,high,Pink,Pink forward takes a shot toward the right goal frame.
+frames,SSG_4_comp,2,shot,05:22,5:22,322.0,TP,high,Green,Green player shoots from distance toward the left goal.
+frames,SSG_4_comp,2,shot,05:33,5:35,333.0,TP,medium,Green,Green attacker strikes toward the left goal but the shot flies wide of the frame.
+frames,SSG_4_comp,2,shot,,0:38,38.0,FN,,grey,missed by AI
+frames,SSG_4_comp,2,shot,,1:01,61.0,FN,,pink,missed by AI
+frames,SSG_4_comp,2,shot,,1:20,80.0,FN,,pink,missed by AI
+frames,SSG_4_comp,2,shot,,1:37,97.0,FN,,pink,missed by AI
+frames,SSG_4_comp,2,shot,,1:48,108.0,FN,,grey,missed by AI
+frames,SSG_4_comp,2,shot,,1:58,118.0,FN,,grey,missed by AI
+frames,SSG_4_comp,2,shot,,2:15,135.0,FN,,pink,missed by AI
+frames,SSG_4_comp,2,shot,,3:06,186.0,FN,,pink,missed by AI
+frames,SSG_4_comp,2,shot,,3:50,230.0,FN,,pink,missed by AI
+frames,SSG_4_comp,2,shot,,4:08,248.0,FN,,green,missed by AI
+frames,SSG_4_comp,2,shot,,4:20,260.0,FN,,pink,missed by AI
+frames,SSG_4_comp,2,shot,,4:37,277.0,FN,,green,missed by AI
+frames,SSG_4_comp,2,shot,,5:24,324.0,FN,,pink,missed by AI
+frames,SSG_4_comp,2,shot_on_target,00:28,0:30,28.0,TP,high,White,The shot from the White attacker is on frame and beats the goalkeeper into the net.
+frames,SSG_4_comp,2,shot_on_target,02:08,,128.0,FP,high,Pink,The strike from Pink is directed on target toward the right goal.
+frames,SSG_4_comp,2,shot_on_target,05:22,5:22,322.0,TP,high,Green,The shot from the Green player travels on target forcing a diving stop.
+frames,SSG_4_comp,2,shot_on_target,,1:01,61.0,FN,,pink,missed by AI
+frames,SSG_4_comp,2,shot_on_target,,1:20,80.0,FN,,pink,missed by AI
+frames,SSG_4_comp,2,shot_on_target,,1:48,108.0,FN,,grey,missed by AI
+frames,SSG_4_comp,2,shot_on_target,,1:58,118.0,FN,,grey,missed by AI
+frames,SSG_4_comp,2,shot_on_target,,3:06,186.0,FN,,pink,missed by AI
+frames,SSG_4_comp,2,shot_on_target,,3:50,230.0,FN,,pink,missed by AI
+frames,SSG_4_comp,2,shot_on_target,,4:20,260.0,FN,,pink,missed by AI
+frames,SSG_4_comp,2,shot_on_target,,4:37,277.0,FN,,green,missed by AI
+frames,SSG_4_comp,2,shot_on_target,,5:24,324.0,FN,,pink,missed by AI
+frames,SSG_4_comp,2,shot_on_target,,5:35,335.0,FN,,pink,missed by AI
+frames,SSG_4_comp,2,goal,00:28,0:30,28.0,TP,high,White,White attacker scores into the bottom corner of the left goal.
+frames,SSG_4_comp,2,goal,,1:01,61.0,FN,,pink,missed by AI
+frames,SSG_4_comp,2,goal,,1:20,80.0,FN,,pink,missed by AI
+frames,SSG_4_comp,2,goal,,1:58,118.0,FN,,grey,missed by AI
+frames,SSG_4_comp,2,goal,,3:06,186.0,FN,,pink,missed by AI
+frames,SSG_4_comp,2,goal,,3:50,230.0,FN,,pink,missed by AI
+frames,SSG_4_comp,2,goal,,4:20,260.0,FN,,pink,missed by AI
+frames,SSG_4_comp,2,goal,,4:37,277.0,FN,,green,missed by AI
+frames,SSG_4_comp,2,goal,,5:24,324.0,FN,,pink,missed by AI
+frames,SSG_4_comp,2,save,02:08,,128.0,FP,high,White,The goalkeeper defending the right goal blocks and secures the shot from the Pink attacker.
+frames,SSG_4_comp,2,save,05:22,5:22,322.0,TP,high,Pink,The goalkeeper defending the left goal dives to make a low save on the Green player's effort.
+frames,SSG_4_comp,2,save,,1:48,108.0,FN,,grey,missed by AI
+frames,SSG_4_comp,2,save,,5:35,335.0,FN,,pink,missed by AI
+frames,SSG_4_comp,2,turnover,,0:23,23.0,FN,,pink,missed by AI
+frames,SSG_4_comp,2,turnover,,0:27,27.0,FN,,grey,missed by AI
+frames,SSG_4_comp,2,turnover,,1:00,60.0,FN,,grey,missed by AI
+frames,SSG_4_comp,2,turnover,,1:26,86.0,FN,,grey,missed by AI
+frames,SSG_4_comp,2,turnover,,1:36,96.0,FN,,grey,missed by AI
+frames,SSG_4_comp,2,turnover,,1:41,101.0,FN,,pink,missed by AI
+frames,SSG_4_comp,2,turnover,,1:48,108.0,FN,,grey,missed by AI
+frames,SSG_4_comp,2,turnover,,2:25,145.0,FN,,grey,missed by AI
+frames,SSG_4_comp,2,turnover,,2:44,164.0,FN,,pink,missed by AI
+frames,SSG_4_comp,2,turnover,,2:45,165.0,FN,,grey,missed by AI
+frames,SSG_4_comp,2,turnover,,3:03,183.0,FN,,pink,missed by AI
+frames,SSG_4_comp,2,turnover,,3:03,183.0,FN,,grey,missed by AI
+frames,SSG_4_comp,2,turnover,,3:49,229.0,FN,,green,missed by AI
+frames,SSG_4_comp,2,turnover,,4:28,268.0,FN,,green,missed by AI
+frames,SSG_4_comp,2,turnover,,4:36,276.0,FN,,pink,missed by AI
+frames,SSG_4_comp,2,turnover,,4:55,295.0,FN,,green,missed by AI
+frames,SSG_4_comp,2,turnover,,5:17,317.0,FN,,pink,missed by AI
+frames,SSG_4_comp,2,turnover,,5:19,319.0,FN,,green,missed by AI
+frames,SSG_4_comp,2,turnover,,5:45,345.0,FN,,pink,missed by AI
+frames,SSG_4_comp,3,shot,00:28,0:30,28.0,TP,high,pink,Pink attacker takes a low shot towards the bottom-left goal.
+frames,SSG_4_comp,3,shot,04:08,4:08,248.0,TP,high,green,Green winger strikes the ball toward the right goal.
+frames,SSG_4_comp,3,shot,05:24,5:24,324.0,TP,high,green,Green attacker shoots low towards the bottom-left goal.
+frames,SSG_4_comp,3,shot,,0:38,38.0,FN,,grey,missed by AI
+frames,SSG_4_comp,3,shot,,1:01,61.0,FN,,pink,missed by AI
+frames,SSG_4_comp,3,shot,,1:20,80.0,FN,,pink,missed by AI
+frames,SSG_4_comp,3,shot,,1:37,97.0,FN,,pink,missed by AI
+frames,SSG_4_comp,3,shot,,1:48,108.0,FN,,grey,missed by AI
+frames,SSG_4_comp,3,shot,,1:58,118.0,FN,,grey,missed by AI
+frames,SSG_4_comp,3,shot,,2:15,135.0,FN,,pink,missed by AI
+frames,SSG_4_comp,3,shot,,3:06,186.0,FN,,pink,missed by AI
+frames,SSG_4_comp,3,shot,,3:50,230.0,FN,,pink,missed by AI
+frames,SSG_4_comp,3,shot,,4:20,260.0,FN,,pink,missed by AI
+frames,SSG_4_comp,3,shot,,4:37,277.0,FN,,green,missed by AI
+frames,SSG_4_comp,3,shot,,5:22,322.0,FN,,green,missed by AI
+frames,SSG_4_comp,3,shot,,5:35,335.0,FN,,pink,missed by AI
+frames,SSG_4_comp,3,shot_on_target,00:28,0:30,28.0,TP,high,pink,Pink attacker's strike is directed on target into the bottom corner.
+frames,SSG_4_comp,3,shot_on_target,04:08,,248.0,FP,high,green,Shot travels cleanly toward the goal frame.
+frames,SSG_4_comp,3,shot_on_target,05:24,5:24,324.0,TP,high,green,Green player's shot is on target towards the bottom corner.
+frames,SSG_4_comp,3,shot_on_target,,1:01,61.0,FN,,pink,missed by AI
+frames,SSG_4_comp,3,shot_on_target,,1:20,80.0,FN,,pink,missed by AI
+frames,SSG_4_comp,3,shot_on_target,,1:48,108.0,FN,,grey,missed by AI
+frames,SSG_4_comp,3,shot_on_target,,1:58,118.0,FN,,grey,missed by AI
+frames,SSG_4_comp,3,shot_on_target,,3:06,186.0,FN,,pink,missed by AI
+frames,SSG_4_comp,3,shot_on_target,,3:50,230.0,FN,,pink,missed by AI
+frames,SSG_4_comp,3,shot_on_target,,4:20,260.0,FN,,pink,missed by AI
+frames,SSG_4_comp,3,shot_on_target,,4:37,277.0,FN,,green,missed by AI
+frames,SSG_4_comp,3,shot_on_target,,5:22,322.0,FN,,green,missed by AI
+frames,SSG_4_comp,3,shot_on_target,,5:35,335.0,FN,,pink,missed by AI
+frames,SSG_4_comp,3,goal,00:28,0:30,28.0,TP,high,pink,Pink attacker scores as the ball beats the goalkeeper into the net.
+frames,SSG_4_comp,3,goal,04:08,,248.0,FP,high,green,Green attacker scores into the right goal.
+frames,SSG_4_comp,3,goal,,1:01,61.0,FN,,pink,missed by AI
+frames,SSG_4_comp,3,goal,,1:20,80.0,FN,,pink,missed by AI
+frames,SSG_4_comp,3,goal,,1:58,118.0,FN,,grey,missed by AI
+frames,SSG_4_comp,3,goal,,3:06,186.0,FN,,pink,missed by AI
+frames,SSG_4_comp,3,goal,,3:50,230.0,FN,,pink,missed by AI
+frames,SSG_4_comp,3,goal,,4:20,260.0,FN,,pink,missed by AI
+frames,SSG_4_comp,3,goal,,4:37,277.0,FN,,green,missed by AI
+frames,SSG_4_comp,3,goal,,5:24,324.0,FN,,pink,missed by AI
+frames,SSG_4_comp,3,save,05:25,5:22,325.0,TP,high,pink,Goalkeeper dives low to parry and hold the shot from crossing the line.
+frames,SSG_4_comp,3,save,,1:48,108.0,FN,,grey,missed by AI
+frames,SSG_4_comp,3,save,,5:35,335.0,FN,,pink,missed by AI
+frames,SSG_4_comp,3,turnover,00:24,0:23,24.0,TP,medium,white,White player loses possession in the central midfield area to an intercepting pink player.
+frames,SSG_4_comp,3,turnover,,0:27,27.0,FN,,grey,missed by AI
+frames,SSG_4_comp,3,turnover,,1:00,60.0,FN,,grey,missed by AI
+frames,SSG_4_comp,3,turnover,,1:26,86.0,FN,,grey,missed by AI
+frames,SSG_4_comp,3,turnover,,1:36,96.0,FN,,grey,missed by AI
+frames,SSG_4_comp,3,turnover,,1:41,101.0,FN,,pink,missed by AI
+frames,SSG_4_comp,3,turnover,,1:48,108.0,FN,,grey,missed by AI
+frames,SSG_4_comp,3,turnover,,2:25,145.0,FN,,grey,missed by AI
+frames,SSG_4_comp,3,turnover,,2:44,164.0,FN,,pink,missed by AI
+frames,SSG_4_comp,3,turnover,,2:45,165.0,FN,,grey,missed by AI
+frames,SSG_4_comp,3,turnover,,3:03,183.0,FN,,pink,missed by AI
+frames,SSG_4_comp,3,turnover,,3:03,183.0,FN,,grey,missed by AI
+frames,SSG_4_comp,3,turnover,,3:49,229.0,FN,,green,missed by AI
+frames,SSG_4_comp,3,turnover,,4:28,268.0,FN,,green,missed by AI
+frames,SSG_4_comp,3,turnover,,4:36,276.0,FN,,pink,missed by AI
+frames,SSG_4_comp,3,turnover,,4:55,295.0,FN,,green,missed by AI
+frames,SSG_4_comp,3,turnover,,5:17,317.0,FN,,pink,missed by AI
+frames,SSG_4_comp,3,turnover,,5:19,319.0,FN,,green,missed by AI
+frames,SSG_4_comp,3,turnover,,5:45,345.0,FN,,pink,missed by AI
+gemini_webapp,C&F_comp,1,shot,00:12,0:14,12.0,TP,high,White,Forward runs onto the pass and shoots low toward goal.
+gemini_webapp,C&F_comp,1,shot,00:22,,22.0,FP,high,White,Attacker follows through with a first-time strike toward the target.
+gemini_webapp,C&F_comp,1,shot,00:36,0:37,36.0,TP,high,White,Central attacker takes a direct strike toward goal.
+gemini_webapp,C&F_comp,1,shot,00:54,0:53,54.0,TP,high,White,Attacking runner strikes the ball first-time.
+gemini_webapp,C&F_comp,1,shot,01:11,1:10,71.0,TP,high,White,Attacker takes a low shot toward the net.
+gemini_webapp,C&F_comp,1,shot,01:35,1:34,95.0,TP,high,White,Running forward hits a one-touch shot.
+gemini_webapp,C&F_comp,1,shot,01:55,1:55,115.0,TP,high,White,Attacker takes a direct shot at the goal frame.
+gemini_webapp,C&F_comp,1,shot,02:58,3:00,178.0,TP,high,White,First-time half-volley struck toward the goal.
+gemini_webapp,C&F_comp,1,shot,03:10,3:08,190.0,TP,high,White,Inside runner hits a shot toward the goal frame.
+gemini_webapp,C&F_comp,1,shot,03:40,3:40,220.0,TP,high,White,Forward strikes first-time toward the target.
+gemini_webapp,C&F_comp,1,shot,03:50,3:51,230.0,TP,high,White,Attacker follows through with a low shot.
+gemini_webapp,C&F_comp,1,shot,04:17,4:16,257.0,TP,high,White,Trailing player meets the ball with a direct strike.
+gemini_webapp,C&F_comp,1,shot,04:27,4:25,267.0,TP,high,White,Central player takes a first-time strike.
+gemini_webapp,C&F_comp,1,shot,04:53,4:53,293.0,TP,high,White,Runner connects with a side-foot shot.
+gemini_webapp,C&F_comp,1,shot,05:08,5:06,308.0,TP,high,White,Attacker follows through with a first-time shot.
+gemini_webapp,C&F_comp,1,shot,05:23,5:22,323.0,TP,high,White,Forward takes a first-time strike toward goal.
+gemini_webapp,C&F_comp,1,shot,05:34,5:33,334.0,TP,high,White,Attacker curls a low shot directed at the goal frame.
+gemini_webapp,C&F_comp,1,shot,,0:03,3.0,FN,,grey,missed by AI
+gemini_webapp,C&F_comp,1,shot,,0:18,18.0,FN,,grey,missed by AI
+gemini_webapp,C&F_comp,1,shot,,0:40,40.0,FN,,black,missed by AI
+gemini_webapp,C&F_comp,1,shot,,0:43,43.0,FN,,grey,missed by AI
+gemini_webapp,C&F_comp,1,shot,,0:57,57.0,FN,,grey,missed by AI
+gemini_webapp,C&F_comp,1,shot,,1:01,61.0,FN,,black,missed by AI
+gemini_webapp,C&F_comp,1,shot,,1:15,75.0,FN,,grey,missed by AI
+gemini_webapp,C&F_comp,1,shot,,1:30,90.0,FN,,grey,missed by AI
+gemini_webapp,C&F_comp,1,shot,,1:46,106.0,FN,,grey,missed by AI
+gemini_webapp,C&F_comp,1,shot,,1:51,111.0,FN,,black,missed by AI
+gemini_webapp,C&F_comp,1,shot,,2:51,171.0,FN,,grey,missed by AI
+gemini_webapp,C&F_comp,1,shot,,2:55,175.0,FN,,grey,missed by AI
+gemini_webapp,C&F_comp,1,shot,,3:12,192.0,FN,,grey,missed by AI
+gemini_webapp,C&F_comp,1,shot,,3:15,195.0,FN,,black,missed by AI
+gemini_webapp,C&F_comp,1,shot,,3:32,212.0,FN,,grey,missed by AI
+gemini_webapp,C&F_comp,1,shot,,3:35,215.0,FN,,black,missed by AI
+gemini_webapp,C&F_comp,1,shot,,3:39,219.0,FN,,black,missed by AI
+gemini_webapp,C&F_comp,1,shot,,3:48,228.0,FN,,black,missed by AI
+gemini_webapp,C&F_comp,1,shot,,3:57,237.0,FN,,black,missed by AI
+gemini_webapp,C&F_comp,1,shot,,3:59,239.0,FN,,grey,missed by AI
+gemini_webapp,C&F_comp,1,shot,,4:09,249.0,FN,,grey,missed by AI
+gemini_webapp,C&F_comp,1,shot,,4:12,252.0,FN,,grey,missed by AI
+gemini_webapp,C&F_comp,1,shot,,4:18,258.0,FN,,black,missed by AI
+gemini_webapp,C&F_comp,1,shot,,4:29,269.0,FN,,black,missed by AI
+gemini_webapp,C&F_comp,1,shot,,4:34,274.0,FN,,black,missed by AI
+gemini_webapp,C&F_comp,1,shot,,4:42,282.0,FN,,grey,missed by AI
+gemini_webapp,C&F_comp,1,shot,,5:02,302.0,FN,,grey,missed by AI
+gemini_webapp,C&F_comp,1,shot,,5:10,310.0,FN,,grey,missed by AI
+gemini_webapp,C&F_comp,1,shot,,5:18,318.0,FN,,grey,missed by AI
+gemini_webapp,C&F_comp,1,shot,,5:25,325.0,FN,,black,missed by AI
+gemini_webapp,C&F_comp,1,shot,,5:37,337.0,FN,,grey,missed by AI
+gemini_webapp,C&F_comp,1,shot,,5:41,341.0,FN,,grey,missed by AI
+gemini_webapp,C&F_comp,1,shot_on_target,00:12,,12.0,FP,high,White,Low shot directed cleanly inside the right post.
+gemini_webapp,C&F_comp,1,shot_on_target,00:22,,22.0,FP,high,White,Driven shot on target toward the bottom corner.
+gemini_webapp,C&F_comp,1,shot_on_target,00:36,0:37,36.0,TP,high,White,Shot travels cleanly within the goal frame.
+gemini_webapp,C&F_comp,1,shot_on_target,00:54,0:53,54.0,TP,high,White,Shot on frame heading low toward the near side.
+gemini_webapp,C&F_comp,1,shot_on_target,01:11,1:10,71.0,TP,high,White,Ball struck directly on frame.
+gemini_webapp,C&F_comp,1,shot_on_target,01:35,1:34,95.0,TP,high,White,Low driven effort on target.
+gemini_webapp,C&F_comp,1,shot_on_target,02:58,3:00,178.0,TP,high,White,Low strike on target toward the bottom corner.
+gemini_webapp,C&F_comp,1,shot_on_target,03:10,,190.0,FP,high,White,Shot on target heading inside the post.
+gemini_webapp,C&F_comp,1,shot_on_target,03:40,3:40,220.0,TP,high,White,Driven effort traveling cleanly on target.
+gemini_webapp,C&F_comp,1,shot_on_target,03:50,3:51,230.0,TP,high,White,Low shot traveling on frame.
+gemini_webapp,C&F_comp,1,shot_on_target,04:17,4:16,257.0,TP,high,White,Ball struck directly on frame.
+gemini_webapp,C&F_comp,1,shot_on_target,04:27,4:25,267.0,TP,high,White,Shot on target heading toward the bottom corner.
+gemini_webapp,C&F_comp,1,shot_on_target,04:53,,293.0,FP,high,White,Shot traveling on target within the frame.
+gemini_webapp,C&F_comp,1,shot_on_target,05:08,5:06,308.0,TP,high,White,Low strike directed on target inside the post.
+gemini_webapp,C&F_comp,1,shot_on_target,05:23,5:22,323.0,TP,high,White,Hard low shot traveling inside the frame.
+gemini_webapp,C&F_comp,1,shot_on_target,05:34,5:33,334.0,TP,high,White,Ball heading low toward the near side of the net.
+gemini_webapp,C&F_comp,1,shot_on_target,,0:18,18.0,FN,,grey,missed by AI
+gemini_webapp,C&F_comp,1,shot_on_target,,0:40,40.0,FN,,black,missed by AI
+gemini_webapp,C&F_comp,1,shot_on_target,,0:43,43.0,FN,,grey,missed by AI
+gemini_webapp,C&F_comp,1,shot_on_target,,1:01,61.0,FN,,black,missed by AI
+gemini_webapp,C&F_comp,1,shot_on_target,,1:15,75.0,FN,,grey,missed by AI
+gemini_webapp,C&F_comp,1,shot_on_target,,1:30,90.0,FN,,grey,missed by AI
+gemini_webapp,C&F_comp,1,shot_on_target,,1:46,106.0,FN,,grey,missed by AI
+gemini_webapp,C&F_comp,1,shot_on_target,,1:51,111.0,FN,,black,missed by AI
+gemini_webapp,C&F_comp,1,shot_on_target,,2:55,175.0,FN,,grey,missed by AI
+gemini_webapp,C&F_comp,1,shot_on_target,,3:15,195.0,FN,,black,missed by AI
+gemini_webapp,C&F_comp,1,shot_on_target,,3:35,215.0,FN,,black,missed by AI
+gemini_webapp,C&F_comp,1,shot_on_target,,3:39,219.0,FN,,black,missed by AI
+gemini_webapp,C&F_comp,1,shot_on_target,,3:48,228.0,FN,,black,missed by AI
+gemini_webapp,C&F_comp,1,shot_on_target,,3:57,237.0,FN,,black,missed by AI
+gemini_webapp,C&F_comp,1,shot_on_target,,3:59,239.0,FN,,grey,missed by AI
+gemini_webapp,C&F_comp,1,shot_on_target,,4:09,249.0,FN,,grey,missed by AI
+gemini_webapp,C&F_comp,1,shot_on_target,,4:12,252.0,FN,,grey,missed by AI
+gemini_webapp,C&F_comp,1,shot_on_target,,4:18,258.0,FN,,black,missed by AI
+gemini_webapp,C&F_comp,1,shot_on_target,,4:29,269.0,FN,,black,missed by AI
+gemini_webapp,C&F_comp,1,shot_on_target,,4:34,274.0,FN,,black,missed by AI
+gemini_webapp,C&F_comp,1,shot_on_target,,5:10,310.0,FN,,grey,missed by AI
+gemini_webapp,C&F_comp,1,shot_on_target,,5:25,325.0,FN,,black,missed by AI
+gemini_webapp,C&F_comp,1,goal,,0:18,18.0,FN,,grey,missed by AI
+gemini_webapp,C&F_comp,1,goal,,0:37,37.0,FN,,grey,missed by AI
+gemini_webapp,C&F_comp,1,goal,,0:43,43.0,FN,,grey,missed by AI
+gemini_webapp,C&F_comp,1,goal,,0:53,53.0,FN,,grey,missed by AI
+gemini_webapp,C&F_comp,1,goal,,1:10,70.0,FN,,grey,missed by AI
+gemini_webapp,C&F_comp,1,goal,,1:15,75.0,FN,,grey,missed by AI
+gemini_webapp,C&F_comp,1,goal,,1:30,90.0,FN,,grey,missed by AI
+gemini_webapp,C&F_comp,1,goal,,1:34,94.0,FN,,grey,missed by AI
+gemini_webapp,C&F_comp,1,goal,,1:46,106.0,FN,,grey,missed by AI
+gemini_webapp,C&F_comp,1,goal,,2:55,175.0,FN,,grey,missed by AI
+gemini_webapp,C&F_comp,1,goal,,3:00,180.0,FN,,grey,missed by AI
+gemini_webapp,C&F_comp,1,goal,,3:40,220.0,FN,,grey,missed by AI
+gemini_webapp,C&F_comp,1,goal,,3:59,239.0,FN,,grey,missed by AI
+gemini_webapp,C&F_comp,1,goal,,4:09,249.0,FN,,grey,missed by AI
+gemini_webapp,C&F_comp,1,goal,,4:12,252.0,FN,,grey,missed by AI
+gemini_webapp,C&F_comp,1,goal,,5:10,310.0,FN,,grey,missed by AI
+gemini_webapp,C&F_comp,1,goal,,5:33,333.0,FN,,grey,missed by AI
+gemini_webapp,C&F_comp,1,save,00:12,,12.0,FP,high,Black (GK),Goalkeeper dives low across to block and smother the shot.
+gemini_webapp,C&F_comp,1,save,00:23,,23.0,FP,high,Black (GK),Goalkeeper dives down to stop the ball from crossing the line.
+gemini_webapp,C&F_comp,1,save,00:37,0:40,37.0,TP,high,Black (GK),Goalkeeper drops quickly to body-block the attempt.
+gemini_webapp,C&F_comp,1,save,00:54,,54.0,FP,high,Black (GK),Goalkeeper makes a diving save to deflect the ball wide.
+gemini_webapp,C&F_comp,1,save,01:12,,72.0,FP,high,Black (GK),Goalkeeper reacts sharply and parries the shot away.
+gemini_webapp,C&F_comp,1,save,01:35,,95.0,FP,high,Black (GK),Goalkeeper drops down to make the stop.
+gemini_webapp,C&F_comp,1,save,02:58,,178.0,FP,high,Black (GK),Goalkeeper extends across to parry the ball wide.
+gemini_webapp,C&F_comp,1,save,03:11,,191.0,FP,high,Black (GK),Goalkeeper dives to make the clean block.
+gemini_webapp,C&F_comp,1,save,03:40,3:39,220.0,TP,high,Black (GK),Goalkeeper dives to parry the shot wide of the net.
+gemini_webapp,C&F_comp,1,save,03:50,3:51,230.0,TP,high,Black (GK),Goalkeeper drops down to save and hold possession.
+gemini_webapp,C&F_comp,1,save,04:17,4:16,257.0,TP,high,Black (GK),Goalkeeper makes a diving save to deny the attempt.
+gemini_webapp,C&F_comp,1,save,04:27,4:25,267.0,TP,high,Black (GK),Goalkeeper dives across to deflect the shot away.
+gemini_webapp,C&F_comp,1,save,04:54,,294.0,FP,high,Black (GK),Goalkeeper drops to body-block and push the ball clear.
+gemini_webapp,C&F_comp,1,save,05:08,5:06,308.0,TP,high,Black (GK),Goalkeeper makes a sharp diving save to deny the goal.
+gemini_webapp,C&F_comp,1,save,05:23,5:22,323.0,TP,high,Black (GK),Goalkeeper extends down to make a clean save.
+gemini_webapp,C&F_comp,1,save,05:34,,334.0,FP,high,Black (GK),Goalkeeper dives low to the ground to parry the ball away.
+gemini_webapp,C&F_comp,1,save,,1:01,61.0,FN,,black,missed by AI
+gemini_webapp,C&F_comp,1,save,,1:51,111.0,FN,,black,missed by AI
+gemini_webapp,C&F_comp,1,save,,3:15,195.0,FN,,black,missed by AI
+gemini_webapp,C&F_comp,1,save,,3:35,215.0,FN,,black,missed by AI
+gemini_webapp,C&F_comp,1,save,,3:48,228.0,FN,,black,missed by AI
+gemini_webapp,C&F_comp,1,save,,3:57,237.0,FN,,black,missed by AI
+gemini_webapp,C&F_comp,1,save,,4:18,258.0,FN,,black,missed by AI
+gemini_webapp,C&F_comp,1,save,,4:29,269.0,FN,,black,missed by AI
+gemini_webapp,C&F_comp,1,save,,4:34,274.0,FN,,black,missed by AI
+gemini_webapp,C&F_comp,1,save,,5:25,325.0,FN,,black,missed by AI
+gemini_webapp,C&F_comp,1,turnover,,0:22,22.0,FN,,grey,missed by AI
+video,C&F_comp,1,shot,00:22,,22.0,FP,high,grey,Grey attacker takes a low shot that goes just wide of the left post.
+video,C&F_comp,1,shot,00:53,0:53,53.0,TP,high,grey,Grey attacker shoots toward the bottom corner.
+video,C&F_comp,1,shot,01:35,1:34,95.0,TP,high,grey,Grey forward strikes a shot on goal from inside the box.
+video,C&F_comp,1,shot,03:00,3:00,180.0,TP,high,grey,Grey attacker takes a shot that flies wide of the right post.
+video,C&F_comp,1,shot,03:40,3:40,220.0,TP,high,grey,Grey player volleys towards the left side of the net.
+video,C&F_comp,1,shot,04:17,4:16,257.0,TP,high,grey,Grey attacker shoots first time on goal.
+video,C&F_comp,1,shot,05:33,5:33,333.0,TP,high,grey,Grey forward drives a low shot toward the near post.
+video,C&F_comp,1,shot,,0:03,3.0,FN,,grey,missed by AI
+video,C&F_comp,1,shot,,0:14,14.0,FN,,grey,missed by AI
+video,C&F_comp,1,shot,,0:18,18.0,FN,,grey,missed by AI
+video,C&F_comp,1,shot,,0:37,37.0,FN,,grey,missed by AI
+video,C&F_comp,1,shot,,0:40,40.0,FN,,black,missed by AI
+video,C&F_comp,1,shot,,0:43,43.0,FN,,grey,missed by AI
+video,C&F_comp,1,shot,,0:57,57.0,FN,,grey,missed by AI
+video,C&F_comp,1,shot,,1:01,61.0,FN,,black,missed by AI
+video,C&F_comp,1,shot,,1:10,70.0,FN,,grey,missed by AI
+video,C&F_comp,1,shot,,1:15,75.0,FN,,grey,missed by AI
+video,C&F_comp,1,shot,,1:30,90.0,FN,,grey,missed by AI
+video,C&F_comp,1,shot,,1:46,106.0,FN,,grey,missed by AI
+video,C&F_comp,1,shot,,1:51,111.0,FN,,black,missed by AI
+video,C&F_comp,1,shot,,1:55,115.0,FN,,grey,missed by AI
+video,C&F_comp,1,shot,,2:51,171.0,FN,,grey,missed by AI
+video,C&F_comp,1,shot,,2:55,175.0,FN,,grey,missed by AI
+video,C&F_comp,1,shot,,3:08,188.0,FN,,grey,missed by AI
+video,C&F_comp,1,shot,,3:12,192.0,FN,,grey,missed by AI
+video,C&F_comp,1,shot,,3:15,195.0,FN,,black,missed by AI
+video,C&F_comp,1,shot,,3:32,212.0,FN,,grey,missed by AI
+video,C&F_comp,1,shot,,3:35,215.0,FN,,black,missed by AI
+video,C&F_comp,1,shot,,3:39,219.0,FN,,black,missed by AI
+video,C&F_comp,1,shot,,3:48,228.0,FN,,black,missed by AI
+video,C&F_comp,1,shot,,3:51,231.0,FN,,black,missed by AI
+video,C&F_comp,1,shot,,3:57,237.0,FN,,black,missed by AI
+video,C&F_comp,1,shot,,3:59,239.0,FN,,grey,missed by AI
+video,C&F_comp,1,shot,,4:09,249.0,FN,,grey,missed by AI
+video,C&F_comp,1,shot,,4:12,252.0,FN,,grey,missed by AI
+video,C&F_comp,1,shot,,4:18,258.0,FN,,black,missed by AI
+video,C&F_comp,1,shot,,4:25,265.0,FN,,black,missed by AI
+video,C&F_comp,1,shot,,4:29,269.0,FN,,black,missed by AI
+video,C&F_comp,1,shot,,4:34,274.0,FN,,black,missed by AI
+video,C&F_comp,1,shot,,4:42,282.0,FN,,grey,missed by AI
+video,C&F_comp,1,shot,,4:53,293.0,FN,,grey,missed by AI
+video,C&F_comp,1,shot,,5:02,302.0,FN,,grey,missed by AI
+video,C&F_comp,1,shot,,5:06,306.0,FN,,black,missed by AI
+video,C&F_comp,1,shot,,5:10,310.0,FN,,grey,missed by AI
+video,C&F_comp,1,shot,,5:18,318.0,FN,,grey,missed by AI
+video,C&F_comp,1,shot,,5:22,322.0,FN,,black,missed by AI
+video,C&F_comp,1,shot,,5:25,325.0,FN,,black,missed by AI
+video,C&F_comp,1,shot,,5:37,337.0,FN,,grey,missed by AI
+video,C&F_comp,1,shot,,5:41,341.0,FN,,grey,missed by AI
+video,C&F_comp,1,shot_on_target,00:53,0:53,53.0,TP,high,grey,Shot on target forces a diving save.
+video,C&F_comp,1,shot_on_target,01:35,1:34,95.0,TP,high,grey,Shot on target is directed at the bottom corner.
+video,C&F_comp,1,shot_on_target,03:40,3:40,220.0,TP,high,grey,Volley travels on target towards the bottom corner.
+video,C&F_comp,1,shot_on_target,04:17,4:16,257.0,TP,high,grey,Shot is on frame toward the lower right corner.
+video,C&F_comp,1,shot_on_target,05:33,5:33,333.0,TP,high,grey,Shot is on target forcing the keeper into action.
+video,C&F_comp,1,shot_on_target,,0:18,18.0,FN,,grey,missed by AI
+video,C&F_comp,1,shot_on_target,,0:37,37.0,FN,,grey,missed by AI
+video,C&F_comp,1,shot_on_target,,0:40,40.0,FN,,black,missed by AI
+video,C&F_comp,1,shot_on_target,,0:43,43.0,FN,,grey,missed by AI
+video,C&F_comp,1,shot_on_target,,1:01,61.0,FN,,black,missed by AI
+video,C&F_comp,1,shot_on_target,,1:10,70.0,FN,,grey,missed by AI
+video,C&F_comp,1,shot_on_target,,1:15,75.0,FN,,grey,missed by AI
+video,C&F_comp,1,shot_on_target,,1:30,90.0,FN,,grey,missed by AI
+video,C&F_comp,1,shot_on_target,,1:46,106.0,FN,,grey,missed by AI
+video,C&F_comp,1,shot_on_target,,1:51,111.0,FN,,black,missed by AI
+video,C&F_comp,1,shot_on_target,,2:55,175.0,FN,,grey,missed by AI
+video,C&F_comp,1,shot_on_target,,3:00,180.0,FN,,grey,missed by AI
+video,C&F_comp,1,shot_on_target,,3:15,195.0,FN,,black,missed by AI
+video,C&F_comp,1,shot_on_target,,3:35,215.0,FN,,black,missed by AI
+video,C&F_comp,1,shot_on_target,,3:39,219.0,FN,,black,missed by AI
+video,C&F_comp,1,shot_on_target,,3:48,228.0,FN,,black,missed by AI
+video,C&F_comp,1,shot_on_target,,3:51,231.0,FN,,black,missed by AI
+video,C&F_comp,1,shot_on_target,,3:57,237.0,FN,,black,missed by AI
+video,C&F_comp,1,shot_on_target,,3:59,239.0,FN,,grey,missed by AI
+video,C&F_comp,1,shot_on_target,,4:09,249.0,FN,,grey,missed by AI
+video,C&F_comp,1,shot_on_target,,4:12,252.0,FN,,grey,missed by AI
+video,C&F_comp,1,shot_on_target,,4:18,258.0,FN,,black,missed by AI
+video,C&F_comp,1,shot_on_target,,4:25,265.0,FN,,black,missed by AI
+video,C&F_comp,1,shot_on_target,,4:29,269.0,FN,,black,missed by AI
+video,C&F_comp,1,shot_on_target,,4:34,274.0,FN,,black,missed by AI
+video,C&F_comp,1,shot_on_target,,5:06,306.0,FN,,black,missed by AI
+video,C&F_comp,1,shot_on_target,,5:10,310.0,FN,,grey,missed by AI
+video,C&F_comp,1,shot_on_target,,5:22,322.0,FN,,black,missed by AI
+video,C&F_comp,1,shot_on_target,,5:25,325.0,FN,,black,missed by AI
+video,C&F_comp,1,goal,,0:18,18.0,FN,,grey,missed by AI
+video,C&F_comp,1,goal,,0:37,37.0,FN,,grey,missed by AI
+video,C&F_comp,1,goal,,0:43,43.0,FN,,grey,missed by AI
+video,C&F_comp,1,goal,,0:53,53.0,FN,,grey,missed by AI
+video,C&F_comp,1,goal,,1:10,70.0,FN,,grey,missed by AI
+video,C&F_comp,1,goal,,1:15,75.0,FN,,grey,missed by AI
+video,C&F_comp,1,goal,,1:30,90.0,FN,,grey,missed by AI
+video,C&F_comp,1,goal,,1:34,94.0,FN,,grey,missed by AI
+video,C&F_comp,1,goal,,1:46,106.0,FN,,grey,missed by AI
+video,C&F_comp,1,goal,,2:55,175.0,FN,,grey,missed by AI
+video,C&F_comp,1,goal,,3:00,180.0,FN,,grey,missed by AI
+video,C&F_comp,1,goal,,3:40,220.0,FN,,grey,missed by AI
+video,C&F_comp,1,goal,,3:59,239.0,FN,,grey,missed by AI
+video,C&F_comp,1,goal,,4:09,249.0,FN,,grey,missed by AI
+video,C&F_comp,1,goal,,4:12,252.0,FN,,grey,missed by AI
+video,C&F_comp,1,goal,,5:10,310.0,FN,,grey,missed by AI
+video,C&F_comp,1,goal,,5:33,333.0,FN,,grey,missed by AI
+video,C&F_comp,1,save,00:54,,54.0,FP,high,black,Black goalkeeper dives low to push the ball wide.
+video,C&F_comp,1,save,01:36,,96.0,FP,high,black,Goalkeeper dives right to parry the shot away.
+video,C&F_comp,1,save,03:41,3:39,221.0,TP,high,black,Goalkeeper dives left to push the low strike wide.
+video,C&F_comp,1,save,04:18,4:18,258.0,TP,high,black,Goalkeeper gets down quickly to block the shot.
+video,C&F_comp,1,save,05:34,,334.0,FP,high,black,Goalkeeper makes a sharp reaction save to deny the shot.
+video,C&F_comp,1,save,,0:40,40.0,FN,,black,missed by AI
+video,C&F_comp,1,save,,1:01,61.0,FN,,black,missed by AI
+video,C&F_comp,1,save,,1:51,111.0,FN,,black,missed by AI
+video,C&F_comp,1,save,,3:15,195.0,FN,,black,missed by AI
+video,C&F_comp,1,save,,3:35,215.0,FN,,black,missed by AI
+video,C&F_comp,1,save,,3:48,228.0,FN,,black,missed by AI
+video,C&F_comp,1,save,,3:51,231.0,FN,,black,missed by AI
+video,C&F_comp,1,save,,3:57,237.0,FN,,black,missed by AI
+video,C&F_comp,1,save,,4:16,256.0,FN,,black,missed by AI
+video,C&F_comp,1,save,,4:25,265.0,FN,,black,missed by AI
+video,C&F_comp,1,save,,4:29,269.0,FN,,black,missed by AI
+video,C&F_comp,1,save,,4:34,274.0,FN,,black,missed by AI
+video,C&F_comp,1,save,,5:06,306.0,FN,,black,missed by AI
+video,C&F_comp,1,save,,5:22,322.0,FN,,black,missed by AI
+video,C&F_comp,1,save,,5:25,325.0,FN,,black,missed by AI
+video,C&F_comp,1,turnover,,0:22,22.0,FN,,grey,missed by AI
+video,C&F_comp,2,shot,00:20,0:18,20.0,TP,high,white,White player takes a shot from outside the penalty area that rolls wide of the left post.
+video,C&F_comp,2,shot,00:37,0:37,37.0,TP,high,white,White player strikes a low shot towards the bottom left corner.
+video,C&F_comp,2,shot,00:54,0:53,54.0,TP,high,white,White player takes a shot towards the bottom right corner.
+video,C&F_comp,2,shot,01:02,1:01,62.0,TP,high,white,White player takes a shot towards goal.
+video,C&F_comp,2,shot,01:18,1:15,78.0,TP,high,white,White player takes a shot that misses wide right of the goal.
+video,C&F_comp,2,shot,01:35,1:34,95.0,TP,high,white,White player takes a shot towards the left side of the goal.
+video,C&F_comp,2,shot,01:47,1:46,107.0,TP,high,white,White player shoots towards the right side of the goal.
+video,C&F_comp,2,shot,03:09,3:08,189.0,TP,high,white,White player takes a shot from the edge of the box.
+video,C&F_comp,2,shot,03:20,,200.0,FP,high,white,White player shoots towards goal.
+video,C&F_comp,2,shot,03:40,3:40,220.0,TP,high,white,White player shoots towards the bottom left corner.
+video,C&F_comp,2,shot,03:50,3:51,230.0,TP,high,white,White player shoots from distance towards goal.
+video,C&F_comp,2,shot,04:17,4:16,257.0,TP,high,white,White player takes a shot from the edge of the area.
+video,C&F_comp,2,shot,04:27,4:25,267.0,TP,high,white,White player shoots low towards the right side of the goal.
+video,C&F_comp,2,shot,04:41,4:42,281.0,TP,high,white,White player hits a powerful shot high and over the crossbar.
+video,C&F_comp,2,shot,04:53,4:53,293.0,TP,high,white,White player shoots wide of the left goalpost.
+video,C&F_comp,2,shot,05:07,5:06,307.0,TP,high,white,White player takes a shot towards the right corner.
+video,C&F_comp,2,shot,05:14,,314.0,FP,high,white,White player shoots towards the left corner of the goal.
+video,C&F_comp,2,shot,05:23,5:22,323.0,TP,high,white,White player strikes a low shot towards the right.
+video,C&F_comp,2,shot,05:34,5:33,334.0,TP,high,white,White player takes a shot from inside the box.
+video,C&F_comp,2,shot,05:42,5:41,342.0,TP,high,white,White player shoots towards goal.
+video,C&F_comp,2,shot,,0:03,3.0,FN,,grey,missed by AI
+video,C&F_comp,2,shot,,0:14,14.0,FN,,grey,missed by AI
+video,C&F_comp,2,shot,,0:40,40.0,FN,,black,missed by AI
+video,C&F_comp,2,shot,,0:43,43.0,FN,,grey,missed by AI
+video,C&F_comp,2,shot,,0:57,57.0,FN,,grey,missed by AI
+video,C&F_comp,2,shot,,1:10,70.0,FN,,grey,missed by AI
+video,C&F_comp,2,shot,,1:30,90.0,FN,,grey,missed by AI
+video,C&F_comp,2,shot,,1:51,111.0,FN,,black,missed by AI
+video,C&F_comp,2,shot,,1:55,115.0,FN,,grey,missed by AI
+video,C&F_comp,2,shot,,2:51,171.0,FN,,grey,missed by AI
+video,C&F_comp,2,shot,,2:55,175.0,FN,,grey,missed by AI
+video,C&F_comp,2,shot,,3:00,180.0,FN,,grey,missed by AI
+video,C&F_comp,2,shot,,3:12,192.0,FN,,grey,missed by AI
+video,C&F_comp,2,shot,,3:15,195.0,FN,,black,missed by AI
+video,C&F_comp,2,shot,,3:32,212.0,FN,,grey,missed by AI
+video,C&F_comp,2,shot,,3:35,215.0,FN,,black,missed by AI
+video,C&F_comp,2,shot,,3:39,219.0,FN,,black,missed by AI
+video,C&F_comp,2,shot,,3:48,228.0,FN,,black,missed by AI
+video,C&F_comp,2,shot,,3:57,237.0,FN,,black,missed by AI
+video,C&F_comp,2,shot,,3:59,239.0,FN,,grey,missed by AI
+video,C&F_comp,2,shot,,4:09,249.0,FN,,grey,missed by AI
+video,C&F_comp,2,shot,,4:12,252.0,FN,,grey,missed by AI
+video,C&F_comp,2,shot,,4:18,258.0,FN,,black,missed by AI
+video,C&F_comp,2,shot,,4:29,269.0,FN,,black,missed by AI
+video,C&F_comp,2,shot,,4:34,274.0,FN,,black,missed by AI
+video,C&F_comp,2,shot,,5:02,302.0,FN,,grey,missed by AI
+video,C&F_comp,2,shot,,5:10,310.0,FN,,grey,missed by AI
+video,C&F_comp,2,shot,,5:18,318.0,FN,,grey,missed by AI
+video,C&F_comp,2,shot,,5:25,325.0,FN,,black,missed by AI
+video,C&F_comp,2,shot,,5:37,337.0,FN,,grey,missed by AI
+video,C&F_comp,2,shot_on_target,00:37,0:37,37.0,TP,high,white,White player's shot is on target towards the bottom corner.
+video,C&F_comp,2,shot_on_target,00:54,0:53,54.0,TP,high,white,White player's shot is aimed low and on target.
+video,C&F_comp,2,shot_on_target,01:02,1:01,62.0,TP,high,white,White player's shot is on target and enters the goal.
+video,C&F_comp,2,shot_on_target,01:35,1:34,95.0,TP,high,white,White player's shot is traveling within the frame of the goal.
+video,C&F_comp,2,shot_on_target,01:47,1:46,107.0,TP,high,white,White player's shot is directed on target.
+video,C&F_comp,2,shot_on_target,03:09,,189.0,FP,high,white,White player's shot is on target and results in a goal.
+video,C&F_comp,2,shot_on_target,03:20,,200.0,FP,high,white,White player's shot is aimed directly on target.
+video,C&F_comp,2,shot_on_target,03:40,3:40,220.0,TP,high,white,White player's shot is heading inside the left post.
+video,C&F_comp,2,shot_on_target,03:50,3:51,230.0,TP,high,white,White player's shot is on target and crosses the line.
+video,C&F_comp,2,shot_on_target,04:17,4:16,257.0,TP,high,white,White player's shot is on target and scores.
+video,C&F_comp,2,shot_on_target,04:27,4:25,267.0,TP,high,white,White player's shot is on target.
+video,C&F_comp,2,shot_on_target,05:07,5:06,307.0,TP,high,white,White player's shot is headed inside the right post.
+video,C&F_comp,2,shot_on_target,05:14,,314.0,FP,high,white,White player's effort is on target.
+video,C&F_comp,2,shot_on_target,05:23,5:22,323.0,TP,high,white,White player's shot is on target.
+video,C&F_comp,2,shot_on_target,05:34,5:33,334.0,TP,high,white,White player's shot is on target and results in a goal.
+video,C&F_comp,2,shot_on_target,05:42,,342.0,FP,high,white,White player's shot is directed on target.
+video,C&F_comp,2,shot_on_target,,0:18,18.0,FN,,grey,missed by AI
+video,C&F_comp,2,shot_on_target,,0:40,40.0,FN,,black,missed by AI
+video,C&F_comp,2,shot_on_target,,0:43,43.0,FN,,grey,missed by AI
+video,C&F_comp,2,shot_on_target,,1:10,70.0,FN,,grey,missed by AI
+video,C&F_comp,2,shot_on_target,,1:15,75.0,FN,,grey,missed by AI
+video,C&F_comp,2,shot_on_target,,1:30,90.0,FN,,grey,missed by AI
+video,C&F_comp,2,shot_on_target,,1:51,111.0,FN,,black,missed by AI
+video,C&F_comp,2,shot_on_target,,2:55,175.0,FN,,grey,missed by AI
+video,C&F_comp,2,shot_on_target,,3:00,180.0,FN,,grey,missed by AI
+video,C&F_comp,2,shot_on_target,,3:15,195.0,FN,,black,missed by AI
+video,C&F_comp,2,shot_on_target,,3:35,215.0,FN,,black,missed by AI
+video,C&F_comp,2,shot_on_target,,3:39,219.0,FN,,black,missed by AI
+video,C&F_comp,2,shot_on_target,,3:48,228.0,FN,,black,missed by AI
+video,C&F_comp,2,shot_on_target,,3:57,237.0,FN,,black,missed by AI
+video,C&F_comp,2,shot_on_target,,3:59,239.0,FN,,grey,missed by AI
+video,C&F_comp,2,shot_on_target,,4:09,249.0,FN,,grey,missed by AI
+video,C&F_comp,2,shot_on_target,,4:12,252.0,FN,,grey,missed by AI
+video,C&F_comp,2,shot_on_target,,4:18,258.0,FN,,black,missed by AI
+video,C&F_comp,2,shot_on_target,,4:29,269.0,FN,,black,missed by AI
+video,C&F_comp,2,shot_on_target,,4:34,274.0,FN,,black,missed by AI
+video,C&F_comp,2,shot_on_target,,5:10,310.0,FN,,grey,missed by AI
+video,C&F_comp,2,shot_on_target,,5:25,325.0,FN,,black,missed by AI
+video,C&F_comp,2,goal,01:02,,62.0,FP,high,white,White player shoots into the bottom left corner of the net.
+video,C&F_comp,2,goal,03:09,,189.0,FP,high,white,White player places a low shot past the goalkeeper into the net.
+video,C&F_comp,2,goal,03:50,,230.0,FP,high,white,White player strikes the ball past the keeper into the corner of the net.
+video,C&F_comp,2,goal,04:17,,257.0,FP,high,white,White player fires a shot into the right corner for a goal.
+video,C&F_comp,2,goal,05:34,5:33,334.0,TP,high,white,White player finishes cleanly into the net for a goal.
+video,C&F_comp,2,goal,,0:18,18.0,FN,,grey,missed by AI
+video,C&F_comp,2,goal,,0:37,37.0,FN,,grey,missed by AI
+video,C&F_comp,2,goal,,0:43,43.0,FN,,grey,missed by AI
+video,C&F_comp,2,goal,,0:53,53.0,FN,,grey,missed by AI
+video,C&F_comp,2,goal,,1:10,70.0,FN,,grey,missed by AI
+video,C&F_comp,2,goal,,1:15,75.0,FN,,grey,missed by AI
+video,C&F_comp,2,goal,,1:30,90.0,FN,,grey,missed by AI
+video,C&F_comp,2,goal,,1:34,94.0,FN,,grey,missed by AI
+video,C&F_comp,2,goal,,1:46,106.0,FN,,grey,missed by AI
+video,C&F_comp,2,goal,,2:55,175.0,FN,,grey,missed by AI
+video,C&F_comp,2,goal,,3:00,180.0,FN,,grey,missed by AI
+video,C&F_comp,2,goal,,3:40,220.0,FN,,grey,missed by AI
+video,C&F_comp,2,goal,,3:59,239.0,FN,,grey,missed by AI
+video,C&F_comp,2,goal,,4:09,249.0,FN,,grey,missed by AI
+video,C&F_comp,2,goal,,4:12,252.0,FN,,grey,missed by AI
+video,C&F_comp,2,goal,,5:10,310.0,FN,,grey,missed by AI
+video,C&F_comp,2,save,00:37,0:40,37.0,TP,high,black,Goalkeeper dives to the right to parry the shot wide.
+video,C&F_comp,2,save,00:54,,54.0,FP,high,black,Goalkeeper dives low to their left to make the save.
+video,C&F_comp,2,save,01:35,,95.0,FP,high,black,Goalkeeper dives to the right to stop the shot.
+video,C&F_comp,2,save,01:47,,107.0,FP,high,black,Goalkeeper dives to the left and pushes the ball away.
+video,C&F_comp,2,save,03:20,,200.0,FP,high,black,Goalkeeper makes a comfortable save holding onto the ball.
+video,C&F_comp,2,save,03:40,3:39,220.0,TP,high,black,Goalkeeper dives right to deflect the shot away.
+video,C&F_comp,2,save,04:27,4:25,267.0,TP,high,black,Goalkeeper gets down quickly to make the save.
+video,C&F_comp,2,save,05:07,5:06,307.0,TP,high,black,Goalkeeper dives right to push the ball away from goal.
+video,C&F_comp,2,save,05:14,,314.0,FP,high,black,Goalkeeper dives to the left to parry the ball away.
+video,C&F_comp,2,save,05:23,5:22,323.0,TP,high,black,Goalkeeper makes a diving save to their right.
+video,C&F_comp,2,save,05:42,,342.0,FP,high,black,Goalkeeper securely catches the shot.
+video,C&F_comp,2,save,,1:01,61.0,FN,,black,missed by AI
+video,C&F_comp,2,save,,1:51,111.0,FN,,black,missed by AI
+video,C&F_comp,2,save,,3:15,195.0,FN,,black,missed by AI
+video,C&F_comp,2,save,,3:35,215.0,FN,,black,missed by AI
+video,C&F_comp,2,save,,3:48,228.0,FN,,black,missed by AI
+video,C&F_comp,2,save,,3:51,231.0,FN,,black,missed by AI
+video,C&F_comp,2,save,,3:57,237.0,FN,,black,missed by AI
+video,C&F_comp,2,save,,4:16,256.0,FN,,black,missed by AI
+video,C&F_comp,2,save,,4:18,258.0,FN,,black,missed by AI
+video,C&F_comp,2,save,,4:29,269.0,FN,,black,missed by AI
+video,C&F_comp,2,save,,4:34,274.0,FN,,black,missed by AI
+video,C&F_comp,2,save,,5:25,325.0,FN,,black,missed by AI
+video,C&F_comp,2,turnover,,0:22,22.0,FN,,grey,missed by AI
+video,C&F_comp,3,shot,00:02,0:03,2.0,TP,high,white,"White player shoots from the edge of the penalty area, sending the ball wide of the post."
+video,C&F_comp,3,shot,00:37,0:37,37.0,TP,high,white,White player takes a first-time shot toward goal.
+video,C&F_comp,3,shot,00:57,0:57,57.0,TP,high,white,White player shoots firmly into the bottom corner of the net.
+video,C&F_comp,3,shot,01:16,1:15,76.0,TP,high,white,White player fires a shot that flies over the crossbar.
+video,C&F_comp,3,shot,01:35,1:34,95.0,TP,high,white,White player strikes the ball toward the target.
+video,C&F_comp,3,shot,01:55,1:55,115.0,TP,high,white,White player's shot misses high over the bar.
+video,C&F_comp,3,shot,03:40,3:40,220.0,TP,high,white,White player takes a low angled shot into the far corner.
+video,C&F_comp,3,shot,03:52,3:51,232.0,TP,high,white,White player shoots over the goal frame.
+video,C&F_comp,3,shot,04:16,4:16,256.0,TP,high,white,White player takes a shot from the top of the box.
+video,C&F_comp,3,shot,04:30,4:29,270.0,TP,high,white,White player strikes the ball on target.
+video,C&F_comp,3,shot,05:09,5:10,309.0,TP,high,white,White player strikes the ball toward goal.
+video,C&F_comp,3,shot,05:25,5:25,325.0,TP,high,white,White player's shot misses wide of the left post.
+video,C&F_comp,3,shot,05:34,5:33,334.0,TP,high,white,White player strikes the ball past the goalkeeper into the net.
+video,C&F_comp,3,shot,,0:14,14.0,FN,,grey,missed by AI
+video,C&F_comp,3,shot,,0:18,18.0,FN,,grey,missed by AI
+video,C&F_comp,3,shot,,0:40,40.0,FN,,black,missed by AI
+video,C&F_comp,3,shot,,0:43,43.0,FN,,grey,missed by AI
+video,C&F_comp,3,shot,,0:53,53.0,FN,,grey,missed by AI
+video,C&F_comp,3,shot,,1:01,61.0,FN,,black,missed by AI
+video,C&F_comp,3,shot,,1:10,70.0,FN,,grey,missed by AI
+video,C&F_comp,3,shot,,1:30,90.0,FN,,grey,missed by AI
+video,C&F_comp,3,shot,,1:46,106.0,FN,,grey,missed by AI
+video,C&F_comp,3,shot,,1:51,111.0,FN,,black,missed by AI
+video,C&F_comp,3,shot,,2:51,171.0,FN,,grey,missed by AI
+video,C&F_comp,3,shot,,2:55,175.0,FN,,grey,missed by AI
+video,C&F_comp,3,shot,,3:00,180.0,FN,,grey,missed by AI
+video,C&F_comp,3,shot,,3:08,188.0,FN,,grey,missed by AI
+video,C&F_comp,3,shot,,3:12,192.0,FN,,grey,missed by AI
+video,C&F_comp,3,shot,,3:15,195.0,FN,,black,missed by AI
+video,C&F_comp,3,shot,,3:32,212.0,FN,,grey,missed by AI
+video,C&F_comp,3,shot,,3:35,215.0,FN,,black,missed by AI
+video,C&F_comp,3,shot,,3:39,219.0,FN,,black,missed by AI
+video,C&F_comp,3,shot,,3:48,228.0,FN,,black,missed by AI
+video,C&F_comp,3,shot,,3:57,237.0,FN,,black,missed by AI
+video,C&F_comp,3,shot,,3:59,239.0,FN,,grey,missed by AI
+video,C&F_comp,3,shot,,4:09,249.0,FN,,grey,missed by AI
+video,C&F_comp,3,shot,,4:12,252.0,FN,,grey,missed by AI
+video,C&F_comp,3,shot,,4:18,258.0,FN,,black,missed by AI
+video,C&F_comp,3,shot,,4:25,265.0,FN,,black,missed by AI
+video,C&F_comp,3,shot,,4:34,274.0,FN,,black,missed by AI
+video,C&F_comp,3,shot,,4:42,282.0,FN,,grey,missed by AI
+video,C&F_comp,3,shot,,4:53,293.0,FN,,grey,missed by AI
+video,C&F_comp,3,shot,,5:02,302.0,FN,,grey,missed by AI
+video,C&F_comp,3,shot,,5:06,306.0,FN,,black,missed by AI
+video,C&F_comp,3,shot,,5:18,318.0,FN,,grey,missed by AI
+video,C&F_comp,3,shot,,5:22,322.0,FN,,black,missed by AI
+video,C&F_comp,3,shot,,5:37,337.0,FN,,grey,missed by AI
+video,C&F_comp,3,shot,,5:41,341.0,FN,,grey,missed by AI
+video,C&F_comp,3,shot_on_target,00:37,0:37,37.0,TP,high,white,White player's shot is directed inside the goal frame.
+video,C&F_comp,3,shot_on_target,00:57,,57.0,FP,high,white,Shot travels on target inside the goal frame.
+video,C&F_comp,3,shot_on_target,01:35,1:34,95.0,TP,high,white,"Shot is on frame, prompting a reaction from the keeper."
+video,C&F_comp,3,shot_on_target,03:40,3:40,220.0,TP,high,white,Shot is heading into the bottom corner of the net.
+video,C&F_comp,3,shot_on_target,04:16,4:16,256.0,TP,high,white,Shot travels on target toward the goalkeeper.
+video,C&F_comp,3,shot_on_target,04:30,4:29,270.0,TP,high,white,Shot is on frame toward the lower corner.
+video,C&F_comp,3,shot_on_target,05:09,5:10,309.0,TP,high,white,Shot is destined for inside the goal frame.
+video,C&F_comp,3,shot_on_target,05:34,5:33,334.0,TP,high,white,Shot travels on target and crosses the line.
+video,C&F_comp,3,shot_on_target,,0:18,18.0,FN,,grey,missed by AI
+video,C&F_comp,3,shot_on_target,,0:40,40.0,FN,,black,missed by AI
+video,C&F_comp,3,shot_on_target,,0:43,43.0,FN,,grey,missed by AI
+video,C&F_comp,3,shot_on_target,,0:53,53.0,FN,,grey,missed by AI
+video,C&F_comp,3,shot_on_target,,1:01,61.0,FN,,black,missed by AI
+video,C&F_comp,3,shot_on_target,,1:10,70.0,FN,,grey,missed by AI
+video,C&F_comp,3,shot_on_target,,1:15,75.0,FN,,grey,missed by AI
+video,C&F_comp,3,shot_on_target,,1:30,90.0,FN,,grey,missed by AI
+video,C&F_comp,3,shot_on_target,,1:46,106.0,FN,,grey,missed by AI
+video,C&F_comp,3,shot_on_target,,1:51,111.0,FN,,black,missed by AI
+video,C&F_comp,3,shot_on_target,,2:55,175.0,FN,,grey,missed by AI
+video,C&F_comp,3,shot_on_target,,3:00,180.0,FN,,grey,missed by AI
+video,C&F_comp,3,shot_on_target,,3:15,195.0,FN,,black,missed by AI
+video,C&F_comp,3,shot_on_target,,3:35,215.0,FN,,black,missed by AI
+video,C&F_comp,3,shot_on_target,,3:39,219.0,FN,,black,missed by AI
+video,C&F_comp,3,shot_on_target,,3:48,228.0,FN,,black,missed by AI
+video,C&F_comp,3,shot_on_target,,3:51,231.0,FN,,black,missed by AI
+video,C&F_comp,3,shot_on_target,,3:57,237.0,FN,,black,missed by AI
+video,C&F_comp,3,shot_on_target,,3:59,239.0,FN,,grey,missed by AI
+video,C&F_comp,3,shot_on_target,,4:09,249.0,FN,,grey,missed by AI
+video,C&F_comp,3,shot_on_target,,4:12,252.0,FN,,grey,missed by AI
+video,C&F_comp,3,shot_on_target,,4:18,258.0,FN,,black,missed by AI
+video,C&F_comp,3,shot_on_target,,4:25,265.0,FN,,black,missed by AI
+video,C&F_comp,3,shot_on_target,,4:34,274.0,FN,,black,missed by AI
+video,C&F_comp,3,shot_on_target,,5:06,306.0,FN,,black,missed by AI
+video,C&F_comp,3,shot_on_target,,5:22,322.0,FN,,black,missed by AI
+video,C&F_comp,3,shot_on_target,,5:25,325.0,FN,,black,missed by AI
+video,C&F_comp,3,goal,00:57,,57.0,FP,high,white,White player finishes cleanly into the net to score.
+video,C&F_comp,3,goal,03:40,3:40,220.0,TP,high,white,White player scores inside the side netting.
+video,C&F_comp,3,goal,05:34,5:33,334.0,TP,high,white,White player scores into the corner of the goal.
+video,C&F_comp,3,goal,,0:18,18.0,FN,,grey,missed by AI
+video,C&F_comp,3,goal,,0:37,37.0,FN,,grey,missed by AI
+video,C&F_comp,3,goal,,0:43,43.0,FN,,grey,missed by AI
+video,C&F_comp,3,goal,,0:53,53.0,FN,,grey,missed by AI
+video,C&F_comp,3,goal,,1:10,70.0,FN,,grey,missed by AI
+video,C&F_comp,3,goal,,1:15,75.0,FN,,grey,missed by AI
+video,C&F_comp,3,goal,,1:30,90.0,FN,,grey,missed by AI
+video,C&F_comp,3,goal,,1:34,94.0,FN,,grey,missed by AI
+video,C&F_comp,3,goal,,1:46,106.0,FN,,grey,missed by AI
+video,C&F_comp,3,goal,,2:55,175.0,FN,,grey,missed by AI
+video,C&F_comp,3,goal,,3:00,180.0,FN,,grey,missed by AI
+video,C&F_comp,3,goal,,3:59,239.0,FN,,grey,missed by AI
+video,C&F_comp,3,goal,,4:09,249.0,FN,,grey,missed by AI
+video,C&F_comp,3,goal,,4:12,252.0,FN,,grey,missed by AI
+video,C&F_comp,3,goal,,5:10,310.0,FN,,grey,missed by AI
+video,C&F_comp,3,save,00:37,0:40,37.0,TP,high,black,Black goalkeeper dives and blocks the shot from crossing the line.
+video,C&F_comp,3,save,01:35,,95.0,FP,high,black,Black goalkeeper dives low to push the ball away.
+video,C&F_comp,3,save,04:16,4:16,256.0,TP,high,black,Black goalkeeper makes a diving stop to prevent a goal.
+video,C&F_comp,3,save,04:30,4:29,270.0,TP,high,black,Black goalkeeper dives and deflects the shot wide.
+video,C&F_comp,3,save,05:09,5:06,309.0,TP,high,black,Black goalkeeper dives across and saves the shot.
+video,C&F_comp,3,save,,1:01,61.0,FN,,black,missed by AI
+video,C&F_comp,3,save,,1:51,111.0,FN,,black,missed by AI
+video,C&F_comp,3,save,,3:15,195.0,FN,,black,missed by AI
+video,C&F_comp,3,save,,3:35,215.0,FN,,black,missed by AI
+video,C&F_comp,3,save,,3:39,219.0,FN,,black,missed by AI
+video,C&F_comp,3,save,,3:48,228.0,FN,,black,missed by AI
+video,C&F_comp,3,save,,3:51,231.0,FN,,black,missed by AI
+video,C&F_comp,3,save,,3:57,237.0,FN,,black,missed by AI
+video,C&F_comp,3,save,,4:18,258.0,FN,,black,missed by AI
+video,C&F_comp,3,save,,4:25,265.0,FN,,black,missed by AI
+video,C&F_comp,3,save,,4:34,274.0,FN,,black,missed by AI
+video,C&F_comp,3,save,,5:22,322.0,FN,,black,missed by AI
+video,C&F_comp,3,save,,5:25,325.0,FN,,black,missed by AI
+video,C&F_comp,3,turnover,,0:22,22.0,FN,,grey,missed by AI
+video,SSG_4_comp,1,shot,00:30,0:30,30.0,TP,high,pink,Pink attacker shoots first-time towards the bottom corner.
+video,SSG_4_comp,1,shot,01:37,1:37,97.0,TP,high,blue,Blue player strikes from outside the box and hits the woodwork.
+video,SSG_4_comp,1,shot,03:07,3:06,187.0,TP,high,pink,Pink player takes a shot from close range towards goal.
+video,SSG_4_comp,1,shot,04:22,4:20,262.0,TP,medium,green,Green player takes an off-target shot towards the right-hand goal.
+video,SSG_4_comp,1,shot,05:22,5:22,322.0,TP,high,pink,Pink attacker takes a low shot toward the bottom corner.
+video,SSG_4_comp,1,shot,,0:38,38.0,FN,,grey,missed by AI
+video,SSG_4_comp,1,shot,,1:01,61.0,FN,,pink,missed by AI
+video,SSG_4_comp,1,shot,,1:20,80.0,FN,,pink,missed by AI
+video,SSG_4_comp,1,shot,,1:48,108.0,FN,,grey,missed by AI
+video,SSG_4_comp,1,shot,,1:58,118.0,FN,,grey,missed by AI
+video,SSG_4_comp,1,shot,,2:15,135.0,FN,,pink,missed by AI
+video,SSG_4_comp,1,shot,,3:50,230.0,FN,,pink,missed by AI
+video,SSG_4_comp,1,shot,,4:08,248.0,FN,,green,missed by AI
+video,SSG_4_comp,1,shot,,4:37,277.0,FN,,green,missed by AI
+video,SSG_4_comp,1,shot,,5:24,324.0,FN,,pink,missed by AI
+video,SSG_4_comp,1,shot,,5:35,335.0,FN,,pink,missed by AI
+video,SSG_4_comp,1,shot_on_target,00:30,0:30,30.0,TP,high,pink,Pink attacker's strike is directed within the goal frame and enters the net.
+video,SSG_4_comp,1,shot_on_target,03:07,3:06,187.0,TP,high,pink,Shot on target from close range beating the goalkeeper.
+video,SSG_4_comp,1,shot_on_target,05:22,5:22,322.0,TP,high,pink,Pink shot is on target heading inside the post.
+video,SSG_4_comp,1,shot_on_target,,1:01,61.0,FN,,pink,missed by AI
+video,SSG_4_comp,1,shot_on_target,,1:20,80.0,FN,,pink,missed by AI
+video,SSG_4_comp,1,shot_on_target,,1:48,108.0,FN,,grey,missed by AI
+video,SSG_4_comp,1,shot_on_target,,1:58,118.0,FN,,grey,missed by AI
+video,SSG_4_comp,1,shot_on_target,,3:50,230.0,FN,,pink,missed by AI
+video,SSG_4_comp,1,shot_on_target,,4:20,260.0,FN,,pink,missed by AI
+video,SSG_4_comp,1,shot_on_target,,4:37,277.0,FN,,green,missed by AI
+video,SSG_4_comp,1,shot_on_target,,5:24,324.0,FN,,pink,missed by AI
+video,SSG_4_comp,1,shot_on_target,,5:35,335.0,FN,,pink,missed by AI
+video,SSG_4_comp,1,goal,00:30,0:30,30.0,TP,high,pink,Pink player scores into the near post corner.
+video,SSG_4_comp,1,goal,03:07,3:06,187.0,TP,high,pink,Pink attacker finishes into the net.
+video,SSG_4_comp,1,goal,,1:01,61.0,FN,,pink,missed by AI
+video,SSG_4_comp,1,goal,,1:20,80.0,FN,,pink,missed by AI
+video,SSG_4_comp,1,goal,,1:58,118.0,FN,,grey,missed by AI
+video,SSG_4_comp,1,goal,,3:50,230.0,FN,,pink,missed by AI
+video,SSG_4_comp,1,goal,,4:20,260.0,FN,,pink,missed by AI
+video,SSG_4_comp,1,goal,,4:37,277.0,FN,,green,missed by AI
+video,SSG_4_comp,1,goal,,5:24,324.0,FN,,pink,missed by AI
+video,SSG_4_comp,1,save,05:22,5:22,322.0,TP,high,green,Goalkeeper dives low to their right to deflect the shot away.
+video,SSG_4_comp,1,save,,1:48,108.0,FN,,grey,missed by AI
+video,SSG_4_comp,1,save,,5:35,335.0,FN,,pink,missed by AI
+video,SSG_4_comp,1,turnover,,0:23,23.0,FN,,pink,missed by AI
+video,SSG_4_comp,1,turnover,,0:27,27.0,FN,,grey,missed by AI
+video,SSG_4_comp,1,turnover,,1:00,60.0,FN,,grey,missed by AI
+video,SSG_4_comp,1,turnover,,1:26,86.0,FN,,grey,missed by AI
+video,SSG_4_comp,1,turnover,,1:36,96.0,FN,,grey,missed by AI
+video,SSG_4_comp,1,turnover,,1:41,101.0,FN,,pink,missed by AI
+video,SSG_4_comp,1,turnover,,1:48,108.0,FN,,grey,missed by AI
+video,SSG_4_comp,1,turnover,,2:25,145.0,FN,,grey,missed by AI
+video,SSG_4_comp,1,turnover,,2:44,164.0,FN,,pink,missed by AI
+video,SSG_4_comp,1,turnover,,2:45,165.0,FN,,grey,missed by AI
+video,SSG_4_comp,1,turnover,,3:03,183.0,FN,,pink,missed by AI
+video,SSG_4_comp,1,turnover,,3:03,183.0,FN,,grey,missed by AI
+video,SSG_4_comp,1,turnover,,3:49,229.0,FN,,green,missed by AI
+video,SSG_4_comp,1,turnover,,4:28,268.0,FN,,green,missed by AI
+video,SSG_4_comp,1,turnover,,4:36,276.0,FN,,pink,missed by AI
+video,SSG_4_comp,1,turnover,,4:55,295.0,FN,,green,missed by AI
+video,SSG_4_comp,1,turnover,,5:17,317.0,FN,,pink,missed by AI
+video,SSG_4_comp,1,turnover,,5:19,319.0,FN,,green,missed by AI
+video,SSG_4_comp,1,turnover,,5:45,345.0,FN,,pink,missed by AI
+video,SSG_4_comp,2,shot,00:29,0:30,29.0,TP,high,Pink,Pink attacker takes a right-footed shot toward the left goal.
+video,SSG_4_comp,2,shot,01:03,1:01,63.0,TP,high,Blue,Blue player strikes a powerful shot toward the left goal.
+video,SSG_4_comp,2,shot,01:37,1:37,97.0,TP,high,Blue,Blue player strikes on goal toward the left goal.
+video,SSG_4_comp,2,shot,03:07,3:06,187.0,TP,high,Blue,Blue player shoots from distance into the left goal.
+video,SSG_4_comp,2,shot,04:22,4:20,262.0,TP,high,Pink,Pink attacker takes a shot toward the right goal.
+video,SSG_4_comp,2,shot,05:22,5:22,322.0,TP,high,Green,Green attacker strikes toward the left goal.
+video,SSG_4_comp,2,shot,,0:38,38.0,FN,,grey,missed by AI
+video,SSG_4_comp,2,shot,,1:20,80.0,FN,,pink,missed by AI
+video,SSG_4_comp,2,shot,,1:48,108.0,FN,,grey,missed by AI
+video,SSG_4_comp,2,shot,,1:58,118.0,FN,,grey,missed by AI
+video,SSG_4_comp,2,shot,,2:15,135.0,FN,,pink,missed by AI
+video,SSG_4_comp,2,shot,,3:50,230.0,FN,,pink,missed by AI
+video,SSG_4_comp,2,shot,,4:08,248.0,FN,,green,missed by AI
+video,SSG_4_comp,2,shot,,4:37,277.0,FN,,green,missed by AI
+video,SSG_4_comp,2,shot,,5:24,324.0,FN,,pink,missed by AI
+video,SSG_4_comp,2,shot,,5:35,335.0,FN,,pink,missed by AI
+video,SSG_4_comp,2,shot_on_target,00:29,0:30,29.0,TP,high,Pink,Shot is on target and heads directly into the net.
+video,SSG_4_comp,2,shot_on_target,01:03,1:01,63.0,TP,high,Blue,Blue shot is on target toward the left goal frame.
+video,SSG_4_comp,2,shot_on_target,01:37,,97.0,FP,high,Blue,Shot is targeted toward the goal frame requiring a goalkeeper stop.
+video,SSG_4_comp,2,shot_on_target,03:07,3:06,187.0,TP,high,Blue,Shot flies directly into the net.
+video,SSG_4_comp,2,shot_on_target,04:22,4:20,262.0,TP,medium,Pink,Pink shot is on target forcing goalkeeper involvement.
+video,SSG_4_comp,2,shot_on_target,05:22,5:22,322.0,TP,high,Green,Green shot travels inside the goal frame.
+video,SSG_4_comp,2,shot_on_target,,1:20,80.0,FN,,pink,missed by AI
+video,SSG_4_comp,2,shot_on_target,,1:48,108.0,FN,,grey,missed by AI
+video,SSG_4_comp,2,shot_on_target,,1:58,118.0,FN,,grey,missed by AI
+video,SSG_4_comp,2,shot_on_target,,3:50,230.0,FN,,pink,missed by AI
+video,SSG_4_comp,2,shot_on_target,,4:37,277.0,FN,,green,missed by AI
+video,SSG_4_comp,2,shot_on_target,,5:24,324.0,FN,,pink,missed by AI
+video,SSG_4_comp,2,shot_on_target,,5:35,335.0,FN,,pink,missed by AI
+video,SSG_4_comp,2,goal,00:29,0:30,29.0,TP,high,Pink,Pink player scores into the left goal.
+video,SSG_4_comp,2,goal,03:07,3:06,187.0,TP,high,Blue,Blue player scores a goal into the left net.
+video,SSG_4_comp,2,goal,,1:01,61.0,FN,,pink,missed by AI
+video,SSG_4_comp,2,goal,,1:20,80.0,FN,,pink,missed by AI
+video,SSG_4_comp,2,goal,,1:58,118.0,FN,,grey,missed by AI
+video,SSG_4_comp,2,goal,,3:50,230.0,FN,,pink,missed by AI
+video,SSG_4_comp,2,goal,,4:20,260.0,FN,,pink,missed by AI
+video,SSG_4_comp,2,goal,,4:37,277.0,FN,,green,missed by AI
+video,SSG_4_comp,2,goal,,5:24,324.0,FN,,pink,missed by AI
+video,SSG_4_comp,2,save,01:03,,63.0,FP,high,Pink,Goalkeeper makes a diving save to deny the shot.
+video,SSG_4_comp,2,save,01:38,,98.0,FP,high,Pink,Goalkeeper deflects the shot wide of the left goal.
+video,SSG_4_comp,2,save,04:23,,263.0,FP,medium,Green,Goalkeeper stops the low driven shot near the right post.
+video,SSG_4_comp,2,save,05:23,5:22,323.0,TP,high,Pink,Pink goalkeeper makes a low diving save to stop the shot.
+video,SSG_4_comp,2,save,,1:48,108.0,FN,,grey,missed by AI
+video,SSG_4_comp,2,save,,5:35,335.0,FN,,pink,missed by AI
+video,SSG_4_comp,2,turnover,,0:23,23.0,FN,,pink,missed by AI
+video,SSG_4_comp,2,turnover,,0:27,27.0,FN,,grey,missed by AI
+video,SSG_4_comp,2,turnover,,1:00,60.0,FN,,grey,missed by AI
+video,SSG_4_comp,2,turnover,,1:26,86.0,FN,,grey,missed by AI
+video,SSG_4_comp,2,turnover,,1:36,96.0,FN,,grey,missed by AI
+video,SSG_4_comp,2,turnover,,1:41,101.0,FN,,pink,missed by AI
+video,SSG_4_comp,2,turnover,,1:48,108.0,FN,,grey,missed by AI
+video,SSG_4_comp,2,turnover,,2:25,145.0,FN,,grey,missed by AI
+video,SSG_4_comp,2,turnover,,2:44,164.0,FN,,pink,missed by AI
+video,SSG_4_comp,2,turnover,,2:45,165.0,FN,,grey,missed by AI
+video,SSG_4_comp,2,turnover,,3:03,183.0,FN,,pink,missed by AI
+video,SSG_4_comp,2,turnover,,3:03,183.0,FN,,grey,missed by AI
+video,SSG_4_comp,2,turnover,,3:49,229.0,FN,,green,missed by AI
+video,SSG_4_comp,2,turnover,,4:28,268.0,FN,,green,missed by AI
+video,SSG_4_comp,2,turnover,,4:36,276.0,FN,,pink,missed by AI
+video,SSG_4_comp,2,turnover,,4:55,295.0,FN,,green,missed by AI
+video,SSG_4_comp,2,turnover,,5:17,317.0,FN,,pink,missed by AI
+video,SSG_4_comp,2,turnover,,5:19,319.0,FN,,green,missed by AI
+video,SSG_4_comp,2,turnover,,5:45,345.0,FN,,pink,missed by AI
+video,SSG_4_comp,3,shot,00:30,0:30,30.0,TP,high,pink,Pink player shoots towards the left goal and scores.
+video,SSG_4_comp,3,shot,00:39,0:38,39.0,TP,medium,white,White player takes a shot towards the right goal that goes wide into the side netting.
+video,SSG_4_comp,3,shot,01:37,1:37,97.0,TP,high,pink,Pink player strikes from distance and the ball hits the crossbar.
+video,SSG_4_comp,3,shot,02:14,2:15,134.0,TP,high,white,White attacker shoots low toward the right goal.
+video,SSG_4_comp,3,shot,03:07,3:06,187.0,TP,high,white,White player shoots from the edge of the area into the left goal.
+video,SSG_4_comp,3,shot,04:21,4:20,261.0,TP,high,green,Green player takes a long shot that hits the crossbar.
+video,SSG_4_comp,3,shot,05:22,5:22,322.0,TP,high,green,Green attacker drives a shot towards the left corner.
+video,SSG_4_comp,3,shot,,1:01,61.0,FN,,pink,missed by AI
+video,SSG_4_comp,3,shot,,1:20,80.0,FN,,pink,missed by AI
+video,SSG_4_comp,3,shot,,1:48,108.0,FN,,grey,missed by AI
+video,SSG_4_comp,3,shot,,1:58,118.0,FN,,grey,missed by AI
+video,SSG_4_comp,3,shot,,3:50,230.0,FN,,pink,missed by AI
+video,SSG_4_comp,3,shot,,4:08,248.0,FN,,green,missed by AI
+video,SSG_4_comp,3,shot,,4:37,277.0,FN,,green,missed by AI
+video,SSG_4_comp,3,shot,,5:24,324.0,FN,,pink,missed by AI
+video,SSG_4_comp,3,shot,,5:35,335.0,FN,,pink,missed by AI
+video,SSG_4_comp,3,shot_on_target,00:30,0:30,30.0,TP,high,pink,Pink player's shot is on target and enters the net.
+video,SSG_4_comp,3,shot_on_target,02:14,,134.0,FP,high,white,White player's shot is on target and forced a save.
+video,SSG_4_comp,3,shot_on_target,03:07,3:06,187.0,TP,high,white,White player's shot is on target and finds the net.
+video,SSG_4_comp,3,shot_on_target,05:22,5:22,322.0,TP,high,green,Shot on target requiring a diving save from the goalkeeper.
+video,SSG_4_comp,3,shot_on_target,,1:01,61.0,FN,,pink,missed by AI
+video,SSG_4_comp,3,shot_on_target,,1:20,80.0,FN,,pink,missed by AI
+video,SSG_4_comp,3,shot_on_target,,1:48,108.0,FN,,grey,missed by AI
+video,SSG_4_comp,3,shot_on_target,,1:58,118.0,FN,,grey,missed by AI
+video,SSG_4_comp,3,shot_on_target,,3:50,230.0,FN,,pink,missed by AI
+video,SSG_4_comp,3,shot_on_target,,4:20,260.0,FN,,pink,missed by AI
+video,SSG_4_comp,3,shot_on_target,,4:37,277.0,FN,,green,missed by AI
+video,SSG_4_comp,3,shot_on_target,,5:24,324.0,FN,,pink,missed by AI
+video,SSG_4_comp,3,shot_on_target,,5:35,335.0,FN,,pink,missed by AI
+video,SSG_4_comp,3,goal,00:30,0:30,30.0,TP,high,pink,Pink player scores into the left goal.
+video,SSG_4_comp,3,goal,03:07,3:06,187.0,TP,high,white,White player scores a goal.
+video,SSG_4_comp,3,goal,,1:01,61.0,FN,,pink,missed by AI
+video,SSG_4_comp,3,goal,,1:20,80.0,FN,,pink,missed by AI
+video,SSG_4_comp,3,goal,,1:58,118.0,FN,,grey,missed by AI
+video,SSG_4_comp,3,goal,,3:50,230.0,FN,,pink,missed by AI
+video,SSG_4_comp,3,goal,,4:20,260.0,FN,,pink,missed by AI
+video,SSG_4_comp,3,goal,,4:37,277.0,FN,,green,missed by AI
+video,SSG_4_comp,3,goal,,5:24,324.0,FN,,pink,missed by AI
+video,SSG_4_comp,3,save,02:15,,135.0,FP,high,pink,Goalkeeper Austin dives to make the save.
+video,SSG_4_comp,3,save,05:22,5:22,322.0,TP,high,pink,Goalkeeper makes a low diving save to deny green.
+video,SSG_4_comp,3,save,,1:48,108.0,FN,,grey,missed by AI
+video,SSG_4_comp,3,save,,5:35,335.0,FN,,pink,missed by AI
+video,SSG_4_comp,3,turnover,,0:23,23.0,FN,,pink,missed by AI
+video,SSG_4_comp,3,turnover,,0:27,27.0,FN,,grey,missed by AI
+video,SSG_4_comp,3,turnover,,1:00,60.0,FN,,grey,missed by AI
+video,SSG_4_comp,3,turnover,,1:26,86.0,FN,,grey,missed by AI
+video,SSG_4_comp,3,turnover,,1:36,96.0,FN,,grey,missed by AI
+video,SSG_4_comp,3,turnover,,1:41,101.0,FN,,pink,missed by AI
+video,SSG_4_comp,3,turnover,,1:48,108.0,FN,,grey,missed by AI
+video,SSG_4_comp,3,turnover,,2:25,145.0,FN,,grey,missed by AI
+video,SSG_4_comp,3,turnover,,2:44,164.0,FN,,pink,missed by AI
+video,SSG_4_comp,3,turnover,,2:45,165.0,FN,,grey,missed by AI
+video,SSG_4_comp,3,turnover,,3:03,183.0,FN,,pink,missed by AI
+video,SSG_4_comp,3,turnover,,3:03,183.0,FN,,grey,missed by AI
+video,SSG_4_comp,3,turnover,,3:49,229.0,FN,,green,missed by AI
+video,SSG_4_comp,3,turnover,,4:28,268.0,FN,,green,missed by AI
+video,SSG_4_comp,3,turnover,,4:36,276.0,FN,,pink,missed by AI
+video,SSG_4_comp,3,turnover,,4:55,295.0,FN,,green,missed by AI
+video,SSG_4_comp,3,turnover,,5:17,317.0,FN,,pink,missed by AI
+video,SSG_4_comp,3,turnover,,5:19,319.0,FN,,green,missed by AI
+video,SSG_4_comp,3,turnover,,5:45,345.0,FN,,pink,missed by AI

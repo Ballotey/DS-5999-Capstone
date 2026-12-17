@@ -1,0 +1,14 @@
+{
+  "clip": "C&F behind goal_comp",
+  "mode": "video",
+  "run": 1,
+  "model": "gemini-3.8-flash",
+  "seconds": 88.9,
+  "prompt_tokens": 22291,
+  "output_tokens": 2029,
+  "session_type": "practice",
+  "teams": [
+    "grey",
+    "black"
+  ]
+}

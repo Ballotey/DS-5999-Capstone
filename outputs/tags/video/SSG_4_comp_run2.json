@@ -1,0 +1,15 @@
+{
+  "clip": "SSG_4_comp",
+  "mode": "video",
+  "run": 2,
+  "model": "gemini-3.8-flash",
+  "seconds": 111.0,
+  "prompt_tokens": 31717,
+  "output_tokens": 1677,
+  "session_type": "small_sided_game",
+  "teams": [
+    "Pink",
+    "Blue",
+    "Green"
+  ]
+}

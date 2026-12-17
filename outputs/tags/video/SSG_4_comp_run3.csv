@@ -1,0 +1,19 @@
+clip,mode,run,timestamp,seconds,team,kpi,completed,confidence,note
+SSG_4_comp,video,3,00:28,28.0,pink,shot_assist,True,high,Pink player passes across to teammate who immediately takes a scoring shot.
+SSG_4_comp,video,3,00:30,30.0,pink,shot,True,high,Pink player shoots towards the left goal and scores.
+SSG_4_comp,video,3,00:30,30.0,pink,shot_on_target,True,high,Pink player's shot is on target and enters the net.
+SSG_4_comp,video,3,00:30,30.0,pink,goal,True,high,Pink player scores into the left goal.
+SSG_4_comp,video,3,00:30,30.0,white,goal_conceded,True,high,Goalkeeper concedes a goal to pink.
+SSG_4_comp,video,3,00:39,39.0,white,shot,True,medium,White player takes a shot towards the right goal that goes wide into the side netting.
+SSG_4_comp,video,3,01:37,97.0,pink,shot,True,high,Pink player strikes from distance and the ball hits the crossbar.
+SSG_4_comp,video,3,02:14,134.0,white,shot,True,high,White attacker shoots low toward the right goal.
+SSG_4_comp,video,3,02:14,134.0,white,shot_on_target,True,high,White player's shot is on target and forced a save.
+SSG_4_comp,video,3,02:15,135.0,pink,save,True,high,Goalkeeper Austin dives to make the save.
+SSG_4_comp,video,3,03:07,187.0,white,shot,True,high,White player shoots from the edge of the area into the left goal.
+SSG_4_comp,video,3,03:07,187.0,white,shot_on_target,True,high,White player's shot is on target and finds the net.
+SSG_4_comp,video,3,03:07,187.0,white,goal,True,high,White player scores a goal.
+SSG_4_comp,video,3,03:07,187.0,pink,goal_conceded,True,high,Pink goalkeeper concedes a goal.
+SSG_4_comp,video,3,04:21,261.0,green,shot,True,high,Green player takes a long shot that hits the crossbar.
+SSG_4_comp,video,3,05:22,322.0,green,shot,True,high,Green attacker drives a shot towards the left corner.
+SSG_4_comp,video,3,05:22,322.0,green,shot_on_target,True,high,Shot on target requiring a diving save from the goalkeeper.
+SSG_4_comp,video,3,05:22,322.0,pink,save,True,high,Goalkeeper makes a low diving save to deny green.

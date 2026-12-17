@@ -1,0 +1,63 @@
+clip,mode,run,timestamp,seconds,team,kpi,completed,confidence,note
+C&F_comp,frames,3,00:02,2.0,grey,pass,True,high,Grey player passes the ball centrally to an advancing teammate.
+C&F_comp,frames,3,00:04,4.0,grey,shot,True,high,Grey player takes a shot on goal from inside the penalty area.
+C&F_comp,frames,3,00:04,4.0,grey,shot_on_target,True,high,Shot travels on target into the net.
+C&F_comp,frames,3,00:04,4.0,grey,goal,True,high,Grey player scores into the goal.
+C&F_comp,frames,3,00:04,4.0,black,goal_conceded,True,high,Goalkeeper concedes a goal.
+C&F_comp,frames,3,00:14,14.0,grey,pass,True,high,Grey player lays off a pass to an oncoming teammate.
+C&F_comp,frames,3,00:15,15.0,grey,shot,True,high,Grey player strikes a shot from outside the penalty box.
+C&F_comp,frames,3,00:15,15.0,grey,shot_on_target,True,high,Shot is directed on target and enters the net.
+C&F_comp,frames,3,00:15,15.0,grey,goal,True,high,Grey player scores from distance.
+C&F_comp,frames,3,00:15,15.0,black,goal_conceded,True,high,Goalkeeper concedes a goal from a long-range shot.
+C&F_comp,frames,3,00:23,23.0,grey,shot,True,high,Grey player takes a shot from the left side of the penalty area.
+C&F_comp,frames,3,00:23,23.0,grey,shot_on_target,True,high,Shot is aimed on target toward the bottom corner.
+C&F_comp,frames,3,00:23,23.0,black,save,True,high,Goalkeeper dives low to block and save the shot.
+C&F_comp,frames,3,00:30,30.0,grey,shot,True,high,Grey player takes a shot from the right channel that misses wide.
+C&F_comp,frames,3,00:38,38.0,grey,shot,True,medium,Grey player takes a shot toward the left side of the goal.
+C&F_comp,frames,3,00:38,38.0,grey,shot_on_target,True,medium,Shot is directed on target.
+C&F_comp,frames,3,00:38,38.0,black,save,True,high,Goalkeeper dives to the left to make a save.
+C&F_comp,frames,3,00:45,45.0,grey,shot,True,high,Grey player takes a shot from the right that goes wide of the post.
+C&F_comp,frames,3,00:54,54.0,grey,shot,True,medium,Grey player strikes a shot toward the right corner of the goal.
+C&F_comp,frames,3,00:54,54.0,grey,shot_on_target,True,medium,Shot is directed on target.
+C&F_comp,frames,3,00:54,54.0,black,save,True,high,Goalkeeper dives to the right to stop the ball.
+C&F_comp,frames,3,01:16,76.0,grey,shot,True,high,Grey player takes a central shot on goal.
+C&F_comp,frames,3,01:16,76.0,grey,shot_on_target,True,high,Shot is hit directly on target.
+C&F_comp,frames,3,01:16,76.0,black,save,True,high,Goalkeeper moves to block and save the shot.
+C&F_comp,frames,3,01:30,90.0,grey,shot,True,high,Grey player takes a shot that flies wide to the right of the goal.
+C&F_comp,frames,3,01:40,100.0,grey,shot,True,high,Grey player takes an angled shot that misses wide across goal.
+C&F_comp,frames,3,01:54,114.0,grey,shot,True,medium,Grey player strikes a shot toward the right corner.
+C&F_comp,frames,3,01:54,114.0,grey,shot_on_target,True,medium,Shot is traveling inside the goal frame.
+C&F_comp,frames,3,01:54,114.0,black,save,True,high,Goalkeeper dives across to make the save.
+C&F_comp,frames,3,02:14,134.0,grey,shot,True,medium,Grey player shoots low toward the right corner.
+C&F_comp,frames,3,02:14,134.0,grey,shot_on_target,True,medium,Shot is on frame.
+C&F_comp,frames,3,02:14,134.0,black,save,True,high,Goalkeeper dives to parry the low shot.
+C&F_comp,frames,3,02:27,147.0,grey,shot,True,high,Grey player takes a shot from the edge of the area.
+C&F_comp,frames,3,02:27,147.0,grey,shot_on_target,True,high,Shot is on target.
+C&F_comp,frames,3,02:27,147.0,black,save,True,high,Goalkeeper dives to the left to save the shot.
+C&F_comp,frames,3,02:57,177.0,grey,shot,True,medium,Grey player takes a shot on goal.
+C&F_comp,frames,3,02:57,177.0,grey,shot_on_target,True,medium,Shot is on target.
+C&F_comp,frames,3,02:57,177.0,black,save,True,high,Goalkeeper drops to the ground to make the save.
+C&F_comp,frames,3,03:10,190.0,grey,shot,True,high,Grey player takes a shot toward the left side.
+C&F_comp,frames,3,03:10,190.0,grey,shot_on_target,True,high,Shot is on target.
+C&F_comp,frames,3,03:10,190.0,black,save,True,high,Goalkeeper dives to block the shot.
+C&F_comp,frames,3,03:17,197.0,grey,shot,True,medium,Grey player takes a shot from the right channel.
+C&F_comp,frames,3,03:17,197.0,grey,shot_on_target,True,medium,Shot is directed on target.
+C&F_comp,frames,3,03:17,197.0,black,save,True,high,Goalkeeper dives to save the shot.
+C&F_comp,frames,3,03:40,220.0,grey,shot,True,high,Grey player takes a shot toward the center of the goal.
+C&F_comp,frames,3,03:40,220.0,grey,shot_on_target,True,high,Shot is aimed directly at the goal frame.
+C&F_comp,frames,3,03:40,220.0,black,save,True,high,Goalkeeper catches and secures the shot.
+C&F_comp,frames,3,03:50,230.0,grey,shot,True,high,Grey player takes a shot toward the bottom left corner.
+C&F_comp,frames,3,03:50,230.0,grey,shot_on_target,True,high,Shot is on target.
+C&F_comp,frames,3,03:50,230.0,black,save,True,high,Goalkeeper dives to the left to push the ball away.
+C&F_comp,frames,3,04:10,250.0,grey,shot,True,medium,Grey player takes a shot on goal.
+C&F_comp,frames,3,04:10,250.0,grey,shot_on_target,True,medium,Shot is on target.
+C&F_comp,frames,3,04:10,250.0,black,save,True,high,Goalkeeper dives forward to save the ball.
+C&F_comp,frames,3,04:27,267.0,grey,shot,True,high,Grey player shoots toward the left corner.
+C&F_comp,frames,3,04:27,267.0,grey,shot_on_target,True,high,Shot is on target.
+C&F_comp,frames,3,04:27,267.0,black,save,True,high,Goalkeeper dives to make the save.
+C&F_comp,frames,3,05:23,323.0,grey,shot,True,high,Grey player takes a shot toward the bottom left.
+C&F_comp,frames,3,05:23,323.0,grey,shot_on_target,True,high,Shot is on target.
+C&F_comp,frames,3,05:23,323.0,black,save,True,high,Goalkeeper dives low to the left to save the shot.
+C&F_comp,frames,3,05:35,335.0,grey,shot,True,high,Grey player takes a shot toward the goal.
+C&F_comp,frames,3,05:35,335.0,grey,shot_on_target,True,high,Shot is on target.
+C&F_comp,frames,3,05:35,335.0,black,save,True,high,Goalkeeper dives to block and save the shot.

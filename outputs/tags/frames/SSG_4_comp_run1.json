@@ -1,0 +1,15 @@
+{
+  "clip": "SSG_4_comp",
+  "mode": "frames",
+  "run": 1,
+  "model": "gemini-3.8-flash",
+  "seconds": 155.5,
+  "prompt_tokens": 391588,
+  "output_tokens": 3551,
+  "session_type": "training",
+  "teams": [
+    "pink",
+    "white",
+    "green"
+  ]
+}

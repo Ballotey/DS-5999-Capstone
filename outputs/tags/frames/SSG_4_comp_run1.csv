@@ -1,0 +1,51 @@
+clip,mode,run,timestamp,seconds,team,kpi,completed,confidence,note
+SSG_4_comp,frames,1,00:14,14.0,pink,shot,True,high,Pink player takes a shot toward the top-right goal that misses wide.
+SSG_4_comp,frames,1,00:27,27.0,white,shot,True,high,White player shoots toward the bottom-left goal.
+SSG_4_comp,frames,1,00:27,27.0,white,shot_on_target,True,high,White player places the shot on target into the bottom-left net.
+SSG_4_comp,frames,1,00:27,27.0,white,goal,True,high,White player scores into the bottom-left goal.
+SSG_4_comp,frames,1,00:27,27.0,pink,goal_conceded,True,high,Goalkeeper concedes a goal into the bottom-left net.
+SSG_4_comp,frames,1,00:36,36.0,white,pass,False,medium,White player attempts a pass that is cut off by the defending team.
+SSG_4_comp,frames,1,00:37,37.0,white,turnover,True,medium,White player turns over possession as Pink intercepts the ball.
+SSG_4_comp,frames,1,00:39,39.0,pink,shot,True,high,Pink player strikes a shot toward the top-right goal.
+SSG_4_comp,frames,1,00:39,39.0,pink,shot_on_target,True,high,Pink player puts a shot on target toward the top-right goal.
+SSG_4_comp,frames,1,00:39,39.0,white,save,True,high,"Goalkeeper makes a save, blocking the shot from crossing the goal line."
+SSG_4_comp,frames,1,00:53,53.0,white,shot,True,high,White player takes a shot at the bottom-left goal that misses wide.
+SSG_4_comp,frames,1,01:03,63.0,white,shot,True,high,White player strikes a shot toward the bottom-left goal.
+SSG_4_comp,frames,1,01:03,63.0,white,shot_on_target,True,high,White player's shot is directed on frame toward the bottom-left goal.
+SSG_4_comp,frames,1,01:03,63.0,pink,save,True,high,Goalkeeper dives to make a save at the bottom-left goal.
+SSG_4_comp,frames,1,02:08,128.0,pink,shot,True,high,Pink player takes a shot toward the top-right goal that sails off target.
+SSG_4_comp,frames,1,02:27,147.0,pink,shot,True,high,Pink player shoots toward the top-right goal.
+SSG_4_comp,frames,1,02:27,147.0,pink,shot_on_target,True,high,Pink player puts a low shot on target toward the top-right corner.
+SSG_4_comp,frames,1,02:27,147.0,white,save,True,high,Goalkeeper gets down to make a save at the top-right goal.
+SSG_4_comp,frames,1,02:38,158.0,pink,shot,True,medium,Pink player takes a shot that misses wide of the top-right goal.
+SSG_4_comp,frames,1,02:48,168.0,white,shot,True,high,White player takes a shot toward the bottom-left goal.
+SSG_4_comp,frames,1,02:48,168.0,white,shot_on_target,True,high,White player puts the shot on frame into the bottom-left net.
+SSG_4_comp,frames,1,02:48,168.0,white,goal,True,high,White player scores into the bottom-left goal.
+SSG_4_comp,frames,1,02:48,168.0,pink,goal_conceded,True,high,Goalkeeper concedes a goal into the bottom-left goal.
+SSG_4_comp,frames,1,03:01,181.0,pink,shot,True,high,Pink player strikes a shot on goal from the right side.
+SSG_4_comp,frames,1,03:01,181.0,pink,shot_on_target,True,high,Pink player's shot is on target toward the top-right goal.
+SSG_4_comp,frames,1,03:01,181.0,white,save,True,high,Goalkeeper dives to parry the shot wide of the top-right goal.
+SSG_4_comp,frames,1,03:08,188.0,white,shot,True,high,White player strikes a low shot toward the bottom-left goal.
+SSG_4_comp,frames,1,03:08,188.0,white,shot_on_target,True,high,White player's shot is on target toward the bottom corner.
+SSG_4_comp,frames,1,03:08,188.0,pink,save,True,high,Goalkeeper drops to the grass to block the low shot.
+SSG_4_comp,frames,1,03:46,226.0,green,shot,True,high,Green player shoots toward the bottom-left goal but misses wide.
+SSG_4_comp,frames,1,03:58,238.0,green,shot,True,high,Green player shoots toward the bottom-left goal.
+SSG_4_comp,frames,1,03:58,238.0,green,shot_on_target,True,high,Green player puts the shot into the bottom-left goal.
+SSG_4_comp,frames,1,03:58,238.0,green,goal,True,high,Green player scores into the bottom-left goal.
+SSG_4_comp,frames,1,03:58,238.0,pink,goal_conceded,True,high,Goalkeeper concedes a goal into the bottom-left net.
+SSG_4_comp,frames,1,04:08,248.0,pink,shot,True,high,Pink player shoots toward the top-right goal.
+SSG_4_comp,frames,1,04:08,248.0,pink,shot_on_target,True,high,Pink player's shot is on target toward the top-right frame.
+SSG_4_comp,frames,1,04:08,248.0,green,save,True,high,Goalkeeper makes a stop to deny the Pink shot.
+SSG_4_comp,frames,1,04:33,273.0,green,shot,True,high,Green player shoots toward the bottom-left goal but the attempt misses wide.
+SSG_4_comp,frames,1,05:09,309.0,green,shot,True,medium,Green player takes a long-range shot that rolls wide of the bottom-left frame.
+SSG_4_comp,frames,1,05:23,323.0,green,shot,True,high,Green player takes a shot toward the bottom-left goal.
+SSG_4_comp,frames,1,05:23,323.0,green,shot_on_target,True,high,Green player directs the shot on frame toward the bottom-left goal.
+SSG_4_comp,frames,1,05:23,323.0,pink,save,True,high,Goalkeeper drops down to make a save at the bottom-left goal.
+SSG_4_comp,frames,1,05:33,333.0,green,shot,True,high,Green player shoots from the right side toward the bottom-left goal.
+SSG_4_comp,frames,1,05:33,333.0,green,shot_on_target,True,high,Green player's shot finds the corner of the bottom-left net.
+SSG_4_comp,frames,1,05:33,333.0,green,goal,True,high,Green player scores into the bottom-left goal.
+SSG_4_comp,frames,1,05:33,333.0,pink,goal_conceded,True,high,Goalkeeper concedes a goal into the bottom-left goal.
+SSG_4_comp,frames,1,05:52,352.0,pink,shot,True,high,Pink player strikes a shot toward the top-right goal.
+SSG_4_comp,frames,1,05:52,352.0,pink,shot_on_target,True,high,Pink player's shot hits the net of the top-right goal.
+SSG_4_comp,frames,1,05:52,352.0,pink,goal,True,high,Pink player scores into the top-right goal.
+SSG_4_comp,frames,1,05:52,352.0,green,goal_conceded,True,high,Goalkeeper concedes a goal into the top-right net.
